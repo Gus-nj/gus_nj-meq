@@ -42,8 +42,15 @@ export function Home() {
           </a>
         </li>
         <li>
-          <a className="mode" href="#/examday">
+          <a className="mode" href="#/flashcards">
             <span className="mode-k">04</span>
+            <span className="mode-t">Flashcards</span>
+            <span className="mode-d">keyword สำคัญทั้ง 7 objectives แตะเพื่อพลิกดูความหมาย จดจำว่าข้อไหนยังไม่แม่น</span>
+          </a>
+        </li>
+        <li>
+          <a className="mode" href="#/examday">
+            <span className="mode-k">05</span>
             <span className="mode-t">เตรียมวันสอบ</span>
             <span className="mode-d">เช็กลิสต์ iPad + Exam Pod และเทคนิคจัดเวลาตอบ MEQ</span>
           </a>

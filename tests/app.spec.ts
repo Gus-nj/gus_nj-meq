@@ -122,7 +122,7 @@ test('every set loads and every exam page passes axe (WCAG A/AA)', async ({ page
   r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
   expect(r.violations.map((v) => `exampod-dark ${v.id}: ${v.nodes.length}`)).toEqual([]);
   await page.emulateMedia({ colorScheme: 'light' });
-  for (const path of ['./#/examday', `./#/pod/${SET}`]) {
+  for (const path of ['./#/examday', `./#/pod/${SET}`, './#/flashcards']) {
     await page.goto(path);
     const r2 = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
     expect(r2.violations.map((v) => `${path} ${v.id}: ${v.nodes.length}`)).toEqual([]);
@@ -245,7 +245,7 @@ test('English sets exist and language filter works', async ({ page }) => {
 });
 
 test('no horizontal overflow and keyboard reachable start', async ({ page }) => {
-  for (const path of ['./#/', './#/exam', './#/practice', './#/cheatsheet', './#/examday', `./#/pod/${SET}`]) {
+  for (const path of ['./#/', './#/exam', './#/practice', './#/cheatsheet', './#/examday', `./#/pod/${SET}`, './#/flashcards']) {
     await page.goto(path);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     expect(overflow, path).toBeLessThanOrEqual(0);
@@ -253,4 +253,33 @@ test('no horizontal overflow and keyboard reachable start', async ({ page }) => 
   await page.goto('./#/');
   await page.keyboard.press('Tab');
   await expect(page.getByText('ข้ามไปเนื้อหาหลัก')).toBeFocused();
+});
+
+test('flashcards: flip, mark known/again, filter, progress persists', async ({ page }) => {
+  await page.goto('./#/flashcards');
+  const card = page.locator('.flash-card');
+  await expect(card).toBeVisible();
+  await expect(page.locator('.flash-count')).toContainText('การ์ด 1 /');
+  await expect(page.locator('.flash-front .flash-text')).toHaveText('PICO');
+  await card.click();
+  await expect(card).toHaveClass(/flipped/);
+  await expect(page.locator('.flash-back')).toContainText('Population');
+  await page.getByRole('button', { name: /จำได้แล้ว/ }).click();
+  await expect(page.locator('.flash-count')).toContainText('การ์ด 2 /');
+  await expect(card).not.toHaveClass(/flipped/);
+  await page.keyboard.press('Space');
+  await expect(card).toHaveClass(/flipped/);
+  await page.keyboard.press('1');
+  await expect(page.getByText('จำได้แล้ว 1/')).toBeVisible();
+  // objective filter → only Obj 4 cards
+  await page.getByText('4 · PubMed search strategy').click();
+  await expect(page.locator('.flash-front .obj-tag')).toHaveText('Obj 4');
+  // only-unknown filter hides known cards, persists after reload
+  await page.getByText('4 · PubMed search strategy').click();
+  await page.getByRole('switch', { name: /เฉพาะที่ยังจำไม่ได้/ }).check();
+  await expect(page.locator('.flash-front .flash-text')).not.toHaveText('PICO');
+  await page.reload();
+  await expect(page.getByText('จำได้แล้ว 1/')).toBeVisible();
+  await page.getByRole('switch', { name: /กลับด้าน/ }).check();
+  await expect(page.locator('.flash-front .flash-text')).toHaveClass(/flash-text-sm/);
 });

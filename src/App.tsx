@@ -10,6 +10,7 @@ import { CheatSheet } from './pages/CheatSheet';
 import { ExamPodRunner } from './pages/ExamPodRunner';
 import { PodEntry } from './pages/PodEntry';
 import { ExamDay } from './pages/ExamDay';
+import { Flashcards } from './pages/Flashcards';
 import { getAttempt } from './lib/storage';
 
 type Theme = 'system' | 'light' | 'dark';
@@ -46,6 +47,7 @@ function Nav({ path }: { path: string }) {
     ['/exam', 'สอบจำลอง'],
     ['/practice', 'ฝึกรายหัวข้อ'],
     ['/cheatsheet', 'Cheat sheet'],
+    ['/flashcards', 'Flashcards'],
     ['/examday', 'เตรียมวันสอบ'],
   ];
   return (
@@ -102,6 +104,7 @@ export default function App() {
   else if (parts[0] === 'practice') page = <Practice query={query} />;
   else if (parts[0] === 'cheatsheet') page = <CheatSheet />;
   else if (parts[0] === 'examday') page = <ExamDay />;
+  else if (parts[0] === 'flashcards') page = <Flashcards />;
   else page = <Home />;
 
   return (
