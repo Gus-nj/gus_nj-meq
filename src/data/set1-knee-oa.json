@@ -1,0 +1,290 @@
+{
+  "id": "set1-knee-oa",
+  "title": "ขมิ้นชันกับข้อเข่าเสื่อม",
+  "category": "clinical",
+  "summary": "ผู้ป่วยสูงอายุ knee osteoarthritis ที่ปวดท้องจาก NSAID และอยากเปลี่ยนไปกินขมิ้นชันตามคลิปในโซเชียล",
+  "sections": [
+    {
+      "id": "s1-p1",
+      "title": "ตอนที่ 1 · ตั้งคำถามจากสถานการณ์",
+      "minutes": 12,
+      "kind": "questions",
+      "stem": "**คุณสมศรี** อายุ 67 ปี เป็น knee osteoarthritis ทั้งสองข้างมา 5 ปี กิน ibuprofen 400 mg วันละ 2–3 ครั้งเวลาปวด ช่วงนี้มีอาการแสบท้องบ่อยขึ้น\n\nวันนี้มาตรวจตามนัดและเล่าว่าเห็นคลิปใน TikTok ว่า \"ขมิ้นชันแคปซูลรักษาข้อเข่าเสื่อมได้ดีกว่ายาแก้ปวด และไม่กัดกระเพาะ\" จึงอยากเลิก ibuprofen แล้วกินขมิ้นชันแทน แพทย์ประจำบ้านจึงมอบหมายให้คุณหาหลักฐานมาตอบคำถามนี้",
+      "questions": [
+        {
+          "id": "s1-q1.1",
+          "prompt": "จงเขียน **clinical question** หนึ่งข้อที่ตอบได้ด้วยการสืบค้น โดยแยกองค์ประกอบตาม **PICO** ให้ครบ",
+          "objective": 1,
+          "points": 4,
+          "modelAnswer": "P: ผู้สูงอายุที่เป็น knee osteoarthritis (มีความเสี่ยง GI จาก NSAID)\nI: curcumin (ขมิ้นชันสกัด) ชนิดรับประทาน\nC: oral NSAID เช่น ibuprofen\nO: อาการปวดเข่า/การทำงานของข้อ (เช่น WOMAC, VAS pain) และ GI adverse events\n\nClinical question: ในผู้สูงอายุที่เป็น knee osteoarthritis การรับประทาน curcumin เทียบกับ ibuprofen ช่วยลดอาการปวดและการทำงานของข้อได้ไม่ด้อยกว่า และมี GI adverse events น้อยกว่าหรือไม่",
+          "rubric": [
+            { "text": "P ระบุกลุ่มผู้ป่วยชัดเจน (สูงอายุ + knee OA)", "points": 1 },
+            { "text": "I = curcumin/ขมิ้นชัน", "points": 1 },
+            { "text": "C = NSAID/ibuprofen (หรือ placebo พร้อมเหตุผล)", "points": 1 },
+            { "text": "O วัดได้จริง มีทั้ง efficacy (pain/function) และ safety (GI adverse events) และเขียนเป็นประโยคคำถามที่สมบูรณ์", "points": 1 }
+          ],
+          "keywords": ["knee osteoarthritis", "curcumin", "ibuprofen", "NSAID", "pain", "WOMAC", "adverse"]
+        },
+        {
+          "id": "s1-q1.2",
+          "prompt": "คำถามข้อ 1.1 เป็นคำถามประเภทใด (background หรือ foreground และหมวด therapy / diagnosis / prognosis / harm) และ **study design** ใดเหมาะสมที่สุดในการตอบ เพราะอะไร",
+          "objective": 1,
+          "points": 3,
+          "modelAnswer": "เป็น foreground question หมวด therapy (intervention) เพราะเปรียบเทียบผลของการรักษาสองแบบในผู้ป่วยเฉพาะกลุ่ม\n\nstudy design ที่เหมาะที่สุดคือ systematic review/meta-analysis ของ RCT ถ้ามี หรือ randomized controlled trial (RCT) เพราะการสุ่มช่วยกระจาย confounder ให้เท่ากันทั้งสองกลุ่ม จึงสรุปความเป็นเหตุเป็นผลได้ดีที่สุดใน hierarchy of evidence",
+          "rubric": [
+            { "text": "ระบุ foreground question", "points": 1 },
+            { "text": "ระบุหมวด therapy/intervention", "points": 1 },
+            { "text": "เลือก RCT หรือ SR-MA ของ RCT พร้อมเหตุผล (randomization ลด confounding / อยู่สูงใน hierarchy)", "points": 1 }
+          ],
+          "keywords": ["foreground", "therapy", "RCT", "randomized", "systematic review", "meta-analysis", "confound"]
+        }
+      ]
+    },
+    {
+      "id": "s1-p2",
+      "title": "ตอนที่ 2 · เลือกแหล่งข้อมูล",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "คุณมีเวลาเตรียมข้อมูล 1 วันก่อนคุยกับคุณสมศรีอีกครั้ง อาจารย์ถามว่าคุณจะเริ่มหาข้อมูลจากที่ใด",
+      "questions": [
+        {
+          "id": "s1-q2.1",
+          "prompt": "จงเลือก **แหล่งข้อมูล 2 ประเภท** (เช่น standard textbook, narrative review, guideline, systematic review, original article) ที่เหมาะกับคำถามนี้มากที่สุด และให้เหตุผลโดยอ้างอิง **4 key factors** ในการเลือกแหล่งข้อมูล",
+          "objective": 2,
+          "points": 4,
+          "modelAnswer": "1) Clinical practice guideline ด้าน knee OA (เช่น ของสมาคมวิชาชีพ) — credibility สูง ผ่านการกลั่นกรองจากผู้เชี่ยวชาญ และ ready to use มากที่สุด บอกตำแหน่งของ NSAID และ supplement ไว้ชัด\n2) Systematic review/meta-analysis ของ RCT ที่เปรียบเทียบ curcumin กับ NSAID — specific ตรงคำถาม recency ดีกว่า textbook รวมหลักฐานหลายงาน credibility สูงหากทำตามมาตรฐาน\n\nไม่เลือก textbook เป็นหลัก เพราะ recency ต่ำและเนื้อหา general เกินไปสำหรับคำถามเฉพาะเรื่อง curcumin",
+          "rubric": [
+            { "text": "เลือกแหล่งที่เหมาะ 2 ประเภท (guideline / SR-MA / original article RCT)", "points": 1 },
+            { "text": "อ้าง Credibility ได้ถูกต้อง", "points": 1 },
+            { "text": "อ้าง Recency หรือ General vs Specificity ได้ถูกต้อง", "points": 1 },
+            { "text": "อ้าง Comprehensibility/ready to use หรืออธิบายเหตุผลที่ไม่เลือกแหล่งอื่น", "points": 1 }
+          ],
+          "keywords": ["guideline", "systematic review", "credibility", "recency", "specific", "comprehensibility", "ready to use"]
+        },
+        {
+          "id": "s1-q2.2",
+          "prompt": "จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของการใช้ **clinical practice guideline** ในการตอบคำถามของคุณสมศรี",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. Credibility สูง ผ่านการประเมินหลักฐานอย่างเป็นระบบโดยคณะผู้เชี่ยวชาญ\n2. Ready to use — มีคำแนะนำพร้อมใช้และ strength of recommendation นำไปใช้กับผู้ป่วยได้ทันที\n\nข้อจำกัด\n1. Recency — กว่าจะออก/ปรับปรุงใช้เวลาหลายปี อาจยังไม่รวมงานวิจัย curcumin ล่าสุด\n2. เป็นคำแนะนำสำหรับประชากรทั่วไป (general) อาจไม่ตอบคำถามเฉพาะเจาะจง เช่น curcumin เทียบตรงกับ ibuprofen หรือบริบทผู้ป่วยไทย และอาจมี conflict of interest ของผู้จัดทำ",
+          "rubric": [
+            { "text": "ข้อดีที่ 1 ถูกต้อง (เช่น credibility สูง/ผ่านการกลั่นกรอง)", "points": 1 },
+            { "text": "ข้อดีที่ 2 ถูกต้อง (เช่น ready to use/มี strength of recommendation)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 1 ถูกต้อง (เช่น recency ต่ำ/update ช้า)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 2 ถูกต้อง (เช่น general/ไม่ตรงบริบท/COI)", "points": 1 }
+          ],
+          "keywords": ["credibility", "ready to use", "recommendation", "recency", "update", "general", "context"]
+        },
+        {
+          "id": "s1-q2.3",
+          "prompt": "คุณสมศรีส่งลิงก์ **คลิป TikTok** มาให้ดู จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของคลิปวิดีโอใน social media ในฐานะแหล่งข้อมูลสุขภาพ",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. Comprehensibility สูง เข้าใจง่าย เข้าถึงได้ฟรีและรวดเร็ว\n2. Recency สูง สะท้อนสิ่งที่ผู้ป่วยกำลังสนใจ ใช้เป็นจุดเริ่มต้นสนทนากับผู้ป่วยได้\n\nข้อจำกัด\n1. Credibility ต่ำ — ไม่ผ่าน peer review ไม่ทราบคุณวุฒิผู้ผลิต มักไม่อ้างอิงหลักฐาน\n2. มี conflict of interest/โฆษณาแฝง (ขายผลิตภัณฑ์) และอาจ overstatement หรือข้อมูลผิด อัลกอริทึมเลือกเนื้อหาที่ดึงดูด ไม่ใช่เนื้อหาที่ถูกต้อง",
+          "rubric": [
+            { "text": "ข้อดีที่ 1 (เข้าใจง่าย/comprehensibility)", "points": 1 },
+            { "text": "ข้อดีที่ 2 (เข้าถึงง่าย/ทันสมัย/ใช้เปิดบทสนทนา)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 1 (credibility ต่ำ/ไม่มี peer review/ไม่มีอ้างอิง)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 2 (COI/โฆษณา/overstatement/misinformation)", "points": 1 }
+          ],
+          "keywords": ["comprehensibility", "credibility", "peer review", "conflict of interest", "โฆษณา", "misinformation", "overstatement"]
+        }
+      ]
+    },
+    {
+      "id": "s1-p3",
+      "title": "ตอนที่ 3 · สืบค้นด้วย PubMed",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "คุณตัดสินใจสืบค้นงานวิจัยด้วยตัวเองใน PubMed",
+      "questions": [
+        {
+          "id": "s1-q3.1",
+          "prompt": "จาก PICO ในข้อ 1.1 จงแยก **concept** ที่จะใช้สืบค้น และกำหนด **key search terms** ของแต่ละ concept ทั้ง **MeSH term** และ **free-text term** อย่างน้อย concept ละ 2 คำ",
+          "objective": 4,
+          "points": 4,
+          "modelAnswer": "Concept 1 (P): \"Osteoarthritis, Knee\"[MeSH], knee osteoarthritis[tiab], gonarthrosis[tiab], \"knee OA\"[tiab]\nConcept 2 (I): \"Curcumin\"[MeSH], curcumin*[tiab], turmeric[tiab], \"Curcuma longa\"[tiab]\nConcept 3 (C, ใส่หรือไม่ก็ได้): \"Anti-Inflammatory Agents, Non-Steroidal\"[MeSH], NSAID*[tiab], ibuprofen[tiab]\n\nไม่จำเป็นต้องใส่ O เป็น concept เพราะจะทำให้ผลลัพธ์แคบเกินไป",
+          "rubric": [
+            { "text": "แยก concept ได้ถูกต้องจาก PICO (อย่างน้อย P และ I)", "points": 1 },
+            { "text": "ใช้ MeSH term ที่ถูกต้องอย่างน้อย 1 concept", "points": 1 },
+            { "text": "มี free-text/synonym ใน [tiab] ครบแต่ละ concept", "points": 1 },
+            { "text": "ใช้ truncation (*) หรือ phrase \" \" เหมาะสม หรืออธิบายว่าไม่ควรใส่ O", "points": 1 }
+          ],
+          "keywords": ["MeSH", "tiab", "Osteoarthritis, Knee", "curcumin", "turmeric", "NSAID", "concept"]
+        },
+        {
+          "id": "s1-q3.2",
+          "prompt": "จงเขียน **search string** สำหรับ PubMed โดยใช้ Boolean operators ให้ถูกต้อง",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "(\"Osteoarthritis, Knee\"[MeSH] OR \"knee osteoarthritis\"[tiab] OR gonarthrosis[tiab])\nAND\n(\"Curcumin\"[MeSH] OR curcumin*[tiab] OR turmeric[tiab] OR \"Curcuma longa\"[tiab])\n\n(อาจ AND กับ concept NSAID หากต้องการเฉพาะงานที่เปรียบเทียบกับ NSAID)",
+          "rubric": [
+            { "text": "ใช้ OR เชื่อมคำภายใน concept เดียวกัน", "points": 1 },
+            { "text": "ใช้ AND เชื่อมระหว่าง concept", "points": 1 },
+            { "text": "ใส่วงเล็บถูกต้อง และ field tag/MeSH ถูก syntax", "points": 1 }
+          ],
+          "keywords": ["OR", "AND", "MeSH", "tiab", "curcumin", "knee"]
+        },
+        {
+          "id": "s1-q3.3",
+          "prompt": "เมื่อสืบค้นพบผลลัพธ์ **1,240 รายการ** ซึ่งมากเกินกว่าจะอ่านได้ จงบอก **3 วิธี** ในการ narrow ผลการสืบค้นให้ตรงคำถามมากขึ้น",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "1. ใช้ filter article type เป็น Randomized Controlled Trial / Systematic Review / Meta-Analysis\n2. ใช้ PubMed Clinical Queries (Therapy, narrow) หรือ filter ปีที่ตีพิมพ์ ภาษา และ Humans/Aged\n3. เพิ่ม concept ที่สาม (NSAID/ibuprofen) ด้วย AND หรือจำกัดคำค้นไปที่ MeSH Major Topic [majr] / ค้นเฉพาะ [ti]\n\n(ไม่ควรใช้ NOT พร่ำเพรื่อเพราะอาจตัดงานที่เกี่ยวข้องออก)",
+          "rubric": [
+            { "text": "วิธีที่ 1 ถูกต้อง (เช่น filter article type/study design)", "points": 1 },
+            { "text": "วิธีที่ 2 ถูกต้อง (เช่น Clinical Queries/filter ปี/อายุ/ภาษา)", "points": 1 },
+            { "text": "วิธีที่ 3 ถูกต้อง (เช่น เพิ่ม concept ด้วย AND/[majr]/[ti])", "points": 1 }
+          ],
+          "keywords": ["filter", "Randomized Controlled Trial", "Systematic Review", "Clinical Queries", "AND", "majr", "Aged"]
+        }
+      ]
+    },
+    {
+      "id": "s1-p4",
+      "title": "ตอนที่ 4 · ใช้ AI ช่วยสืบค้น",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "เพื่อนแนะนำให้ลองใช้ AI tools ช่วยหาและสรุปงานวิจัย เพราะเร็วกว่า PubMed มาก",
+      "questions": [
+        {
+          "id": "s1-q4.1",
+          "prompt": "จงเลือก **AI tool 2 ชนิด** ที่เหมาะกับงานนี้ ระบุว่าใช้ในรูปแบบใด (information retrieval / literature searching / synthesize) และอธิบายเหตุผลที่เลือก",
+          "objective": 5,
+          "points": 4,
+          "modelAnswer": "1. Elicit หรือ Consensus — ใช้แบบ literature searching: ถามด้วยคำถามภาษาธรรมชาติ ได้รายการงานวิจัยพร้อมสรุปผลและ study design แต่ละงาน (Consensus มี Consensus Meter บอกทิศทางของหลักฐาน)\n2. NotebookLM — ใช้แบบ synthesize: อัปโหลด full text ของ SR/RCT ที่คัดเลือกเองแล้วให้สรุปพร้อม reference กลับไปยังแหล่ง ลด hallucination เพราะตอบจากเอกสารที่เราเลือก\n\n(Gemini Deep Research/Perplexity ใช้แบบ information retrieval หาภาพรวมเร็ว ๆ ได้ แต่ต้องตรวจ reference)",
+          "rubric": [
+            { "text": "เลือก tool ที่ 1 เหมาะสมกับงานสืบค้นงานวิจัย", "points": 1 },
+            { "text": "เลือก tool ที่ 2 เหมาะสม", "points": 1 },
+            { "text": "ระบุรูปแบบการใช้ (retrieval/searching/synthesize) ได้ถูกต้อง", "points": 1 },
+            { "text": "ให้เหตุผลตามคุณสมบัติของ tool (เช่น อ้างอิงงานวิจัย, ตอบจากแหล่งที่เลือก)", "points": 1 }
+          ],
+          "keywords": ["Elicit", "Consensus", "NotebookLM", "SciSpace", "literature searching", "synthesize", "reference"]
+        },
+        {
+          "id": "s1-q4.2",
+          "prompt": "จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของการใช้ AI-assisted search tool (เช่น Elicit, Consensus) เทียบกับการสืบค้นแบบ traditional ใน PubMed",
+          "objective": 6,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. Speed — เร็วมาก ใช้คำถามภาษาธรรมชาติได้ ไม่ต้องสร้าง search string\n2. Skill requirement ต่ำ–ปานกลาง และมี novel discovery potential สูง สรุปผลแต่ละงานให้ทันที\n\nข้อจำกัด\n1. ใช้ Semantic Scholar corpus — English only และอ่าน full text ได้เฉพาะ open access อาจพลาดงานสำคัญ\n2. Transparency ต่ำ/accuracy variable — ไม่รู้ว่าคัดงานอย่างไร ทำซ้ำ (reproduce) ไม่ได้ และอาจ hallucinate สรุปผิดจากต้นฉบับ ยังไม่เป็นที่ยอมรับในงานวิชาการ (เช่น ใช้แทน systematic search ไม่ได้)",
+          "rubric": [
+            { "text": "ข้อดีที่ 1 (speed/ใช้ภาษาธรรมชาติ)", "points": 1 },
+            { "text": "ข้อดีที่ 2 (skill ต่ำ/สรุปให้/novel discovery)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 1 (Semantic Scholar: English only/open access only)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 2 (transparency ต่ำ/hallucination/reproducibility/acceptance)", "points": 1 }
+          ],
+          "keywords": ["speed", "Semantic Scholar", "English only", "open access", "transparency", "hallucination", "reproduc"]
+        },
+        {
+          "id": "s1-q4.3",
+          "prompt": "แพทย์ประจำบ้านอีกคนจะ **copy บันทึกการตรวจและผล lab ของคุณสมศรีพร้อมชื่อและ HN** ใส่ ChatGPT เพื่อขอให้ช่วยตัดสินใจเรื่องยา คุณจะแนะนำอย่างไรตามหลักการใช้ AI ของคณะ และการกระทำนี้เสี่ยงต่อข้อจำกัดใดของ AI",
+          "objective": 6,
+          "points": 3,
+          "modelAnswer": "ไม่ควรทำ เพราะห้ามนำข้อมูลผู้ป่วยที่ระบุตัวตนได้เข้า AI ภายนอก (data privacy, PDPA) หากจำเป็นต้อง de-identify ก่อน\n\nนอกจากนี้ต้องไม่ใช้ AI แทนการตัดสินใจทางคลินิกของตนเอง แพทย์ยังต้องรับผิดชอบต่อเนื้อหาทั้งหมด ระวัง automation bias/AI dependency และ hallucination จึงต้องตรวจสอบกับหลักฐานจริง และชี้แจงเมื่อใช้ AI",
+          "rubric": [
+            { "text": "ระบุว่าห้ามใส่ข้อมูลผู้ป่วยที่ระบุตัวตนได้ (PDPA/data privacy)", "points": 1 },
+            { "text": "ไม่ใช้ AI แทนการตัดสินใจ/ต้องรับผิดชอบต่อเนื้อหาเอง", "points": 1 },
+            { "text": "ระบุข้อจำกัดของ AI ที่เกี่ยวข้องอย่างน้อย 1 ข้อ (automation bias/dependency/hallucination)", "points": 1 }
+          ],
+          "keywords": ["PDPA", "privacy", "de-identify", "รับผิดชอบ", "automation bias", "dependency", "hallucination"]
+        }
+      ]
+    },
+    {
+      "id": "s1-p5",
+      "title": "ช่วงแจกเอกสาร",
+      "minutes": 5,
+      "kind": "handout",
+      "questions": []
+    },
+    {
+      "id": "s1-p6",
+      "title": "ตอนที่ 5 · อ่านงานวิจัย",
+      "minutes": 33,
+      "kind": "questions",
+      "stem": "คุณพบงานวิจัยด้านล่างจากการสืบค้น (ดูเอกสาร print-out) และต้องประเมินว่าจะใช้ตอบคุณสมศรีได้หรือไม่",
+      "paper": {
+        "title": "Curcuma longa extract versus ibuprofen for knee osteoarthritis pain in older adults: a 8-week comparative trial",
+        "authors": "Fictional A, Example B, Sample C",
+        "journal": "Journal of Practice Studies (fictional) 2025;12:44–51",
+        "sections": [
+          { "heading": "Background", "text": "NSAIDs are commonly used for knee osteoarthritis (OA) but cause gastrointestinal (GI) adverse effects. We evaluated whether a standardized Curcuma longa extract is an effective and safer alternative." },
+          { "heading": "Methods", "text": "Adults aged ≥60 years with symptomatic knee OA were recruited from a single orthopedic clinic. Participants chose to receive either curcumin extract 1,000 mg/day (n=42) or ibuprofen 1,200 mg/day (n=38) for 8 weeks. Treatment was open-label. Participants who did not complete follow-up were excluded from the analysis. The primary outcome was change in WOMAC pain score (0–20) at 8 weeks. Secondary outcomes were GI adverse events." },
+          { "heading": "Results", "text": "Of 80 participants, 66 completed the study (curcumin 30, ibuprofen 36); 10 of the 12 dropouts in the curcumin group cited lack of improvement. Mean WOMAC pain reduction was 5.2 in the curcumin group and 6.1 in the ibuprofen group (mean difference 0.9; 95% CI −1.8 to 3.6). GI adverse events occurred in 3% versus 14% (OR 0.19; 95% CI 0.02 to 1.71)." },
+          { "heading": "Conclusion", "text": "Curcumin is as effective as ibuprofen and significantly safer for the stomach. Curcumin should replace NSAIDs as first-line therapy for older adults with knee OA." }
+        ],
+        "footnote": "Funding: This study was supported by a herbal supplement manufacturer that produces the curcumin extract used."
+      },
+      "questions": [
+        {
+          "id": "s1-q6.1",
+          "prompt": "งานวิจัยนี้ใช้ **study design** อะไร จงให้เหตุผลจาก abstract อย่างน้อย 2 ประเด็น",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "เป็น non-randomized controlled trial (quasi-experimental, open-label) — เป็น interventional study เพราะผู้วิจัยให้การรักษาและติดตามผลไปข้างหน้า มีกลุ่มเปรียบเทียบ 2 กลุ่ม แต่ไม่มีการสุ่ม เพราะ \"participants chose\" การรักษาเอง และไม่มีการปกปิด (open-label)",
+          "rubric": [
+            { "text": "ระบุ non-randomized (controlled) trial / quasi-experimental", "points": 1 },
+            { "text": "เหตุผล: เป็น intervention มีกลุ่มเปรียบเทียบ ติดตามไปข้างหน้า", "points": 1 },
+            { "text": "เหตุผล: ไม่สุ่ม (ผู้ป่วยเลือกเอง) และ open-label", "points": 1 }
+          ],
+          "keywords": ["non-randomized", "quasi", "open-label", "intervention", "chose", "ไม่สุ่ม"]
+        },
+        {
+          "id": "s1-q6.2",
+          "prompt": "จงระบุ **PICO ของงานวิจัยนี้** และเปรียบเทียบกับ PICO ของคำถามคุณ (ข้อ 1.1) ว่าตรงกันหรือไม่",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "P: ผู้ใหญ่อายุ ≥60 ปี ที่เป็น symptomatic knee OA จากคลินิกออร์โธปิดิกส์แห่งเดียว\nI: curcumin extract 1,000 mg/วัน 8 สัปดาห์\nC: ibuprofen 1,200 mg/วัน\nO: การลดลงของ WOMAC pain score ที่ 8 สัปดาห์ และ GI adverse events\n\nเทียบกับคำถาม: P, I, C, O ตรงกันในภาพรวม (relevance สูง) แต่ P ของงานไม่ได้เลือกผู้ที่มีอาการ GI จาก NSAID แบบคุณสมศรี และติดตามแค่ 8 สัปดาห์ ซึ่งสั้นสำหรับโรคเรื้อรัง",
+          "rubric": [
+            { "text": "P และ I ถูกต้อง", "points": 1 },
+            { "text": "C ถูกต้อง", "points": 1 },
+            { "text": "O ถูกต้อง (WOMAC pain + GI adverse events)", "points": 1 },
+            { "text": "เปรียบเทียบกับ PICO ของคำถามและชี้ความต่างได้อย่างน้อย 1 ประเด็น", "points": 1 }
+          ],
+          "keywords": ["≥60", "knee", "curcumin", "ibuprofen", "WOMAC", "GI", "8 สัปดาห์"]
+        },
+        {
+          "id": "s1-q6.3",
+          "prompt": "จงแปลผล **primary outcome** และ **GI adverse events** โดยใช้ค่า 95% CI ที่รายงาน ผลนี้สนับสนุนข้อสรุปของผู้วิจัยหรือไม่",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "Primary outcome: mean difference 0.9 (95% CI −1.8 ถึง 3.6) CI คร่อม 0 จึงไม่มีความแตกต่างอย่างมีนัยสำคัญทางสถิติ แต่ไม่ได้แปลว่า \"as effective as\" เพราะงานไม่ได้ออกแบบเป็น non-inferiority trial และไม่ได้กำหนด margin\n\nGI adverse events: OR 0.19 (95% CI 0.02 ถึง 1.71) CI คร่อม 1 จึงไม่มีนัยสำคัญทางสถิติ ข้อสรุป \"significantly safer\" จึงไม่ถูกต้อง CI กว้างมากแสดงว่า sample size เล็ก\n\nสรุป: ผลไม่สนับสนุนข้อสรุปของผู้วิจัย เป็น overstatement",
+          "rubric": [
+            { "text": "แปล MD: CI คร่อม 0 = ไม่มีนัยสำคัญ", "points": 1 },
+            { "text": "อธิบายว่าไม่มีนัยสำคัญ ≠ เท่าเทียม (ไม่ใช่ non-inferiority design)", "points": 1 },
+            { "text": "แปล OR: CI คร่อม 1 = ไม่มีนัยสำคัญ, CI กว้าง", "points": 1 },
+            { "text": "สรุปว่าข้อสรุปของผู้วิจัยเป็น overstatement", "points": 1 }
+          ],
+          "keywords": ["คร่อม 0", "คร่อม 1", "ไม่มีนัยสำคัญ", "non-inferiority", "overstatement", "CI กว้าง", "sample size"]
+        },
+        {
+          "id": "s1-q6.4",
+          "prompt": "จงบอก **ข้อจำกัดของงานวิจัยนี้อย่างน้อย 4 ข้อ** ที่มีผลต่อความน่าเชื่อถือของผลการศึกษา",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "1. Non-randomized — ผู้ป่วยเลือกการรักษาเอง เกิด selection bias/confounding (เช่น คนที่เลือกสมุนไพรอาจปวดน้อยกว่า)\n2. Open-label กับ outcome ที่เป็นอัตวิสัย (pain score) เกิด performance/detection bias\n3. ตัดผู้ที่ drop out ออกจากการวิเคราะห์ (per-protocol, ไม่ใช่ intention-to-treat) และ drop out ในกลุ่ม curcumin ส่วนใหญ่เพราะไม่ดีขึ้น → ผลดูดีเกินจริง (attrition bias)\n4. Sample size เล็ก CI กว้าง ไม่มี power พอสำหรับ adverse events\n5. ติดตามแค่ 8 สัปดาห์, single center → generalizability จำกัด\n6. Funding จากบริษัทผู้ผลิต → conflict of interest และ conclusion overstatement",
+          "rubric": [
+            { "text": "ไม่สุ่ม/selection bias/confounding", "points": 1 },
+            { "text": "Open-label กับ subjective outcome", "points": 1 },
+            { "text": "ตัดผู้ drop out ออกอย่างลำเอียง (ไม่ใช่ ITT)", "points": 1 },
+            { "text": "อีกอย่างน้อย 1 ข้อ: sample size เล็ก/follow-up สั้น/single center/COI จาก funding", "points": 1 }
+          ],
+          "keywords": ["non-randomized", "selection bias", "open-label", "intention-to-treat", "drop out", "sample size", "conflict of interest", "single center"]
+        },
+        {
+          "id": "s1-q6.5",
+          "prompt": "จากหลักฐานนี้ คุณจะ **ให้คำแนะนำคุณสมศรี** อย่างไร และควรหาหลักฐานแบบใดเพิ่มเติม",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "งานนี้มีความเกี่ยวข้องกับคำถาม (PICO ใกล้เคียง) แต่คุณภาพต่ำ จึงยังไม่ควรแนะนำให้เลิก NSAID แล้วใช้ curcumin แทนโดยอ้างงานนี้\n\nคำแนะนำ: อธิบายว่าหลักฐานยังไม่ชัดเจน พิจารณาทางเลือกที่มีหลักฐานดีกว่าในการลดความเสี่ยง GI ตาม guideline เช่น topical NSAID หรือเพิ่ม PPI ร่วมกับ non-drug therapy (ลดน้ำหนัก, ออกกำลังกาย) หากผู้ป่วยต้องการลอง curcumin ให้ตัดสินใจร่วมกัน (shared decision making) พร้อมติดตามผล\n\nหลักฐานเพิ่มเติม: RCT ที่ double-blind, ใช้ intention-to-treat, ไม่ได้รับทุนจากผู้ผลิต หรือ systematic review/meta-analysis ของ RCT",
+          "rubric": [
+            { "text": "สรุปว่ายังไม่ควรเปลี่ยนการรักษาตามงานนี้เพราะคุณภาพหลักฐานต่ำ", "points": 1 },
+            { "text": "ให้คำแนะนำที่ปลอดภัยและเหมาะกับผู้ป่วย (เช่น ทางเลือกตาม guideline/shared decision making)", "points": 1 },
+            { "text": "ระบุหลักฐานที่ควรหาเพิ่ม (RCT blinded/ITT หรือ SR-MA)", "points": 1 }
+          ],
+          "keywords": ["คุณภาพต่ำ", "guideline", "topical NSAID", "PPI", "shared decision", "RCT", "systematic review"]
+        }
+      ]
+    }
+  ]
+}

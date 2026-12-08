@@ -1,0 +1,290 @@
+{
+  "id": "set4-ckd-drug",
+  "title": "ยาเบาหวานกลุ่มใหม่กับโรคไตเรื้อรัง",
+  "category": "clinical",
+  "summary": "ผู้ป่วยเบาหวานชนิดที่ 2 ที่เริ่มมีโรคไตเรื้อรัง ถามว่ายากลุ่ม SGLT2 inhibitor ช่วยชะลอไตเสื่อมได้จริงหรือไม่ หลังลูกสาวเจอคำตอบ \"ยามหัศจรรย์\" จาก AI chatbot",
+  "sections": [
+    {
+      "id": "s4-p1",
+      "title": "ตอนที่ 1 · ตั้งคำถามจากสถานการณ์",
+      "minutes": 14,
+      "kind": "questions",
+      "stem": "**คุณประเสริฐ** อายุ 55 ปี เป็น type 2 diabetes มา 8 ปี และ hypertension กิน metformin 1,000 mg วันละ 2 ครั้ง และ losartan 50 mg วันละครั้ง ผลตรวจล่าสุด HbA1c 7.6%, eGFR 52 mL/min/1.73 m², urine albumin-to-creatinine ratio (UACR) 180 mg/g แพทย์บอกว่าเริ่มมี **chronic kidney disease (CKD)**\n\nลูกสาวของคุณประเสริฐถาม AI chatbot แล้วได้คำตอบว่า \"ยาเบาหวานกลุ่มใหม่ SGLT2 inhibitor ทำให้ไตกลับมาปกติได้ 100% และแทบไม่มีผลข้างเคียง\" คุณประเสริฐจึงถามว่า **ถ้าเพิ่มยากลุ่มนี้จากที่กิน metformin อยู่ จะช่วยชะลอไตเสื่อมได้จริงไหม** และ **ยานี้มีอันตรายอะไรบ้าง** เพราะเพื่อนบอกว่ากินแล้วติดเชื้อที่อวัยวะเพศ แพทย์ประจำบ้านมอบหมายให้คุณหาหลักฐานมาตอบ",
+      "questions": [
+        {
+          "id": "s4-q1.1",
+          "prompt": "จงเขียน **therapy question** หนึ่งข้อที่ตอบได้ด้วยการสืบค้น โดยแยกองค์ประกอบตาม **PICO** ให้ครบ",
+          "objective": 1,
+          "points": 4,
+          "modelAnswer": "P: ผู้ใหญ่ที่เป็น type 2 diabetes ร่วมกับ chronic kidney disease ระยะเริ่มต้น (มี albuminuria) ที่ได้ metformin อยู่\nI: เพิ่ม SGLT2 inhibitor ร่วมกับ metformin (และ standard care เช่น ACEI/ARB)\nC: metformin + standard care ต่อเพียงอย่างเดียว (หรือ placebo)\nO: การดำเนินโรคไตที่มีความสำคัญต่อผู้ป่วย เช่น kidney failure (ต้อง dialysis), eGFR ลดลง ≥40–50% หรือเสียชีวิตจากโรคไต/หัวใจ (อาจมี albuminuria เป็น secondary outcome)\n\nClinical question: ในผู้ป่วย type 2 diabetes ที่มี CKD ระยะเริ่มต้นซึ่งได้ metformin อยู่ การเพิ่ม SGLT2 inhibitor เทียบกับการรักษาเดิม ช่วยลดความเสี่ยงของ kidney failure หรือการลดลงของ eGFR อย่างมีนัยสำคัญหรือไม่",
+          "rubric": [
+            { "text": "P ระบุกลุ่มผู้ป่วยชัดเจน (T2DM + CKD ระยะเริ่มต้น/albuminuria ที่ได้ metformin)", "points": 1 },
+            { "text": "I = เพิ่ม SGLT2 inhibitor ร่วมกับ metformin", "points": 1 },
+            { "text": "C = metformin/standard care เดิม หรือ placebo", "points": 1 },
+            { "text": "O วัดได้และสำคัญต่อผู้ป่วย (kidney failure/eGFR decline/death) และเขียนเป็นประโยคคำถามที่สมบูรณ์", "points": 1 }
+          ],
+          "keywords": ["type 2 diabetes", "chronic kidney disease", "SGLT2 inhibitor", "metformin", "placebo", "kidney failure", "eGFR"]
+        },
+        {
+          "id": "s4-q1.2",
+          "prompt": "คุณประเสริฐกังวลเรื่อง **อันตรายของยา** ด้วย จงเขียน **harm question** หนึ่งข้อตาม PICO แล้วระบุว่า **study design** ใดเหมาะสมที่สุดในการตอบ harm question นี้ และแตกต่างจาก study design ที่เหมาะกับ therapy question ในข้อ 1.1 อย่างไร",
+          "objective": 1,
+          "points": 4,
+          "modelAnswer": "Harm question: ในผู้ป่วย type 2 diabetes ที่มี CKD (P) การได้รับ SGLT2 inhibitor (I) เทียบกับไม่ได้รับ/placebo (C) เพิ่มความเสี่ยงของ genital mycotic infection, urinary tract infection หรือ diabetic ketoacidosis (O) หรือไม่\n\nStudy design:\n- ผลข้างเคียงที่ **พบบ่อย** (เช่น genital mycotic infection) ตอบได้จาก RCT หรือ systematic review/meta-analysis ของ RCT\n- ผลข้างเคียงที่ **พบน้อยหรือเกิดระยะยาว** (เช่น diabetic ketoacidosis) RCT มักมีขนาดเล็กและติดตามสั้นเกินไป จึงต้องใช้ **cohort study** ขนาดใหญ่ (เช่น ข้อมูล real-world/registry) หรือ **case-control study** ถ้าผลลัพธ์หายากมาก (รายงานเป็น OR)\n\nต่างจาก therapy question ที่ design ที่ดีที่สุดคือ RCT/SR-MA ของ RCT เพราะการสุ่มลด confounding ได้ดีที่สุด ส่วน harm question อาจทำ RCT ไม่ได้ทั้งในแง่จริยธรรม (ไม่สามารถสุ่มให้คนรับอันตราย) และในแง่ขนาดตัวอย่าง",
+          "rubric": [
+            { "text": "เขียน harm question ครบ PICO โดย O เป็นผลข้างเคียงที่ชัดเจน (genital infection/UTI/DKA)", "points": 1 },
+            { "text": "ระบุว่าเป็น harm question (foreground)", "points": 1 },
+            { "text": "เลือก cohort (หรือ case-control สำหรับผลลัพธ์ที่หายาก) สำหรับผลข้างเคียงที่พบน้อย/ระยะยาว พร้อมเหตุผล", "points": 1 },
+            { "text": "อธิบายความต่างจาก therapy question (RCT/SR-MA เหมาะกับ therapy; RCT เล็ก/สั้น/ทำไม่ได้ทางจริยธรรมสำหรับ harm)", "points": 1 }
+          ],
+          "keywords": ["harm", "cohort", "case-control", "RCT", "ketoacidosis", "genital", "rare", "จริยธรรม"]
+        }
+      ]
+    },
+    {
+      "id": "s4-p2",
+      "title": "ตอนที่ 2 · เลือกแหล่งข้อมูลและฐานข้อมูล",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "คุณมีเวลา 2 วันก่อนพบคุณประเสริฐอีกครั้ง อาจารย์ที่ปรึกษาเป็นเภสัชวิทยาคลินิกแนะนำว่า \"คำถามเรื่องยา โดยเฉพาะเรื่อง adverse drug reaction ลองค้น Embase ด้วยนะ ไม่ใช่แค่ PubMed\"",
+      "questions": [
+        {
+          "id": "s4-q2.1",
+          "prompt": "จงเลือก **แหล่งข้อมูล 2 ประเภท** (standard textbook, narrative review, guideline/recommendation, systematic review, original article) ที่เหมาะกับการตอบ therapy question ของคุณประเสริฐมากที่สุด และให้เหตุผลโดยอ้างอิง **4 key factors** ในการเลือกแหล่งข้อมูล",
+          "objective": 2,
+          "points": 4,
+          "modelAnswer": "1) **Clinical practice guideline** ด้านเบาหวานและโรคไต — Credibility สูง ผ่านการประเมินหลักฐานโดยคณะผู้เชี่ยวชาญ และ ready to use มากที่สุด บอกได้ว่าผู้ป่วยแบบใดควรได้ SGLT2 inhibitor และต้องระวังอะไร\n2) **Systematic review/meta-analysis ของ RCT** ที่ศึกษา SGLT2 inhibitor ในผู้ป่วย T2DM + CKD — Specific ตรงคำถาม Recency ดีกว่า textbook รวมผลหลาย RCT ทำให้มี power พอดู kidney outcome และผลข้างเคียง\n\nไม่เลือก standard textbook เป็นหลัก เพราะ Recency ต่ำที่สุด (ยากลุ่มนี้มีหลักฐานใหม่ออกมาต่อเนื่อง) และเนื้อหา general เกินไป ส่วน original article ใหม่ล่าสุดมี Recency สูงสุดแต่ต้อง appraise เอง และ Comprehensibility ต่ำกว่า",
+          "rubric": [
+            { "text": "เลือกแหล่งที่เหมาะ 2 ประเภท (guideline / SR-MA / original article RCT)", "points": 1 },
+            { "text": "อ้าง Credibility ได้ถูกต้อง", "points": 1 },
+            { "text": "อ้าง Recency หรือ General vs Specificity ได้ถูกต้อง", "points": 1 },
+            { "text": "อ้าง Comprehensibility/ready to use หรืออธิบายเหตุผลที่ไม่เลือกแหล่งอื่น (เช่น textbook recency ต่ำ)", "points": 1 }
+          ],
+          "keywords": ["guideline", "systematic review", "credibility", "recency", "specific", "comprehensibility", "ready to use"]
+        },
+        {
+          "id": "s4-q2.2",
+          "prompt": "จงอธิบายว่าเหตุใดอาจารย์จึงแนะนำให้ค้น **Embase** เพิ่มจาก **PubMed/MEDLINE** สำหรับคำถามเรื่องยาและผลข้างเคียงของยา และเหตุใด **Google Scholar** จึงไม่ควรเป็นฐานข้อมูลหลักสำหรับการสืบค้นอย่างเป็นระบบ",
+          "objective": 2,
+          "points": 3,
+          "modelAnswer": "Embase: เป็นฐานข้อมูลที่เน้นด้าน **pharmacology** และ drug research ครอบคลุม MEDLINE เกือบทั้งหมดและมีวารสารที่ไม่อยู่ใน MEDLINE เพิ่ม โดยเฉพาะ **European journals** และ conference abstracts และใช้ **Emtree** ซึ่งมีคำศัพท์เรื่องยาละเอียดกว่า MeSH (มีชื่อยา ชื่อ generic/สารเคมี และ subheading เช่น adverse drug reaction) จึงหางานเรื่อง adverse drug reaction ได้ครบกว่า ช่วยลดโอกาสพลาดหลักฐานด้าน harm\n\nPubMed/MEDLINE: ฟรี ใช้ MeSH เป็นฐานหลักที่ควรค้นเสมอ แต่ coverage ด้านยาและวารสารยุโรปน้อยกว่า Embase\n\nGoogle Scholar: ค้นง่ายและกว้าง แต่ไม่มี controlled vocabulary (ไม่มี MeSH/Emtree) ไม่มี filter ตาม study design การจัดลำดับไม่โปร่งใส ปน grey literature และแหล่งที่ไม่ผ่าน peer review และทำซ้ำ (reproduce) ไม่ได้ จึงไม่เหมาะเป็นฐานหลัก",
+          "rubric": [
+            { "text": "Embase เด่นด้าน pharmacology/ยา/adverse drug reaction และมีวารสารยุโรป/conference abstracts เพิ่มเติมจาก MEDLINE", "points": 1 },
+            { "text": "ระบุ Emtree (คำศัพท์ด้านยาละเอียดกว่า MeSH) หรือเปรียบเทียบกับ PubMed (ฟรี, MeSH, coverage ด้านยาน้อยกว่า) ได้ถูกต้อง", "points": 1 },
+            { "text": "Google Scholar: ไม่มี controlled vocabulary/filter, ranking ไม่โปร่งใส, ปนแหล่งไม่ผ่าน peer review หรือ reproduce ไม่ได้", "points": 1 }
+          ],
+          "keywords": ["Embase", "pharmacology", "Emtree", "MeSH", "European", "adverse drug reaction", "Google Scholar", "reproduc"]
+        },
+        {
+          "id": "s4-q2.3",
+          "prompt": "จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของการใช้ **Embase** ในการสืบค้นหลักฐานเพื่อตอบคำถามของคุณประเสริฐ",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. Coverage ด้านยาและ pharmacology กว้างกว่า PubMed รวมวารสารยุโรปและ conference abstracts ทำให้พบงานด้าน harm/adverse drug reaction ที่ PubMed อาจไม่มี\n2. **Emtree** มีคำศัพท์ยาและผลข้างเคียงละเอียด (เช่น drug name, subheading adverse drug reaction) ช่วยให้ค้นได้แม่นยำและครบถ้วน (sensitivity สูง) เหมาะกับการทำ systematic search\n\nข้อจำกัด\n1. **ต้องเสียค่าใช้จ่าย** (subscription) เข้าถึงได้ผ่านสถาบันเท่านั้น\n2. ผลการค้นหามีจำนวนมากและซ้ำกับ MEDLINE ต้องคัดกรองนาน conference abstracts ยังไม่ผ่าน peer review เต็มรูปแบบ (credibility ต่ำกว่า full article) และ syntax/Emtree ต่างจาก PubMed ต้องใช้ทักษะเพิ่ม (skill requirement สูง)",
+          "rubric": [
+            { "text": "ข้อดีที่ 1 ถูกต้อง (coverage ด้านยา/pharmacology/วารสารยุโรป/conference abstracts)", "points": 1 },
+            { "text": "ข้อดีที่ 2 ถูกต้อง (Emtree ละเอียดด้านยาและผลข้างเคียง/ค้นได้ครบ)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 1 ถูกต้อง (เสียค่าใช้จ่าย/ต้องผ่านสถาบัน)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 2 ถูกต้อง (ผลซ้ำ/มากเกิน/conference abstract ไม่ผ่าน peer review/syntax ต่างต้องใช้ทักษะ)", "points": 1 }
+          ],
+          "keywords": ["pharmacology", "Emtree", "European", "conference abstract", "subscription", "ค่าใช้จ่าย", "duplicate", "peer review"]
+        }
+      ]
+    },
+    {
+      "id": "s4-p3",
+      "title": "ตอนที่ 3 · สืบค้นด้วย PubMed",
+      "minutes": 14,
+      "kind": "questions",
+      "stem": "ก่อนเข้า Embase ผ่านห้องสมุดคณะ คุณเริ่มสืบค้นงานวิจัยสำหรับ therapy question (ข้อ 1.1) ใน PubMed",
+      "questions": [
+        {
+          "id": "s4-q3.1",
+          "prompt": "จาก PICO ในข้อ 1.1 จงแยก **concept** ที่จะใช้สืบค้น และกำหนด **key search terms** ของแต่ละ concept ทั้ง **MeSH term** และ **free-text term** อย่างน้อย concept ละ 2 คำ",
+          "objective": 4,
+          "points": 4,
+          "modelAnswer": "Concept 1 (P – โรคไตในเบาหวาน): \"Diabetic Nephropathies\"[MeSH], \"Renal Insufficiency, Chronic\"[MeSH], \"diabetic kidney disease\"[tiab], \"chronic kidney disease\"[tiab], CKD[tiab]\nConcept 2 (P – เบาหวาน, ถ้าใช้คำโรคไตทั่วไป): \"Diabetes Mellitus, Type 2\"[MeSH], \"type 2 diabetes\"[tiab], T2DM[tiab]\nConcept 3 (I): \"Sodium-Glucose Transporter 2 Inhibitors\"[MeSH], \"SGLT2 inhibitor*\"[tiab], \"SGLT-2 inhibitor*\"[tiab], gliflozin*[tiab]\n\nไม่จำเป็นต้องใส่ C (metformin) และ O (kidney failure) เป็น concept เพราะงานจำนวนมากไม่ได้เขียนคำเหล่านี้ใน title/abstract จะทำให้ผลแคบเกินไปและพลาดงานสำคัญ",
+          "rubric": [
+            { "text": "แยก concept ได้ถูกต้องจาก PICO (อย่างน้อย P และ I)", "points": 1 },
+            { "text": "ใช้ MeSH term ที่ถูกต้องอย่างน้อย 1 concept (เช่น Diabetic Nephropathies, Sodium-Glucose Transporter 2 Inhibitors)", "points": 1 },
+            { "text": "มี free-text/synonym ใน [tiab] ครบแต่ละ concept", "points": 1 },
+            { "text": "ใช้ truncation (*) หรือ phrase \" \" เหมาะสม หรืออธิบายว่าไม่ควรใส่ C/O", "points": 1 }
+          ],
+          "keywords": ["MeSH", "tiab", "Diabetic Nephropathies", "Renal Insufficiency, Chronic", "Sodium-Glucose Transporter 2 Inhibitors", "gliflozin*", "concept"]
+        },
+        {
+          "id": "s4-q3.2",
+          "prompt": "จงเขียน **search string** สำหรับ PubMed โดยใช้ Boolean operators ให้ถูกต้อง",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "(\"Diabetic Nephropathies\"[MeSH] OR \"diabetic kidney disease\"[tiab] OR \"diabetic nephropathy\"[tiab] OR ((\"Renal Insufficiency, Chronic\"[MeSH] OR \"chronic kidney disease\"[tiab] OR CKD[tiab]) AND (\"Diabetes Mellitus, Type 2\"[MeSH] OR \"type 2 diabetes\"[tiab])))\nAND\n(\"Sodium-Glucose Transporter 2 Inhibitors\"[MeSH] OR \"SGLT2 inhibitor*\"[tiab] OR \"SGLT-2 inhibitor*\"[tiab] OR gliflozin*[tiab])\n\n(ฉบับง่ายที่ยอมรับได้: (P terms OR กัน) AND (I terms OR กัน))",
+          "rubric": [
+            { "text": "ใช้ OR เชื่อมคำภายใน concept เดียวกัน", "points": 1 },
+            { "text": "ใช้ AND เชื่อมระหว่าง concept", "points": 1 },
+            { "text": "ใส่วงเล็บถูกต้อง และ field tag/MeSH ถูก syntax", "points": 1 }
+          ],
+          "keywords": ["OR", "AND", "MeSH", "tiab", "SGLT2", "gliflozin", "kidney"]
+        },
+        {
+          "id": "s4-q3.3",
+          "prompt": "เพื่อนของคุณลองค้นด้วย string ที่มี 4 concept ต่อกันด้วย AND (โรคไต AND เบาหวาน AND SGLT2 inhibitor AND \"end-stage kidney disease\"[ti]) และกด filter **Randomized Controlled Trial + 1 year** ได้ผลลัพธ์เพียง **4 รายการ** ซึ่งไม่มีงานที่ตรงคำถามเลย จงบอก **3 วิธี** ในการ **broaden** ผลการสืบค้น",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "1. ตัด concept O (end-stage kidney disease) ออก หรือย้ายไปใช้ตอนคัดเลือกเรื่อง เพราะการ AND หลาย concept ทำให้แคบลงมาก\n2. เพิ่ม synonym/free-text ด้วย OR ในแต่ละ concept (เช่น gliflozin*, \"SGLT-2\", CKD, \"diabetic kidney disease\") ใช้ truncation (*) และเปลี่ยน [ti] เป็น [tiab] หรือใช้ MeSH ที่ explode คำย่อยด้วย\n3. ผ่อน filter: ขยายช่วงปี (เช่น 10 ปี) และเพิ่ม article type Systematic Review/Meta-Analysis หรือใช้ Clinical Queries (Therapy, broad) แทน\n\n(ไม่ควรใช้ NOT เพราะยิ่งแคบลงและอาจตัดงานที่เกี่ยวข้อง)",
+          "rubric": [
+            { "text": "วิธีที่ 1 ถูกต้อง (เช่น ลดจำนวน concept/ตัด O ออก)", "points": 1 },
+            { "text": "วิธีที่ 2 ถูกต้อง (เช่น เพิ่ม synonym ด้วย OR/truncation/[tiab] แทน [ti]/MeSH explode)", "points": 1 },
+            { "text": "วิธีที่ 3 ถูกต้อง (เช่น ขยายช่วงปี/เพิ่ม article type SR-MA/Clinical Queries broad)", "points": 1 }
+          ],
+          "keywords": ["broaden", "OR", "synonym", "truncation", "tiab", "filter", "Clinical Queries", "Systematic Review"]
+        }
+      ]
+    },
+    {
+      "id": "s4-p4",
+      "title": "ตอนที่ 4 · ใช้ AI ช่วยสืบค้น",
+      "minutes": 14,
+      "kind": "questions",
+      "stem": "ลูกสาวของคุณประเสริฐส่งภาพหน้าจอคำตอบของ AI chatbot มาให้ ซึ่งอ้างว่า \"ยากลุ่ม SGLT2 inhibitor ทำให้ไตกลับมาปกติได้ 100%\" พร้อมอ้างอิงบทความหนึ่งเรื่อง แต่เมื่อคุณนำชื่อบทความไปค้นใน PubMed และ Google Scholar กลับ **ไม่พบบทความนั้นเลย**\n\nคุณจึงอยากลองใช้ AI tools ที่ออกแบบมาเพื่องานวิชาการแทน",
+      "questions": [
+        {
+          "id": "s4-q4.1",
+          "prompt": "จงเลือก **AI tool 2 ชนิด** ที่เหมาะกับงานนี้ ระบุว่าใช้ในรูปแบบใด (information retrieval / literature searching / synthesize) และอธิบายเหตุผลที่เลือก โดยเปรียบเทียบกับ AI chatbot ทั่วไปที่ลูกสาวผู้ป่วยใช้",
+          "objective": 5,
+          "points": 4,
+          "modelAnswer": "1. **Consensus** หรือ **Elicit** — ใช้แบบ literature searching: ถามคำถามภาษาธรรมชาติ เช่น \"Do SGLT2 inhibitors slow kidney function decline in type 2 diabetes with CKD?\" ได้รายการงานวิจัยจริงพร้อม link ไปยังต้นฉบับ สรุปผลและ study design ของแต่ละงาน (Consensus มี Consensus Meter บอกทิศทางของหลักฐาน)\n2. **NotebookLM** — ใช้แบบ synthesize: อัปโหลด guideline และ SR/RCT ที่คัดเลือกเองแล้ว ให้สรุปประเด็น benefit และ harm พร้อม reference ไปยังตำแหน่งในเอกสาร ลด hallucination เพราะตอบจากแหล่งที่เราเลือก\n\nต่างจาก AI chatbot ทั่วไปที่ใช้แบบ information retrieval ตอบจากข้อมูลที่ฝึกมา ไม่ผูกกับฐานข้อมูลงานวิจัยจริง จึงอาจสร้าง reference ปลอมได้ (เช่นในกรณีนี้)",
+          "rubric": [
+            { "text": "เลือก tool ที่ 1 เหมาะกับการค้นงานวิจัย (Consensus/Elicit/SciSpace/AI2 Paper Finder)", "points": 1 },
+            { "text": "เลือก tool ที่ 2 เหมาะสม (เช่น NotebookLM สำหรับ synthesize หรือ tool วิชาการอื่น)", "points": 1 },
+            { "text": "ระบุรูปแบบการใช้ (retrieval/searching/synthesize) ได้ถูกต้อง", "points": 1 },
+            { "text": "ให้เหตุผลตามคุณสมบัติของ tool และเปรียบเทียบกับ chatbot ทั่วไป (อ้างอิงงานจริง vs อาจสร้าง reference ปลอม)", "points": 1 }
+          ],
+          "keywords": ["Consensus", "Elicit", "NotebookLM", "SciSpace", "literature searching", "synthesize", "reference"]
+        },
+        {
+          "id": "s4-q4.2",
+          "prompt": "คุณวางแผนจะใช้ **NotebookLM** สรุป guideline และ systematic review ที่คุณหามาได้ จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของการใช้ NotebookLM ในงานนี้",
+          "objective": 6,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. ตอบจาก **แหล่งที่เราเลือกเอง** (source-grounded) พร้อม reference ชี้กลับไปยังข้อความในเอกสาร ตรวจสอบได้ง่าย transparency สูงกว่า chatbot ทั่วไป และลดความเสี่ยงของ hallucination\n2. Speed — synthesize เอกสารยาวหลายฉบับได้รวดเร็ว เช่น เปรียบเทียบคำแนะนำของหลาย guideline หรือช่วยร่างคำอธิบายให้ผู้ป่วยเข้าใจง่าย (comprehensibility)\n\nข้อจำกัด\n1. **ไม่ได้สืบค้นหลักฐานใหม่ให้เอง** — คุณภาพคำตอบขึ้นกับเอกสารที่ใส่เข้าไป (garbage in, garbage out) ถ้าเลือกแหล่งไม่ครบหรือล้าสมัย คำตอบก็ไม่ครบหรือล้าสมัย และต้องมี full text (บทความที่ไม่ใช่ open access ต้องเข้าถึงผ่านสถาบัน)\n2. ยังอาจสรุปผิด ตีความเกิน หรือตัดบริบทสำคัญ (hallucination ลดลงแต่ไม่หมดไป) ต้องตรวจกับต้นฉบับเสมอ เสี่ยง automation bias และห้ามอัปโหลดข้อมูลผู้ป่วยที่ระบุตัวตนได้ (data privacy)",
+          "rubric": [
+            { "text": "ข้อดีที่ 1 (ตอบจากแหล่งที่เลือก/มี reference/ลด hallucination)", "points": 1 },
+            { "text": "ข้อดีที่ 2 (speed/synthesize หลายเอกสาร/ช่วยให้เข้าใจง่าย)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 1 (ไม่ค้นหลักฐานใหม่เอง/ขึ้นกับคุณภาพเอกสารที่ใส่/ต้องมี full text)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 2 (ยังสรุปผิดได้/automation bias/data privacy)", "points": 1 }
+          ],
+          "keywords": ["source", "reference", "hallucination", "synthesize", "full text", "garbage in", "automation bias", "privacy"]
+        },
+        {
+          "id": "s4-q4.3",
+          "prompt": "จากเหตุการณ์ที่ AI chatbot อ้าง **บทความที่ไม่มีอยู่จริง** และอ้างว่าไต \"กลับมาปกติ 100%\" จงระบุ **ข้อจำกัดของ AI 2 ข้อ** ที่เกิดขึ้นหรือเสี่ยงจะเกิดในกรณีนี้ และอธิบายว่าคุณจะใช้ AI อย่างรับผิดชอบตามหลักการใช้ AI ของคณะอย่างไร",
+          "objective": 6,
+          "points": 3,
+          "modelAnswer": "ข้อจำกัดของ AI\n1. **Hallucination** — AI สร้าง reference ปลอมและข้อความที่ฟังดูน่าเชื่อถือแต่ไม่มีหลักฐานรองรับ (\"100%\")\n2. **Automation bias** — ผู้ใช้ (ลูกสาวผู้ป่วยหรือแม้แต่แพทย์) เชื่อคำตอบของ AI โดยไม่ตรวจสอบ อาจนำไปสู่การตัดสินใจผิด (นอกจากนี้อาจมี AI bias จากข้อมูลออนไลน์ที่เน้นการตลาด หรือ AI dependency)\n\nการใช้อย่างรับผิดชอบ: ตรวจสอบทุก reference กับฐานข้อมูลจริง (PubMed/Embase) ผู้ใช้ต้องรับผิดชอบต่อเนื้อหาเอง ไม่ใช้ AI แทนการคิดและการ appraise ของตนเอง ไม่ใส่ข้อมูลผู้ป่วยที่ระบุตัวตนได้ลงใน AI ภายนอก (PDPA) และเปิดเผย (disclose) เมื่อใช้ AI ในงาน และควรอธิบายให้ครอบครัวผู้ป่วยเข้าใจอย่างเห็นอกเห็นใจว่าข้อมูลนี้ไม่ถูกต้อง",
+          "rubric": [
+            { "text": "ระบุ hallucination (fabricated reference) ได้ถูกต้อง", "points": 1 },
+            { "text": "ระบุข้อจำกัดข้อที่ 2 ที่เกี่ยวข้อง (automation bias/AI dependency/AI bias) พร้อมอธิบาย", "points": 1 },
+            { "text": "อธิบายการใช้อย่างรับผิดชอบตามหลักของคณะอย่างน้อย 2 ประเด็น (ตรวจสอบ reference/รับผิดชอบเนื้อหา/ไม่ใส่ข้อมูลผู้ป่วย-PDPA/disclose/ไม่ใช้แทนการคิด)", "points": 1 }
+          ],
+          "keywords": ["hallucination", "fabricat", "automation bias", "ตรวจสอบ", "รับผิดชอบ", "PDPA", "disclose"]
+        }
+      ]
+    },
+    {
+      "id": "s4-p5",
+      "title": "ช่วงแจกเอกสาร",
+      "minutes": 5,
+      "kind": "handout",
+      "questions": []
+    },
+    {
+      "id": "s4-p6",
+      "title": "ตอนที่ 5 · อ่านงานวิจัย",
+      "minutes": 33,
+      "kind": "questions",
+      "stem": "จากการสืบค้น คุณพบงานวิจัยด้านล่างเกี่ยวกับยาในกลุ่ม SGLT2 inhibitor ตัวใหม่ (ดูเอกสาร print-out) และต้องประเมินว่าจะใช้ตอบคำถามของคุณประเสริฐได้หรือไม่",
+      "paper": {
+        "title": "Gliflozin-X added to metformin and kidney outcomes in type 2 diabetes with early diabetic kidney disease: a 24-week randomized, double-blind, placebo-controlled trial",
+        "authors": "Fictional A, Example B, Sample C, Placeholder D, Demo E",
+        "journal": "Journal of Renal Pharmacotherapy (fictional) 2026;8:112–120",
+        "sections": [
+          { "heading": "Background", "text": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors may protect the kidney in diabetes. We evaluated whether gliflozin-X, a novel SGLT2 inhibitor, slows kidney disease progression when added to metformin." },
+          { "heading": "Methods", "text": "Adults aged 40–70 years with type 2 diabetes on stable metformin, HbA1c 7.0–9.0%, eGFR 60–89 mL/min/1.73 m², and UACR 30–300 mg/g were enrolled at 4 centers. Exclusion criteria included eGFR <60, prior cardiovascular disease or heart failure, insulin use, BMI >40 kg/m², and recurrent urinary tract infection. Participants were randomized 1:1 to gliflozin-X 10 mg/day or matching placebo for 24 weeks. After randomization, participants who discontinued study drug (including for adverse events) or had <80% adherence were excluded from the analysis. The primary outcome was albuminuria progression (≥30% increase in UACR from baseline). The key secondary outcome was ≥40% decline in eGFR." },
+          { "heading": "Results", "text": "Of 312 randomized participants (156 per group), 284 were analyzed (gliflozin-X 138, placebo 146); 18 versus 10 were excluded after randomization. Albuminuria progression occurred in 17/138 (12.3%) in the gliflozin-X group versus 34/146 (23.3%) in the placebo group (RR 0.53; 95% CI 0.31 to 0.90). A ≥40% eGFR decline occurred in 3/138 (2.2%) versus 6/146 (4.1%) (RR 0.53; 95% CI 0.14 to 2.08). No participant developed kidney failure or died. Genital mycotic infections occurred in 7.2% versus 1.4%. No cases of diabetic ketoacidosis were observed." },
+          { "heading": "Conclusion", "text": "Gliflozin-X prevents kidney failure in patients with type 2 diabetes and is safe. It should be added to metformin for all patients with type 2 diabetes and kidney disease." }
+        ],
+        "footnote": "Funding: This trial was funded by Fictional Pharma Co., the manufacturer of gliflozin-X. Three of the five authors are employees of the sponsor."
+      },
+      "questions": [
+        {
+          "id": "s4-q6.1",
+          "prompt": "งานวิจัยนี้ใช้ **study design** อะไร จงให้เหตุผลจาก abstract อย่างน้อย 2 ประเด็น และบอกว่า design นี้อยู่ตำแหน่งใดใน **hierarchy of evidence** สำหรับ therapy question",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "เป็น **randomized controlled trial (RCT)** แบบ double-blind, placebo-controlled, multicenter (4 centers)\n\nเหตุผล: (1) เป็น interventional study ผู้วิจัยเป็นผู้ให้ยา gliflozin-X หรือ placebo แล้วติดตามผลไปข้างหน้า 24 สัปดาห์ (2) มีการสุ่ม (\"randomized 1:1\") แบ่งเป็นกลุ่มทดลองและกลุ่มควบคุม (3) ใช้ matching placebo และ double-blind\n\nใน hierarchy of evidence สำหรับ therapy question RCT อยู่สูงรองจาก systematic review/meta-analysis ของ RCT แต่ความน่าเชื่อถือของ RCT แต่ละงานยังขึ้นกับคุณภาพการดำเนินการและการวิเคราะห์ (เช่น งานนี้ไม่ได้วิเคราะห์แบบ ITT)",
+          "rubric": [
+            { "text": "ระบุ RCT (double-blind, placebo-controlled)", "points": 1 },
+            { "text": "เหตุผลจาก abstract อย่างน้อย 2 ประเด็น (randomized 1:1, placebo, intervention ติดตามไปข้างหน้า)", "points": 1 },
+            { "text": "ระบุตำแหน่งใน hierarchy (สูง รองจาก SR-MA ของ RCT)", "points": 1 }
+          ],
+          "keywords": ["RCT", "randomized", "double-blind", "placebo", "hierarchy", "systematic review", "intervention"]
+        },
+        {
+          "id": "s4-q6.2",
+          "prompt": "จงระบุ **PICO ของงานวิจัยนี้** และเปรียบเทียบกับ PICO ของคำถามคุณ (ข้อ 1.1) และ **ลักษณะของคุณประเสริฐ** ว่าตรงกันหรือไม่",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "P: ผู้ใหญ่อายุ 40–70 ปี เป็น type 2 diabetes ได้ metformin อยู่ HbA1c 7.0–9.0% eGFR 60–89 และ UACR 30–300 mg/g (ไม่มี CVD/HF ไม่ใช้ insulin) จาก 4 ศูนย์\nI: gliflozin-X 10 mg/วัน ร่วมกับ metformin 24 สัปดาห์\nC: placebo ร่วมกับ metformin\nO: primary = albuminuria progression (UACR เพิ่ม ≥30%), secondary = eGFR ลดลง ≥40%, และผลข้างเคียง (genital mycotic infection, DKA)\n\nเทียบกับคำถาม/ผู้ป่วย:\n- I และ C ตรงกันดี (เพิ่ม SGLT2 inhibitor จาก metformin)\n- P **ไม่ตรง**: คุณประเสริฐมี eGFR 52 ซึ่งอยู่ในเกณฑ์ **exclusion (eGFR <60)** แม้อายุ 55 ปีและ UACR 180 mg/g จะเข้าเกณฑ์\n- O **ไม่ตรง**: คำถามต้องการ kidney failure/eGFR decline ที่สำคัญต่อผู้ป่วย แต่ primary outcome เป็น **surrogate outcome** (albuminuria) และไม่มีใครเกิด kidney failure ในการศึกษา",
+          "rubric": [
+            { "text": "P ถูกต้อง (รวมเกณฑ์ eGFR 60–89 และ UACR 30–300)", "points": 1 },
+            { "text": "I และ C ถูกต้อง (gliflozin-X vs placebo บน metformin)", "points": 1 },
+            { "text": "O ถูกต้อง (albuminuria progression เป็น primary, eGFR decline เป็น secondary)", "points": 1 },
+            { "text": "เปรียบเทียบได้ว่าผู้ป่วย eGFR 52 ถูก exclude และ/หรือ O เป็น surrogate ไม่ตรงคำถาม", "points": 1 }
+          ],
+          "keywords": ["eGFR 60–89", "UACR", "gliflozin-X", "placebo", "albuminuria", "surrogate", "exclusion", "eGFR 52"]
+        },
+        {
+          "id": "s4-q6.3",
+          "prompt": "จงแปลผล **primary outcome** และ **key secondary outcome** โดยใช้ RR และ 95% CI ที่รายงาน พร้อมคำนวณ **absolute risk reduction (ARR)** และ **number needed to treat (NNT)** ของ primary outcome ผลนี้สนับสนุนข้อสรุปของผู้วิจัยหรือไม่",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "Primary outcome (albuminuria progression): RR 0.53 (95% CI 0.31–0.90) → ความเสี่ยงลดลงประมาณ 47% (relative risk reduction) CI ไม่คร่อม 1 จึง **มีนัยสำคัญทางสถิติ**\nARR = 23.3% − 12.3% = **11.0%** → NNT = 1/0.110 ≈ 9.1 → **ประมาณ 10 คน** ต้องได้ยานาน 24 สัปดาห์ เพื่อป้องกัน albuminuria progression 1 คน\n\nKey secondary outcome (eGFR ลดลง ≥40%): RR 0.53 (95% CI 0.14–2.08) → CI **คร่อม 1** จึง **ไม่มีนัยสำคัญทางสถิติ** CI กว้างมากเพราะจำนวนเหตุการณ์น้อย (3 vs 6)\n\nสรุป: ผลไม่สนับสนุนข้อสรุปว่า \"prevents kidney failure\" เพราะไม่มีผู้ป่วยรายใดเกิด kidney failure เลย ผลที่มีนัยสำคัญเป็นเพียง surrogate outcome (albuminuria) และ eGFR decline ไม่มีนัยสำคัญ ส่วนคำว่า \"safe\" ก็ไม่ถูกต้องเพราะ genital mycotic infection สูงกว่าชัดเจนและ sample size เล็กเกินกว่าจะประเมิน DKA ซึ่งพบได้น้อย ข้อสรุปจึงเป็น **overstatement**",
+          "rubric": [
+            { "text": "แปล primary outcome: RR 0.53, CI ไม่คร่อม 1 = มีนัยสำคัญ", "points": 1 },
+            { "text": "คำนวณ ARR ≈ 11% และ NNT ≈ 9–10 ถูกต้อง", "points": 1 },
+            { "text": "แปล secondary outcome: CI คร่อม 1 = ไม่มีนัยสำคัญ, CI กว้าง", "points": 1 },
+            { "text": "สรุปว่าข้อสรุปเป็น overstatement (ไม่มี kidney failure จริง/surrogate/\"safe\" ไม่มีหลักฐานพอ)", "points": 1 }
+          ],
+          "keywords": ["RR", "คร่อม 1", "มีนัยสำคัญ", "ARR", "NNT", "surrogate", "overstatement", "CI กว้าง"]
+        },
+        {
+          "id": "s4-q6.4",
+          "prompt": "จงบอก **ข้อจำกัดของงานวิจัยนี้อย่างน้อย 4 ข้อ** ที่มีผลต่อความน่าเชื่อถือหรือการนำผลไปใช้",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "1. **ไม่ได้วิเคราะห์แบบ intention-to-treat (ITT)** — ตัดผู้ที่หยุดยา (รวมถึงจากผลข้างเคียง) หรือกินยาไม่สม่ำเสมอออกหลังสุ่ม (18 vs 10 ราย ไม่เท่ากัน) ทำลายประโยชน์ของ randomization เกิด attrition bias และทำให้ผลดีและความปลอดภัยดูดีเกินจริง\n2. **Surrogate outcome** — primary outcome เป็น albuminuria ไม่ใช่ outcome ที่สำคัญต่อผู้ป่วย (kidney failure, dialysis, death)\n3. **Follow-up สั้น** เพียง 24 สัปดาห์ ไม่พอดูการดำเนินโรคไตที่ใช้เวลาหลายปี และไม่พอประเมินผลข้างเคียงระยะยาว\n4. **Strict exclusion criteria** (eGFR <60, CVD, HF, insulin, BMI >40, recurrent UTI) ทำให้ generalizability จำกัด ไม่ครอบคลุมผู้ป่วยจริงจำนวนมากรวมถึงคุณประเสริฐ\n5. **Sample size เล็ก** และเหตุการณ์น้อย CI ของ eGFR outcome กว้าง ไม่มี power พอสำหรับ hard outcome และผลข้างเคียงที่พบน้อย (DKA)\n6. **Conflict of interest** — ทุนจากบริษัทผู้ผลิตและผู้นิพนธ์ 3 ใน 5 คนเป็นพนักงานของผู้สนับสนุน ร่วมกับ conclusion ที่ overstatement",
+          "rubric": [
+            { "text": "ตัดผู้ป่วยหลัง randomization/ไม่ใช่ ITT (attrition bias)", "points": 1 },
+            { "text": "ใช้ surrogate outcome แทน hard outcome", "points": 1 },
+            { "text": "follow-up สั้น หรือ sample size เล็ก/ไม่มี power", "points": 1 },
+            { "text": "อีกอย่างน้อย 1 ข้อ: strict exclusion → generalizability ต่ำ หรือ COI จาก funding/ผู้นิพนธ์เป็นพนักงานบริษัท", "points": 1 }
+          ],
+          "keywords": ["intention-to-treat", "attrition", "surrogate", "follow-up", "exclusion", "generalizability", "sample size", "conflict of interest"]
+        },
+        {
+          "id": "s4-q6.5",
+          "prompt": "จากหลักฐานนี้ คุณจะ **ตอบคำถามของคุณประเสริฐ** (ทั้งเรื่องประโยชน์และอันตราย) อย่างไร และควรหาหลักฐานแบบใดเพิ่มเติม",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "งานนี้มีความเกี่ยวข้องบางส่วน (I/C ตรง) แต่ **ไม่สามารถใช้ตอบคุณประเสริฐได้โดยตรง** เพราะผู้ป่วยมี eGFR 52 ซึ่งถูก exclude, outcome เป็น surrogate, follow-up สั้น และมีความเสี่ยงต่อ bias จากการไม่ใช้ ITT และ COI จึงไม่ควรใช้งานนี้เป็นเหตุผลหลักในการบอกว่ายา \"ป้องกันไตวาย\"\n\nคำตอบต่อผู้ป่วย: อธิบายว่าไม่มียาใดทำให้ไต \"กลับมาปกติ 100%\" ยากลุ่ม SGLT2 inhibitor อาจช่วยชะลอการเสื่อมของไตได้ แต่ต้องอ้างอิง guideline และ SR-MA ของ RCT ขนาดใหญ่ที่ใช้ hard outcome อธิบายผลข้างเคียงที่พบบ่อย (genital mycotic infection — ดูแลความสะอาด) และที่พบน้อยแต่รุนแรง (DKA — หยุดยาเมื่อเจ็บป่วยเฉียบพลัน/งดอาหาร) แล้วตัดสินใจร่วมกัน (shared decision making) พร้อมติดตาม eGFR และ UACR ต่อเนื่อง และควบคุมความดัน/น้ำตาลร่วมกับ ARB ที่ใช้อยู่\n\nหลักฐานเพิ่มเติม: clinical practice guideline ล่าสุด, SR-MA ของ RCT ขนาดใหญ่ที่ติดตามหลายปีและวัด kidney failure/death วิเคราะห์แบบ ITT และรวมผู้ป่วย eGFR <60 และสำหรับ harm ที่พบน้อย (DKA) ควรหา large cohort study/pharmacovigilance data (ค้นใน Embase เพิ่ม)",
+          "rubric": [
+            { "text": "สรุปว่างานนี้นำมาใช้กับผู้ป่วยได้จำกัด (eGFR 52 ถูก exclude/surrogate/bias) และไม่สนับสนุนคำอ้าง \"100%\"", "points": 1 },
+            { "text": "ให้คำแนะนำที่ปลอดภัยครอบคลุมทั้ง benefit และ harm (genital infection/DKA) และ shared decision making", "points": 1 },
+            { "text": "ระบุหลักฐานที่ควรหาเพิ่ม (guideline/SR-MA ของ RCT ที่มี hard outcome และ ITT/cohort สำหรับ rare harm)", "points": 1 }
+          ],
+          "keywords": ["eGFR 52", "exclude", "guideline", "systematic review", "shared decision", "DKA", "cohort", "hard outcome"]
+        }
+      ]
+    }
+  ]
+}

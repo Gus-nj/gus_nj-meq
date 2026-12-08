@@ -1,0 +1,289 @@
+{
+  "id": "set3-screen-time",
+  "title": "คลิปสั้นกับการนอนและผลการเรียน",
+  "category": "non-medical",
+  "summary": "สโมสรนิสิตต้องตัดสินใจว่าจะเสนอให้ปิด Wi-Fi หอพักหลังเที่ยงคืน เพื่อลดการดูคลิปสั้น (TikTok/Reels) ที่เชื่อกันว่าทำให้นอนไม่พอและผลการเรียนแย่ลง",
+  "sections": [
+    {
+      "id": "s3-p1",
+      "title": "ตอนที่ 1 · ตั้งคำถามจากสถานการณ์",
+      "minutes": 12,
+      "kind": "questions",
+      "stem": "คุณเป็นนิสิตแพทย์ชั้นปีที่ 3 และเป็นกรรมการ **สโมสรนิสิต** ของมหาวิทยาลัย ในการประชุมล่าสุด ประธานสโมสรเสนอให้ทำหนังสือถึงมหาวิทยาลัยเพื่อขอ **ปิด Wi-Fi หอพักนิสิตตั้งแต่ 00:00–06:00 น.** โดยอ้างข่าวออนไลน์ที่พาดหัวว่า \"ไถ TikTok ก่อนนอน สมองเน่า เกรดร่วง\" และผลโพลในกลุ่ม LINE ที่เพื่อน 80% ยอมรับว่า \"ดูคลิปสั้นจนนอนดึก\"\n\nกรรมการบางคนคัดค้านว่านโยบายนี้จะกระทบนิสิตที่ต้องทำงานพิเศษหรือทบทวนบทเรียนตอนกลางคืน ที่ประชุมจึงมอบหมายให้คุณ **หาหลักฐานเชิงวิชาการ** มาประกอบการตัดสินใจภายใน 2 สัปดาห์",
+      "questions": [
+        {
+          "id": "s3-q1.1",
+          "prompt": "จงเขียน **คำถามที่ตอบได้ด้วยการสืบค้น** หนึ่งข้อจากสถานการณ์นี้ โดยแยกองค์ประกอบตาม **PICO (หรือ PECO)** ให้ครบ",
+          "objective": 1,
+          "points": 4,
+          "modelAnswer": "P: นิสิตนักศึกษาระดับปริญญาตรีในมหาวิทยาลัย (โดยเฉพาะผู้ที่พักในหอพัก)\nE (exposure): การดู short-form video (TikTok, Instagram Reels, YouTube Shorts) ปริมาณมาก โดยเฉพาะช่วงก่อนนอน\nC: การดู short-form video น้อยหรือไม่ดู\nO: คุณภาพและระยะเวลาการนอน (เช่น PSQI, sleep duration, actigraphy) และผลการเรียน (เช่น GPA จากทะเบียน)\n\nคำถาม: ในนิสิตนักศึกษามหาวิทยาลัย การดู short-form video ปริมาณมากก่อนนอน เมื่อเทียบกับการดูน้อย สัมพันธ์กับคุณภาพการนอนที่แย่ลงและ GPA ที่ต่ำลงหรือไม่\n\n(อาจตั้งเป็นคำถามเชิง intervention ที่ตรงกับนโยบายก็ได้ เช่น P: นิสิตในหอพัก, I: มาตรการจำกัดการใช้อินเทอร์เน็ต/หน้าจอช่วงกลางคืน, C: ไม่มีมาตรการ, O: sleep duration และผลการเรียน)",
+          "rubric": [
+            { "text": "P ระบุกลุ่มประชากรชัดเจน (นิสิตนักศึกษามหาวิทยาลัย/ในหอพัก)", "points": 1 },
+            { "text": "E/I ระบุ exposure หรือ intervention ชัดเจน (การดู short-form video ปริมาณมาก/ก่อนนอน หรือมาตรการจำกัดอินเทอร์เน็ต)", "points": 1 },
+            { "text": "C ระบุกลุ่มเปรียบเทียบที่สมเหตุสมผล (ดูน้อย/ไม่ดู หรือไม่มีมาตรการ)", "points": 1 },
+            { "text": "O วัดได้จริง ครอบคลุมการนอนและ/หรือผลการเรียน และเขียนเป็นประโยคคำถามที่สมบูรณ์", "points": 1 }
+          ],
+          "keywords": ["university student", "short-form video", "TikTok", "sleep", "PSQI", "GPA", "academic performance"]
+        },
+        {
+          "id": "s3-q1.2",
+          "prompt": "คำถามข้อ 1.1 เป็นคำถามประเภทใด (background หรือ foreground และหมวด therapy / diagnosis / prognosis / harm-etiology) และ **study design** ใดเหมาะสมที่สุดในการตอบ เพราะอะไร",
+          "objective": 1,
+          "points": 3,
+          "modelAnswer": "เป็น foreground question หมวด harm/etiology เพราะถามความสัมพันธ์ระหว่าง exposure (การดูคลิปสั้น) กับ outcome (การนอน/ผลการเรียน) ในประชากรเฉพาะกลุ่ม\n\nstudy design ที่เหมาะที่สุดในทางปฏิบัติคือ **prospective cohort study** (หรือ systematic review/meta-analysis ของ cohort) เพราะวัด exposure ก่อนแล้วติดตาม outcome ไปข้างหน้า จึงบอก temporality ได้ และไม่สามารถสุ่มให้คนไปรับ exposure ที่อาจเป็นอันตรายได้อย่างมีจริยธรรม ส่วน cross-sectional study บอกได้เพียงความสัมพันธ์ ณ เวลาเดียว\n\nหากตั้งเป็นคำถามเชิง intervention (มาตรการจำกัดหน้าจอ) design ที่ดีที่สุดคือ RCT หรือ cluster RCT (สุ่มเป็นรายหอพัก) เพราะ randomization ช่วยกระจาย confounder",
+          "rubric": [
+            { "text": "ระบุ foreground question", "points": 1 },
+            { "text": "ระบุหมวด harm/etiology (หรือ therapy/intervention หากตั้งคำถามเชิงมาตรการ) ให้สอดคล้องกับคำถามที่ตั้ง", "points": 1 },
+            { "text": "เลือก design เหมาะสมพร้อมเหตุผล: prospective cohort (temporality/สุ่ม exposure ที่เป็นอันตรายไม่ได้) หรือ RCT/cluster RCT สำหรับคำถามเชิงมาตรการ", "points": 1 }
+          ],
+          "keywords": ["foreground", "harm", "etiology", "cohort", "temporality", "cluster", "RCT"]
+        }
+      ]
+    },
+    {
+      "id": "s3-p2",
+      "title": "ตอนที่ 2 · เลือกแหล่งข้อมูล",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "ก่อนเริ่มค้น เพื่อนกรรมการถามว่า \"ค้นใน Google ก็พอมั้ย หรือต้องเข้า PubMed เหมือนตอนเรียนหมอ เรื่องนี้มันไม่ใช่เรื่องโรคนะ\"",
+      "questions": [
+        {
+          "id": "s3-q2.1",
+          "prompt": "จงเลือก **แหล่งข้อมูล 2 ประเภท** (standard textbook, narrative review, guideline/recommendation, systematic review, original article) ที่เหมาะกับคำถามนี้มากที่สุด และให้เหตุผลโดยอ้างอิง **4 key factors** ในการเลือกแหล่งข้อมูล",
+          "objective": 2,
+          "points": 4,
+          "modelAnswer": "1) **Systematic review/meta-analysis** เรื่องการใช้ smartphone/social media/short-form video กับการนอนหรือผลการเรียนของนักศึกษา — credibility สูงหากทำตามมาตรฐาน รวมหลักฐานหลายงาน recency ค่อนข้างดี และ specific ต่อคำถาม\n2) **Original article** (โดยเฉพาะ prospective cohort ในนักศึกษามหาวิทยาลัย ถ้ามีในบริบทเอเชีย/ไทย) — recency สูงที่สุด ซึ่งสำคัญมากเพราะ TikTok/Reels เป็นปรากฏการณ์ใหม่ และ specific ที่สุด แต่ต้อง appraise คุณภาพเอง\n\nไม่เลือก standard textbook เพราะ recency ต่ำที่สุดและเนื้อหา general เกินไป ยังไม่ครอบคลุม short-form video ส่วน guideline/recommendation (เช่น คำแนะนำ sleep hygiene) ready to use และเข้าใจง่าย (comprehensibility สูง) แต่มักเป็นคำแนะนำทั่วไป ไม่ได้ตอบเรื่องนโยบายปิด Wi-Fi โดยตรง ใช้ประกอบได้",
+          "rubric": [
+            { "text": "เลือกแหล่งที่เหมาะ 2 ประเภท (systematic review / original article / guideline พร้อมเหตุผล)", "points": 1 },
+            { "text": "อ้าง Credibility ได้ถูกต้อง", "points": 1 },
+            { "text": "อ้าง Recency (หัวข้อใหม่) หรือ General vs Specificity ได้ถูกต้อง", "points": 1 },
+            { "text": "อ้าง Comprehensibility/ready to use หรืออธิบายเหตุผลที่ไม่เลือก textbook/แหล่งอื่น", "points": 1 }
+          ],
+          "keywords": ["systematic review", "original article", "credibility", "recency", "specific", "comprehensibility", "textbook"]
+        },
+        {
+          "id": "s3-q2.2",
+          "prompt": "หัวข้อนี้คาบเกี่ยวระหว่างสุขภาพ จิตวิทยา การศึกษา และสื่อสารมวลชน การค้นใน **PubMed เพียงแหล่งเดียว** มีข้อจำกัดอย่างไร และคุณจะเลือกฐานข้อมูลใด **เพิ่มเติมอีก 2 แหล่ง** เพราะอะไร",
+          "objective": 2,
+          "points": 3,
+          "modelAnswer": "ข้อจำกัดของ PubMed: PubMed/MEDLINE เน้นวารสาร biomedical/life sciences แม้จะครอบคลุมงานด้านจิตวิทยาและการศึกษาบางส่วน (เช่น งานเรื่อง sleep, mental health) แต่ไม่ครอบคลุมวารสารด้าน education, communication, social sciences ได้ทั้งหมด อาจพลาดงานสำคัญ\n\nฐานข้อมูลเพิ่มเติม\n1. **Scopus** หรือ **Web of Science** — เป็นฐานข้อมูล multidisciplinary ครอบคลุม social sciences และ education มี citation tracking (cited by) ช่วยหางานใหม่ที่อ้างถึงงานสำคัญ ส่งออกผลได้ แต่ต้องเข้าผ่าน subscription ของมหาวิทยาลัย\n2. **Google Scholar** — ครอบคลุมกว้างที่สุด รวม gray literature วิทยานิพนธ์ รายงาน และงานภาษาไทย ใช้ฟรี เหมาะหางานในบริบทไทย แต่ต้องคัดกรองคุณภาพเอง\n\n(Embase ไม่เหมาะเพราะเน้น pharmacology; Semantic Scholar ใช้ได้แต่ครอบคลุมเฉพาะภาษาอังกฤษ; อาจใช้ ThaiJO สำหรับงานวิจัยไทย)",
+          "rubric": [
+            { "text": "อธิบายข้อจำกัดของ PubMed: เน้น biomedical ไม่ครอบคลุมวารสาร social sciences/education ทั้งหมด", "points": 1 },
+            { "text": "เลือก Scopus หรือ Web of Science พร้อมเหตุผล (multidisciplinary/citation tracking)", "points": 1 },
+            { "text": "เลือกแหล่งที่ 2 ที่เหมาะสม (เช่น Google Scholar/ThaiJO) พร้อมเหตุผล (gray literature/งานภาษาไทย/ครอบคลุมกว้าง)", "points": 1 }
+          ],
+          "keywords": ["biomedical", "Scopus", "Web of Science", "multidisciplinary", "citation", "Google Scholar", "gray literature"]
+        },
+        {
+          "id": "s3-q2.3",
+          "prompt": "เพื่อนกรรมการเสนอว่า \"ใช้ **Google Scholar** อย่างเดียวก็พอ เพราะเจอทุกอย่าง\" จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของการใช้ Google Scholar ในการหาหลักฐานเรื่องนี้",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. ครอบคลุมกว้างข้ามสาขา (สุขภาพ จิตวิทยา การศึกษา) รวม gray literature วิทยานิพนธ์ รายงาน และงานภาษาไทย ใช้ฟรีและใช้ง่าย\n2. มีฟังก์ชัน \"Cited by\" และ \"Related articles\" ช่วยตามหางานใหม่ (forward citation tracking) และมักมีลิงก์ full text\n\nข้อจำกัด\n1. Credibility ไม่สม่ำเสมอ — ไม่มีการคัดกรองคุณภาพ รวม predatory journal, preprint และเอกสารที่ไม่ผ่าน peer review ไว้ด้วยกัน ต้อง appraise เองทุกชิ้น\n2. ไม่มี controlled vocabulary (เช่น MeSH) ใช้ Boolean และ filter ได้จำกัด (เช่น filter study design ไม่ได้) การจัดอันดับผลลัพธ์ไม่โปร่งใส มักดันงานเก่าที่ถูกอ้างอิงมากขึ้นก่อน (ไม่เอื้อต่อ recency) และทำซ้ำ (reproduce) การค้นไม่ได้",
+          "rubric": [
+            { "text": "ข้อดีที่ 1 (ครอบคลุมกว้าง/ข้ามสาขา/gray literature/ฟรี)", "points": 1 },
+            { "text": "ข้อดีที่ 2 (Cited by/Related articles/ลิงก์ full text/ใช้ง่าย)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 1 (ไม่มีการคัดกรองคุณภาพ/predatory/ไม่ผ่าน peer review)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 2 (ไม่มี MeSH/filter จำกัด/ranking ไม่โปร่งใส/reproduce ไม่ได้)", "points": 1 }
+          ],
+          "keywords": ["gray literature", "Cited by", "peer review", "predatory", "MeSH", "filter", "reproduc"]
+        }
+      ]
+    },
+    {
+      "id": "s3-p3",
+      "title": "ตอนที่ 3 · สืบค้นด้วย PubMed",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "คุณเริ่มสืบค้นใน PubMed ก่อน เพราะผลลัพธ์ด้านการนอนเป็นหัวข้อด้านสุขภาพที่ PubMed ครอบคลุมดี",
+      "questions": [
+        {
+          "id": "s3-q3.1",
+          "prompt": "จาก PICO/PECO ในข้อ 1.1 จงแยก **concept** ที่จะใช้สืบค้น และกำหนด **key search terms** ของแต่ละ concept ทั้ง **MeSH term** และ **free-text term** อย่างน้อย concept ละ 2 คำ พร้อมอธิบายว่าทำไมคำว่า \"TikTok\" จึงต้องค้นด้วย free-text",
+          "objective": 4,
+          "points": 4,
+          "modelAnswer": "Concept 1 (P): \"Students\"[MeSH], \"Universities\"[MeSH], \"university student*\"[tiab], \"college student*\"[tiab], undergraduate*[tiab]\nConcept 2 (E): \"Screen Time\"[MeSH], \"Social Media\"[MeSH], TikTok[tiab], Douyin[tiab], Reels[tiab], \"short video*\"[tiab], \"short-form video*\"[tiab]\nConcept 3 (O): \"Sleep Quality\"[MeSH], \"Sleep Deprivation\"[MeSH], sleep*[tiab], insomnia[tiab], \"Academic Performance\"[MeSH], \"academic performance\"[tiab], GPA[tiab]\n\nTikTok/short-form video เป็นคำใหม่ ยังไม่มี MeSH term เฉพาะ (MeSH ที่ใกล้ที่สุดคือ Social Media ซึ่งกว้างกว่า) และบทความใหม่ ๆ อาจยังไม่ถูก index ด้วย MeSH จึงต้องใช้ free-text ใน [tiab] ร่วมกับ synonym (เช่น Douyin ซึ่งเป็นชื่อในจีน) จึงจะไม่พลาดงาน\n\nกรณีนี้ใส่ concept O ด้วย เพราะ exposure (social media/screen time) กว้างมาก หากไม่จำกัด outcome จะได้งานที่ไม่เกี่ยวกับการนอน/ผลการเรียนจำนวนมาก",
+          "rubric": [
+            { "text": "แยก concept ได้ถูกต้องจาก PICO/PECO (P, E และ O)", "points": 1 },
+            { "text": "ใช้ MeSH term ที่ถูกต้องอย่างน้อย 1 concept (เช่น Students, Screen Time, Social Media, Sleep Quality)", "points": 1 },
+            { "text": "มี free-text/synonym ใน [tiab] ครบแต่ละ concept และใช้ truncation (*) หรือ phrase \" \" เหมาะสม", "points": 1 },
+            { "text": "อธิบายว่า TikTok เป็นคำใหม่ ไม่มี MeSH เฉพาะ/บทความใหม่ยังไม่ถูก index จึงต้องใช้ free-text", "points": 1 }
+          ],
+          "keywords": ["MeSH", "tiab", "Students", "Screen Time", "Social Media", "TikTok", "Sleep Quality", "free-text"]
+        },
+        {
+          "id": "s3-q3.2",
+          "prompt": "จงเขียน **search string** สำหรับ PubMed โดยใช้ Boolean operators ให้ถูกต้อง",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "(\"Students\"[MeSH] OR \"university student*\"[tiab] OR \"college student*\"[tiab] OR undergraduate*[tiab])\nAND\n(\"Screen Time\"[MeSH] OR \"Social Media\"[MeSH] OR TikTok[tiab] OR Douyin[tiab] OR Reels[tiab] OR \"short video*\"[tiab] OR \"short-form video*\"[tiab])\nAND\n(\"Sleep Quality\"[MeSH] OR \"Sleep Deprivation\"[MeSH] OR sleep*[tiab] OR insomnia[tiab] OR \"Academic Performance\"[MeSH] OR \"academic performance\"[tiab] OR GPA[tiab])\n\n(ไม่ใช้ NOT เพราะอาจตัดงานที่เกี่ยวข้องออกโดยไม่ตั้งใจ)",
+          "rubric": [
+            { "text": "ใช้ OR เชื่อมคำภายใน concept เดียวกัน", "points": 1 },
+            { "text": "ใช้ AND เชื่อมระหว่าง concept", "points": 1 },
+            { "text": "ใส่วงเล็บถูกต้อง และ field tag/MeSH ถูก syntax", "points": 1 }
+          ],
+          "keywords": ["OR", "AND", "MeSH", "tiab", "TikTok", "sleep", "student"]
+        },
+        {
+          "id": "s3-q3.3",
+          "prompt": "เพื่อนอีกคนลองค้นด้วย\n\nTikTok[ti] AND \"university students\"[ti] AND \"sleep quality\"[ti] AND Randomized Controlled Trial[pt]\n\nแล้วได้ผลลัพธ์เพียง **2 รายการ** จงอธิบายสาเหตุที่ได้ผลน้อย และบอก **3 วิธี** ในการ broaden การสืบค้น",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "สาเหตุ: จำกัดเฉพาะ title [ti] ใช้คำเดียวต่อ concept ไม่มี synonym/MeSH และจำกัด publication type เป็น RCT ซึ่งแทบไม่มีสำหรับคำถามเชิง exposure แบบนี้ (งานส่วนใหญ่เป็น observational)\n\nวิธี broaden\n1. เปลี่ยน field จาก [ti] เป็น [tiab] และเพิ่ม MeSH term (เช่น \"Students\"[MeSH], \"Sleep Quality\"[MeSH])\n2. เพิ่ม synonym ด้วย OR และใช้ truncation (เช่น Douyin, Reels, \"short video*\", \"Social Media\"[MeSH], student*, sleep*)\n3. เอา filter RCT ออก (หรือเปลี่ยนเป็น observational/systematic review) และ/หรือลด concept ลง เช่น ตัด concept outcome ออก หรือขยาย P เป็น young adults/adolescents และใช้ \"Similar articles\"/citation searching จากงานที่ตรงที่สุด",
+          "rubric": [
+            { "text": "วิธีที่ 1 ถูกต้อง (เช่น [ti] → [tiab]/เพิ่ม MeSH)", "points": 1 },
+            { "text": "วิธีที่ 2 ถูกต้อง (เช่น เพิ่ม synonym ด้วย OR/truncation)", "points": 1 },
+            { "text": "วิธีที่ 3 ถูกต้อง (เช่น เอา filter RCT ออกเพราะคำถามเชิง exposure/ลด concept/ขยาย P/Similar articles)", "points": 1 }
+          ],
+          "keywords": ["tiab", "MeSH", "synonym", "OR", "truncation", "filter", "Similar articles"]
+        }
+      ]
+    },
+    {
+      "id": "s3-p4",
+      "title": "ตอนที่ 4 · ใช้ AI ช่วยสืบค้น",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "รุ่นพี่ในสโมสรแนะนำว่า \"ใช้ AI หาเปเปอร์สิ เร็วกว่าเยอะ แถมเขียนรายงานให้เสร็จเลย\" คุณจึงพิจารณาใช้ AI tools ช่วยสืบค้นและสรุปหลักฐาน",
+      "questions": [
+        {
+          "id": "s3-q4.1",
+          "prompt": "จงเลือก **AI tool 2 ชนิด** ที่เหมาะกับงานนี้ ระบุว่าใช้ในรูปแบบใด (information retrieval / literature searching / synthesize) และอธิบายเหตุผลที่เลือก",
+          "objective": 5,
+          "points": 4,
+          "modelAnswer": "1. **Consensus** หรือ **Elicit** — ใช้แบบ literature searching: พิมพ์คำถามภาษาธรรมชาติ เช่น \"Does short-form video use affect sleep quality in university students?\" ได้รายการงานวิจัยพร้อมสรุปผลและ study design ของแต่ละงาน (Consensus มี Consensus Meter แสดงทิศทางของหลักฐาน; Elicit ช่วยดึงข้อมูล เช่น sample size, design, outcome ออกมาเป็นตาราง)\n2. **NotebookLM** — ใช้แบบ synthesize: อัปโหลด full text ของงานวิจัยที่คัดเลือกและ appraise แล้ว ให้สรุปเป็นเอกสารสำหรับที่ประชุมสโมสร โดยมี reference กลับไปยังแหล่ง ลด hallucination เพราะตอบจากเอกสารที่เราเลือกเอง\n\n(Perplexity/Gemini Deep Research ใช้แบบ information retrieval หาภาพรวมเร็ว ๆ เช่น นโยบายจำกัดโทรศัพท์ของสถาบันอื่น ๆ ได้ แต่ต้องตรวจสอบ reference ทุกรายการ)",
+          "rubric": [
+            { "text": "เลือก tool ที่ 1 เหมาะสมกับงานสืบค้นงานวิจัย", "points": 1 },
+            { "text": "เลือก tool ที่ 2 เหมาะสม", "points": 1 },
+            { "text": "ระบุรูปแบบการใช้ (retrieval/searching/synthesize) ได้ถูกต้อง", "points": 1 },
+            { "text": "ให้เหตุผลตามคุณสมบัติของ tool (เช่น อ้างอิงงานวิจัย, ดึงข้อมูลเป็นตาราง, ตอบจากแหล่งที่เลือก)", "points": 1 }
+          ],
+          "keywords": ["Consensus", "Elicit", "NotebookLM", "SciSpace", "literature searching", "synthesize", "reference"]
+        },
+        {
+          "id": "s3-q4.2",
+          "prompt": "รุ่นพี่ใช้ **Gemini Deep Research** สร้างรายงาน 12 หน้าเรื่อง \"ผลของ TikTok ต่อการนอนและผลการเรียน\" ภายใน 5 นาที จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของการใช้รายงานนี้เป็นหลักฐานประกอบการตัดสินใจของสโมสร",
+          "objective": 6,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. Speed — ค้นและสรุปจากแหล่งข้อมูลจำนวนมากได้ในไม่กี่นาที skill requirement ต่ำ ใช้คำถามภาษาธรรมชาติได้\n2. ครอบคลุมกว้างข้ามสาขา ได้ภาพรวมทั้งงานวิจัย รายงานนโยบาย และตัวอย่างมาตรการของสถาบันอื่น มีลิงก์แหล่งอ้างอิงให้ตามไปตรวจสอบ และอาจช่วยพบประเด็นใหม่ (novel discovery)\n\nข้อจำกัด\n1. Credibility ของแหล่งไม่สม่ำเสมอ — ดึงจากเว็บทั่วไป ข่าว บล็อก ปนกับงานวิจัย โดยอาจให้น้ำหนักเท่ากัน และอาจเกิด hallucination หรืออ้าง reference ที่ไม่ได้กล่าวข้อความนั้นจริง ต้องตรวจสอบกับต้นฉบับทุกครั้ง\n2. Transparency ต่ำ — ไม่รู้ว่าค้นอย่างไร คัดเลือกแหล่งอย่างไร ทำซ้ำไม่ได้ อาจมี AI bias (เน้นแหล่งภาษาอังกฤษ/แหล่งที่เป็นที่นิยม) และรายงานที่ดูสมบูรณ์ทำให้เกิด automation bias (เชื่อโดยไม่ตรวจสอบ) ยังไม่เป็นที่ยอมรับในงานวิชาการแทนการสืบค้นอย่างเป็นระบบ",
+          "rubric": [
+            { "text": "ข้อดีที่ 1 (speed/ใช้ภาษาธรรมชาติ/skill ต่ำ)", "points": 1 },
+            { "text": "ข้อดีที่ 2 (ครอบคลุมกว้าง/มีลิงก์อ้างอิง/novel discovery)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 1 (แหล่งปนคุณภาพ/hallucination/อ้างอิงผิด)", "points": 1 },
+            { "text": "ข้อจำกัดที่ 2 (transparency ต่ำ/reproduce ไม่ได้/AI bias/automation bias/acceptance)", "points": 1 }
+          ],
+          "keywords": ["speed", "credibility", "hallucination", "reference", "transparency", "automation bias", "AI bias"]
+        },
+        {
+          "id": "s3-q4.3",
+          "prompt": "สโมสรมีไฟล์ผลแบบสอบถาม Google Form จากนิสิต 1,200 คน ซึ่งมี **ชื่อ-นามสกุล รหัสนิสิต GPA และชั่วโมงการนอน** กรรมการคนหนึ่งจะอัปโหลดไฟล์ทั้งหมดเข้า ChatGPT เวอร์ชันฟรีเพื่อให้วิเคราะห์และเขียนหนังสือถึงมหาวิทยาลัยให้เสร็จ แล้วส่งในนามสโมสรโดยไม่ระบุว่าใช้ AI คุณจะแนะนำอย่างไรตามหลักการใช้ AI ของคณะ และการกระทำนี้เสี่ยงต่อข้อจำกัดใดของ AI",
+          "objective": 6,
+          "points": 3,
+          "modelAnswer": "ไม่ควรอัปโหลดไฟล์นี้ เพราะชื่อ รหัสนิสิต และ GPA เป็นข้อมูลส่วนบุคคลที่ระบุตัวตนได้ การนำเข้า AI ภายนอกเสี่ยงต่อ data privacy และขัด PDPA หากจำเป็นต้องใช้ ต้อง de-identify (ลบชื่อ/รหัส) และใช้เฉพาะข้อมูลที่จำเป็น\n\nต้องเปิดเผย (disclose) ว่าใช้ AI ช่วยวิเคราะห์/เขียน และกรรมการยังต้องรับผิดชอบต่อเนื้อหาทั้งหมด ต้องตรวจสอบผลวิเคราะห์ด้วยตนเอง ไม่ใช้ AI แทนการคิดและการตัดสินใจของสโมสร\n\nข้อจำกัดที่เกี่ยวข้อง: data privacy, hallucination (คำนวณสถิติผิดหรือแต่งตัวเลข), automation bias (เชื่อผลวิเคราะห์โดยไม่ตรวจ) และ AI dependency",
+          "rubric": [
+            { "text": "ระบุว่าห้ามนำข้อมูลส่วนบุคคลที่ระบุตัวตนได้เข้า AI ภายนอก (PDPA/data privacy/ต้อง de-identify)", "points": 1 },
+            { "text": "ต้อง disclose การใช้ AI และรับผิดชอบ/ตรวจสอบเนื้อหาเอง ไม่ใช้ AI แทนการคิด", "points": 1 },
+            { "text": "ระบุข้อจำกัดของ AI ที่เกี่ยวข้องอย่างน้อย 1 ข้อ (hallucination/automation bias/dependency)", "points": 1 }
+          ],
+          "keywords": ["PDPA", "privacy", "de-identify", "disclose", "รับผิดชอบ", "hallucination", "automation bias"]
+        }
+      ]
+    },
+    {
+      "id": "s3-p5",
+      "title": "ช่วงแจกเอกสาร",
+      "minutes": 5,
+      "kind": "handout",
+      "questions": []
+    },
+    {
+      "id": "s3-p6",
+      "title": "ตอนที่ 5 · อ่านงานวิจัย",
+      "minutes": 33,
+      "kind": "questions",
+      "stem": "ประธานสโมสรส่งงานวิจัยด้านล่างมาให้ (ดูเอกสาร print-out) และต้องการใช้เป็น **หลักฐานหลัก** ในหนังสือขอปิด Wi-Fi หอพัก คุณต้องประเมินว่างานนี้น่าเชื่อถือและนำมาใช้ได้เพียงใด",
+      "paper": {
+        "title": "Short-form video use, sleep quality and academic performance among university students: an online survey",
+        "authors": "Fictional A, Example B, Sample C",
+        "journal": "Journal of Campus Health Studies (fictional) 2025;8:112–119",
+        "sections": [
+          { "heading": "Background", "text": "Short-form video (SFV) platforms such as TikTok and Instagram Reels are highly popular among young adults. We examined whether SFV use damages sleep and academic performance in university students." },
+          { "heading": "Methods", "text": "An anonymous online questionnaire was distributed in 2024 via the student union's social media pages of one faculty at a single university; 612 of approximately 2,000 eligible students responded (response rate 31%). Daily SFV use was self-estimated and categorised as high (≥3 h/day) or low (<3 h/day). Sleep quality was assessed with the self-administered Pittsburgh Sleep Quality Index (PSQI; poor sleep = score >5). Students self-reported their most recent cumulative GPA; low GPA was defined as <2.50. Associations were analysed using crude odds ratios (OR) with 95% confidence intervals (CI)." },
+          { "heading": "Results", "text": "High SFV use was reported by 233 students (38.1%). Poor sleep quality was found in 64.0% of high users and 40.9% of low users (OR 2.56; 95% CI 1.83 to 3.59). Low GPA was reported by 21.9% of high users and 16.1% of low users (OR 1.46; 95% CI 0.96 to 2.21). No adjustment was made for year of study, caffeine intake, part-time work, or depressive symptoms." },
+          { "heading": "Conclusion", "text": "Short-form video use causes poor sleep and significantly lowers academic performance in university students. Universities should restrict night-time internet access in dormitories to protect students' learning." }
+        ],
+        "footnote": "Funding: This study was funded by a company that develops a paid screen-time-blocking app for students."
+      },
+      "questions": [
+        {
+          "id": "s3-q6.1",
+          "prompt": "งานวิจัยนี้ใช้ **study design** อะไร จงให้เหตุผลจาก abstract อย่างน้อย 2 ประเด็น และบอกว่า design นี้มีข้อจำกัดสำคัญอย่างไรในการตอบคำถามเชิงเหตุและผล",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "เป็น **analytical cross-sectional study** (survey)\n\nเหตุผล\n1. เป็น observational study ผู้วิจัยไม่ได้ให้ intervention ใด ๆ เพียงสำรวจด้วยแบบสอบถาม\n2. วัด exposure (การดู SFV) และ outcome (PSQI, GPA) พร้อมกัน ณ จุดเวลาเดียว ไม่มีการติดตามไปข้างหน้า (จึงไม่ใช่ cohort) และไม่ได้คัดเลือกกลุ่มตาม outcome (จึงไม่ใช่ case-control) รายงานเป็น prevalence และ OR\n\nข้อจำกัดสำคัญ: บอก temporality ไม่ได้ว่า exposure เกิดก่อน outcome จึงสรุปได้เพียง association ไม่ใช่ causation และอาจเกิด reverse causation (เช่น คนที่นอนไม่หลับหรือเครียดจากการเรียนจึงไถคลิปมากขึ้น)",
+          "rubric": [
+            { "text": "ระบุ cross-sectional study (survey)", "points": 1 },
+            { "text": "เหตุผล: observational ไม่มี intervention และวัด exposure/outcome ณ เวลาเดียว ไม่มี follow-up", "points": 1 },
+            { "text": "ระบุข้อจำกัด: บอก temporality ไม่ได้/สรุปได้แค่ association/reverse causation", "points": 1 }
+          ],
+          "keywords": ["cross-sectional", "observational", "เวลาเดียว", "temporality", "association", "reverse causation"]
+        },
+        {
+          "id": "s3-q6.2",
+          "prompt": "จงระบุ **PECO ของงานวิจัยนี้** และเปรียบเทียบกับ PICO/PECO ของคำถามคุณ (ข้อ 1.1) รวมถึงสิ่งที่สโมสรต้องการตัดสินใจ ว่าตรงกันหรือไม่",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "P: นิสิตระดับปริญญาตรีของคณะเดียวในมหาวิทยาลัยแห่งเดียว ที่ตอบแบบสอบถามออนไลน์ผ่านเพจสโมสร (n=612)\nE: ดู short-form video ≥3 ชั่วโมง/วัน (ประมาณเอง)\nC: ดู <3 ชั่วโมง/วัน\nO: poor sleep quality (PSQI >5) และ low GPA (<2.50 รายงานเอง)\n\nเปรียบเทียบ: P และ O ตรงกับคำถามในภาพรวม แต่ต่างกันในประเด็นสำคัญ\n- E เป็นปริมาณการดูรวมทั้งวัน ไม่ได้วัด **การดูช่วงกลางคืน/ก่อนนอน** ซึ่งเป็นสิ่งที่นโยบายปิด Wi-Fi มุ่งแก้ และไม่ได้ระบุว่าผู้ตอบพักในหอพักหรือไม่\n- งานนี้ **ไม่ได้ประเมิน intervention** (การจำกัดอินเทอร์เน็ต) เลย จึงเป็นเพียง indirect evidence ต่อการตัดสินใจเชิงนโยบาย (และนิสิตยังใช้ mobile data ได้แม้ปิด Wi-Fi)\n- P มาจากคณะเดียว อาจไม่เป็นตัวแทนนิสิตทั้งมหาวิทยาลัย",
+          "rubric": [
+            { "text": "P และ E ถูกต้อง", "points": 1 },
+            { "text": "C และ O ถูกต้อง (PSQI >5, GPA <2.50)", "points": 1 },
+            { "text": "ระบุส่วนที่ตรงกับคำถาม (P/O ในภาพรวม)", "points": 1 },
+            { "text": "ชี้ความต่างได้อย่างน้อย 1 ประเด็น (ไม่ได้วัดการดูก่อนนอน/ไม่ได้ทดสอบมาตรการปิด Wi-Fi/คณะเดียว)", "points": 1 }
+          ],
+          "keywords": ["≥3", "PSQI", "GPA", "คณะเดียว", "ก่อนนอน", "intervention", "indirect"]
+        },
+        {
+          "id": "s3-q6.3",
+          "prompt": "จงแปลผล **prevalence** ของการดู SFV ปริมาณมาก และค่า **OR พร้อม 95% CI** ของทั้งสอง outcome ผลนี้สนับสนุนข้อสรุปของผู้วิจัยหรือไม่",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "Prevalence: ผู้ตอบ 38.1% ดู SFV ≥3 ชั่วโมง/วัน แต่เป็นค่าในกลุ่มผู้ตอบเท่านั้น (response rate 31%) จึงอาจไม่สะท้อน prevalence จริงของนิสิตทั้งหมด\n\nPoor sleep: OR 2.56 (95% CI 1.83 ถึง 3.59) — CI ไม่คร่อม 1 จึงมีนัยสำคัญทางสถิติ ผู้ดูมากมี odds ของการนอนไม่ดีสูงกว่าผู้ดูน้อยประมาณ 2.6 เท่า แต่เป็น crude OR ที่ยังไม่ได้ปรับ confounder และเป็นเพียง association\n\nLow GPA: OR 1.46 (95% CI 0.96 ถึง 2.21) — CI คร่อม 1 จึง **ไม่มีนัยสำคัญทางสถิติ** ข้อความ \"significantly lowers academic performance\" จึงไม่ถูกต้อง\n\nสรุป: ผลไม่สนับสนุนข้อสรุปของผู้วิจัย คำว่า \"causes\" เป็น overstatement เพราะ cross-sectional design สรุปความเป็นเหตุเป็นผลไม่ได้ และผลด้าน GPA ไม่มีนัยสำคัญ",
+          "rubric": [
+            { "text": "แปล prevalence ถูกต้อง และ/หรือระบุว่าเป็นค่าเฉพาะผู้ตอบ (non-response)", "points": 1 },
+            { "text": "แปล OR การนอน: CI ไม่คร่อม 1 = มีนัยสำคัญ (แต่เป็น association/crude)", "points": 1 },
+            { "text": "แปล OR GPA: CI คร่อม 1 = ไม่มีนัยสำคัญ ขัดกับคำว่า significantly", "points": 1 },
+            { "text": "สรุปว่าข้อสรุปของผู้วิจัยเป็น overstatement (causal claim จาก cross-sectional)", "points": 1 }
+          ],
+          "keywords": ["38.1", "คร่อม 1", "ไม่มีนัยสำคัญ", "2.56", "association", "crude", "overstatement"]
+        },
+        {
+          "id": "s3-q6.4",
+          "prompt": "จงบอก **ข้อจำกัดของงานวิจัยนี้อย่างน้อย 4 ข้อ** ที่มีผลต่อความน่าเชื่อถือของผลการศึกษา",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "1. Cross-sectional design — บอก temporality ไม่ได้ อาจเกิด reverse causation จึงสรุปเป็นเหตุเป็นผลไม่ได้\n2. ข้อมูลทั้งหมดเป็น self-report (เวลาที่ดู SFV, PSQI, GPA) — เกิด information bias เช่น recall bias และ social desirability bias; GPA ควรได้จากทะเบียน และการนอนอาจวัดด้วย actigraphy\n3. Convenience sample จากคณะเดียว มหาวิทยาลัยเดียว เผยแพร่ผ่านเพจสโมสร response rate เพียง 31% — selection bias/non-response bias และ generalizability จำกัด\n4. ใช้ crude OR ไม่ได้ปรับ confounder (ชั้นปี, caffeine, งานพิเศษ, depressive symptoms) ซึ่งสัมพันธ์ทั้งกับการใช้หน้าจอและการนอน/ผลการเรียน\n5. แบ่ง exposure ที่ 3 ชั่วโมง/วันแบบ arbitrary และไม่ได้วัดช่วงเวลาที่ดู (ก่อนนอน)\n6. Funding จากบริษัทแอปบล็อกหน้าจอ → conflict of interest สอดคล้องกับข้อสรุปที่ overstatement และเสนอนโยบายที่งานไม่ได้ศึกษา",
+          "rubric": [
+            { "text": "Cross-sectional/temporality/reverse causation", "points": 1 },
+            { "text": "Self-reported exposure/outcome → information bias (recall/social desirability)", "points": 1 },
+            { "text": "Convenience sample คณะเดียว/response rate ต่ำ → selection bias/generalizability", "points": 1 },
+            { "text": "อีกอย่างน้อย 1 ข้อ: ไม่ปรับ confounder (crude OR)/COI จาก funding/cut-off arbitrary/ไม่วัดช่วงก่อนนอน", "points": 1 }
+          ],
+          "keywords": ["reverse causation", "self-report", "recall bias", "selection bias", "response rate", "confounder", "conflict of interest", "generalizability"]
+        },
+        {
+          "id": "s3-q6.5",
+          "prompt": "จากหลักฐานนี้ คุณจะ **เสนอความเห็นต่อที่ประชุมสโมสร** เรื่องนโยบายปิด Wi-Fi หอพักอย่างไร และควรหาหลักฐานแบบใดเพิ่มเติม",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "งานนี้เกี่ยวข้องกับคำถามบางส่วน แต่คุณภาพหลักฐานต่ำ (cross-sectional, self-report, ไม่ปรับ confounder, มี COI) พบเพียง association กับการนอน ไม่พบความสัมพันธ์ที่มีนัยสำคัญกับ GPA และไม่ได้ทดสอบมาตรการปิด Wi-Fi เลย จึง **ไม่ควรใช้เป็นหลักฐานหลัก** ในการขอปิด Wi-Fi\n\nข้อเสนอ: เริ่มจากมาตรการที่จำกัดสิทธิ์น้อยกว่าและเป็นที่ยอมรับ เช่น รณรงค์ sleep hygiene และการใช้ฟีเจอร์ digital wellbeing/screen time ด้วยความสมัครใจ รับฟังความเห็นนิสิตที่ได้รับผลกระทบ (ผู้ทำงานพิเศษ/ทบทวนบทเรียน) และหากจะทดลองมาตรการ ควรทำเป็น pilot พร้อมประเมินผลอย่างเป็นระบบ (ระวัง: นิสิตอาจใช้ mobile data แทน)\n\nหลักฐานเพิ่มเติม: prospective cohort ในนักศึกษามหาวิทยาลัยที่ปรับ confounder และวัดผลแบบ objective (screen-time log, actigraphy, GPA จากทะเบียน), RCT/cluster RCT ของมาตรการลดการใช้หน้าจอก่อนนอน และ systematic review/meta-analysis ของงานเหล่านี้",
+          "rubric": [
+            { "text": "สรุปว่าหลักฐานนี้ไม่เพียงพอ/ไม่ควรเป็นหลักฐานหลักสำหรับนโยบายปิด Wi-Fi พร้อมเหตุผล", "points": 1 },
+            { "text": "เสนอทางเลือกที่ได้สัดส่วน (รณรงค์/สมัครใจ/รับฟังผู้ได้รับผลกระทบ/pilot พร้อมประเมินผล)", "points": 1 },
+            { "text": "ระบุหลักฐานที่ควรหาเพิ่ม (prospective cohort ที่วัดแบบ objective/RCT หรือ cluster RCT/SR-MA)", "points": 1 }
+          ],
+          "keywords": ["คุณภาพต่ำ", "association", "pilot", "sleep hygiene", "cohort", "cluster RCT", "systematic review"]
+        }
+      ]
+    }
+  ]
+}

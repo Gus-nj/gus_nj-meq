@@ -1,0 +1,607 @@
+{
+  "id": "set2-dengue-community",
+  "title": "สเปรย์กันยุงกับการระบาดของไข้เลือดออกในชุมชน",
+  "category": "community",
+  "summary": "ชุมชนกึ่งเมืองชานกรุงเทพฯ เกิดการระบาดของ dengue และมีข้อความใน LINE ชวนให้ใช้งบกองทุนสุขภาพตำบลซื้อสเปรย์กันยุงแจกทุกครัวเรือนแทนการกำจัดแหล่งเพาะพันธุ์ลูกน้ำ",
+  "sections": [
+    {
+      "id": "s2-p1",
+      "title": "ตอนที่ 1 · ตั้งคำถามจากสถานการณ์",
+      "minutes": 12,
+      "kind": "questions",
+      "stem": "คุณเป็นนิสิตแพทย์ชั้นปีที่ 3 ฝึกปฏิบัติงาน **เวชศาสตร์ชุมชน** ที่ **โรงพยาบาลส่งเสริมสุขภาพตำบล (รพ.สต.)** แห่งหนึ่งในชุมชนกึ่งเมือง (peri-urban) ชานกรุงเทพฯ ช่วงฤดูฝนนี้มีผู้ป่วย **dengue** ในหมู่บ้าน 6 หมู่บ้านที่รับผิดชอบรวม 27 ราย ในเวลา 4 สัปดาห์ สูงกว่าค่ามัธยฐาน 5 ปีย้อนหลังอย่างชัดเจน ผลสำรวจลูกน้ำล่าสุดพบ **House Index (HI) = 24%** และ **Breteau Index (BI) = 58**\n\nในการประชุม **อสม.** มีผู้ใหญ่บ้านเปิดข้อความที่ส่งต่อกันใน **กลุ่ม LINE** ของหมู่บ้านว่า \"สเปรย์กันยุงสมุนไพรยี่ห้อนี้ มีงานวิจัยรับรองว่าป้องกันไข้เลือดออกได้ 50% ทุกบ้านควรซื้อไว้ใช้\" และเสนอให้ รพ.สต. ใช้งบประมาณกองทุนสุขภาพตำบลจัดซื้อแจกทุกครัวเรือน แทนการรณรงค์กำจัดแหล่งเพาะพันธุ์ลูกน้ำ (larval source reduction) ซึ่งทำมาทุกปี\n\nผู้อำนวยการ รพ.สต. มอบหมายให้คุณหาหลักฐานมาช่วยตัดสินใจในระดับชุมชน",
+      "questions": [
+        {
+          "id": "s2-q1.1",
+          "prompt": "จงเขียน **คำถามที่ตอบได้ด้วยการสืบค้น (answerable question)** หนึ่งข้อ ในระดับ **ประชากร/ชุมชน** เกี่ยวกับข้อเสนอให้แจกสเปรย์กันยุงทุกครัวเรือน โดยแยกองค์ประกอบตาม **PICO** ให้ครบ",
+          "objective": 1,
+          "points": 4,
+          "modelAnswer": "P: ครัวเรือน/ประชาชนในชุมชนที่มีการระบาดของ dengue (พื้นที่ peri-urban ในประเทศไทย)\nI: การใช้สเปรย์กันยุง (household insect repellent) เป็นประจำในระดับครัวเรือน\nC: ไม่ใช้สเปรย์กันยุง หรือการรณรงค์ larval source reduction ตามปกติ (มาตรการมาตรฐาน)\nO: ผลลัพธ์ระดับประชากร เช่น dengue incidence (อัตราป่วยต่อแสนประชากร) และดัชนีลูกน้ำ House Index/Breteau Index\n\nคำถาม: ในชุมชน peri-urban ที่มีการระบาดของ dengue การส่งเสริมให้ทุกครัวเรือนใช้สเปรย์กันยุง เมื่อเทียบกับการรณรงค์กำจัดแหล่งเพาะพันธุ์ลูกน้ำเพียงอย่างเดียว ช่วยลด dengue incidence ได้หรือไม่",
+          "rubric": [
+            {
+              "text": "P ระบุประชากร/ชุมชนชัดเจน (ชุมชน/ครัวเรือนในพื้นที่ระบาด)",
+              "points": 1
+            },
+            {
+              "text": "I = การใช้สเปรย์กันยุง/insect repellent ระดับครัวเรือน",
+              "points": 1
+            },
+            {
+              "text": "C เหมาะสม (ไม่ใช้ หรือ larval source reduction ตามปกติ)",
+              "points": 1
+            },
+            {
+              "text": "O เป็นผลลัพธ์ระดับประชากรที่วัดได้ (dengue incidence, HI/BI) และเขียนเป็นประโยคคำถามที่สมบูรณ์",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "dengue",
+            "community",
+            "insect repellent",
+            "larval source reduction",
+            "incidence",
+            "Breteau",
+            "House Index"
+          ]
+        },
+        {
+          "id": "s2-q1.2",
+          "prompt": "คำถามข้อ 1.1 เป็นคำถามประเภทใด (background หรือ foreground และหมวด therapy/prevention, diagnosis, prognosis, harm) และ **study design** ใดเหมาะสมที่สุดในการตอบ เพราะอะไร",
+          "objective": 1,
+          "points": 3,
+          "modelAnswer": "เป็น foreground question หมวด therapy/prevention (intervention เพื่อป้องกันโรค) เพราะเปรียบเทียบผลของมาตรการสองแบบต่อผลลัพธ์ในประชากรเฉพาะ\n\nstudy design ที่เหมาะที่สุดคือ systematic review/meta-analysis ของ RCT ถ้ามี หรือ **cluster randomized controlled trial** (สุ่มเป็นหมู่บ้าน/ชุมชน) เพราะการสุ่มช่วยกระจาย confounder (เช่น สภาพบ้าน ภาชนะน้ำ ฐานะ) ให้เท่ากัน และการสุ่มเป็น cluster เหมาะกับมาตรการควบคุมยุงที่มีผลข้ามครัวเรือน (ยุงบินข้ามบ้าน) และวัดผลลัพธ์ระดับชุมชนได้ อยู่สูงที่สุดใน hierarchy of evidence สำหรับคำถาม intervention",
+          "rubric": [
+            {
+              "text": "ระบุ foreground question",
+              "points": 1
+            },
+            {
+              "text": "ระบุหมวด therapy/prevention/intervention",
+              "points": 1
+            },
+            {
+              "text": "เลือก (cluster) RCT หรือ SR-MA ของ RCT พร้อมเหตุผล (randomization ลด confounding/อยู่สูงใน hierarchy/เหมาะกับผลระดับชุมชน)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "foreground",
+            "prevention",
+            "cluster",
+            "RCT",
+            "randomized",
+            "systematic review",
+            "confound"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-p2",
+      "title": "ตอนที่ 2 · เลือกแหล่งข้อมูล",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "คุณมีเวลา 3 วันก่อนการประชุมคณะกรรมการกองทุนสุขภาพตำบล อาจารย์ที่ปรึกษาถามว่าคุณจะเริ่มหาข้อมูลจากที่ใด และขอให้คุณช่วยอธิบายกับ อสม. ว่าข้อความใน LINE ที่ส่งต่อกันมาน่าเชื่อถือเพียงใด",
+      "questions": [
+        {
+          "id": "s2-q2.1",
+          "prompt": "จงเลือก **แหล่งข้อมูล 2 ประเภท** (เช่น standard textbook, narrative review, guideline/recommendation, systematic review, original article) ที่เหมาะกับการตัดสินใจครั้งนี้มากที่สุด และให้เหตุผลโดยอ้างอิง **4 key factors** ในการเลือกแหล่งข้อมูล",
+          "objective": 2,
+          "points": 4,
+          "modelAnswer": "1) Guideline/recommendation ด้านการป้องกันควบคุม dengue ของ WHO และของกระทรวงสาธารณสุข (กรมควบคุมโรค) — credibility สูง ผ่านการกลั่นกรองโดยผู้เชี่ยวชาญ ready to use มากที่สุด ระบุชัดว่ามาตรการใดแนะนำในระดับชุมชน และฉบับกระทรวงฯ ตรงบริบทไทย (comprehensibility ดี ภาษาไทย นำไปอธิบาย อสม. ได้)\n2) Systematic review/meta-analysis ของการศึกษามาตรการควบคุมยุง/สารไล่ยุงต่อ dengue incidence — specific ตรงคำถาม recency ดีกว่า textbook รวมหลักฐานหลายงาน credibility สูงหากทำตามมาตรฐาน\n\nไม่เลือก textbook เป็นหลัก เพราะ recency ต่ำและเนื้อหา general เกินไป ส่วน original article เดี่ยว ๆ specific และใหม่ที่สุด แต่ต้อง appraise เองและงานเดียวไม่พอสำหรับการตัดสินใจเชิงนโยบาย",
+          "rubric": [
+            {
+              "text": "เลือกแหล่งที่เหมาะ 2 ประเภท (guideline WHO/กระทรวงฯ, SR-MA, original article)",
+              "points": 1
+            },
+            {
+              "text": "อ้าง Credibility ได้ถูกต้อง",
+              "points": 1
+            },
+            {
+              "text": "อ้าง Recency หรือ General vs Specificity ได้ถูกต้อง",
+              "points": 1
+            },
+            {
+              "text": "อ้าง Comprehensibility/ready to use หรืออธิบายเหตุผลที่ไม่เลือกแหล่งอื่น",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "guideline",
+            "WHO",
+            "กระทรวงสาธารณสุข",
+            "systematic review",
+            "credibility",
+            "recency",
+            "specific",
+            "ready to use"
+          ]
+        },
+        {
+          "id": "s2-q2.2",
+          "prompt": "จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของการใช้ **guideline การป้องกันควบคุมโรคไข้เลือดออกของ WHO หรือกระทรวงสาธารณสุข** ในการตัดสินใจครั้งนี้",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. Credibility สูง — จัดทำโดยองค์กรที่มีอำนาจหน้าที่และคณะผู้เชี่ยวชาญ ผ่านการประเมินหลักฐานอย่างเป็นระบบ\n2. Ready to use — มีคำแนะนำมาตรการระดับชุมชนพร้อมใช้ (เช่น การกำจัดแหล่งเพาะพันธุ์ การสำรวจ HI/BI เกณฑ์การตอบสนองการระบาด) และฉบับกระทรวงฯ สอดคล้องกับระบบงาน รพ.สต./อสม. ในไทย\n\nข้อจำกัด\n1. Recency — การปรับปรุงใช้เวลาหลายปี อาจยังไม่ครอบคลุมผลิตภัณฑ์ใหม่หรืองานวิจัยล่าสุด\n2. เป็นคำแนะนำทั่วไป (general) อาจไม่ตอบคำถามเฉพาะเจาะจง เช่น สเปรย์ยี่ห้อนี้ได้ผลหรือไม่ หรือไม่ตรงบริบทชุมชน peri-urban นี้ และ WHO guideline เขียนสำหรับหลายประเทศ ทรัพยากรอาจต่างกัน",
+          "rubric": [
+            {
+              "text": "ข้อดีที่ 1 ถูกต้อง (เช่น credibility สูง/ผ่านการกลั่นกรอง)",
+              "points": 1
+            },
+            {
+              "text": "ข้อดีที่ 2 ถูกต้อง (เช่น ready to use/ตรงบริบทระบบสาธารณสุขไทย)",
+              "points": 1
+            },
+            {
+              "text": "ข้อจำกัดที่ 1 ถูกต้อง (เช่น recency ต่ำ/update ช้า)",
+              "points": 1
+            },
+            {
+              "text": "ข้อจำกัดที่ 2 ถูกต้อง (เช่น general/ไม่ตอบคำถามเฉพาะผลิตภัณฑ์/ไม่ตรงบริบทพื้นที่)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "credibility",
+            "ready to use",
+            "recommendation",
+            "recency",
+            "update",
+            "general",
+            "บริบท"
+          ]
+        },
+        {
+          "id": "s2-q2.3",
+          "prompt": "ข้อความที่ **ส่งต่อกันในกลุ่ม LINE** อ้างว่า \"มีงานวิจัยรับรอง\" จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของข้อความส่งต่อใน LINE ในฐานะแหล่งข้อมูลสุขภาพ",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. Comprehensibility สูง — ภาษาง่าย สั้น ชาวบ้านเข้าใจได้ทันที\n2. Recency/การเข้าถึงสูง — แพร่กระจายเร็ว ถึงคนในชุมชนจำนวนมาก สะท้อนสิ่งที่ชุมชนกังวล และใช้เป็นจุดเริ่มต้นสนทนาหรือเป็นช่องทางสื่อสารความเสี่ยงที่ถูกต้องกลับไปได้\n\nข้อจำกัด\n1. Credibility ต่ำ — ไม่ผ่าน peer review ไม่ทราบผู้เขียนต้นทาง ไม่อ้างอิงงานวิจัยที่ตรวจสอบได้ (อ้าง \"มีงานวิจัยรับรอง\" แต่ไม่บอกว่างานไหน)\n2. มี conflict of interest/โฆษณาแฝง (ขายสินค้า) และมัก overstatement เช่น \"ป้องกันได้ 50%\" จากงานวิจัยที่อาจเป็นเพียง observational study และข้อความถูกตัดตอนหรือบิดเบือนระหว่างการส่งต่อ (misinformation)",
+          "rubric": [
+            {
+              "text": "ข้อดีที่ 1 (เข้าใจง่าย/comprehensibility)",
+              "points": 1
+            },
+            {
+              "text": "ข้อดีที่ 2 (เข้าถึงง่าย/รวดเร็ว/ใช้เปิดบทสนทนาหรือสื่อสารกลับ)",
+              "points": 1
+            },
+            {
+              "text": "ข้อจำกัดที่ 1 (credibility ต่ำ/ไม่มี peer review/ไม่มีอ้างอิงที่ตรวจสอบได้)",
+              "points": 1
+            },
+            {
+              "text": "ข้อจำกัดที่ 2 (COI/โฆษณา/overstatement/misinformation)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "comprehensibility",
+            "credibility",
+            "peer review",
+            "อ้างอิง",
+            "conflict of interest",
+            "โฆษณา",
+            "overstatement",
+            "misinformation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-p3",
+      "title": "ตอนที่ 3 · สืบค้นด้วย PubMed",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "คุณตัดสินใจสืบค้นงานวิจัยด้วยตัวเองใน PubMed เพื่อดูว่ามีหลักฐานเรื่องการใช้สารไล่ยุงระดับครัวเรือนกับการป้องกัน dengue หรือไม่",
+      "questions": [
+        {
+          "id": "s2-q3.1",
+          "prompt": "จาก PICO ในข้อ 1.1 จงแยก **concept** ที่จะใช้สืบค้น และกำหนด **key search terms** ของแต่ละ concept ทั้ง **MeSH term** และ **free-text term** อย่างน้อย concept ละ 2 คำ",
+          "objective": 4,
+          "points": 4,
+          "modelAnswer": "Concept 1 (โรค/P): \"Dengue\"[MeSH], dengue[tiab], \"dengue fever\"[tiab], \"dengue hemorrhagic fever\"[tiab] (อาจเพิ่ม \"Aedes\"[MeSH], aedes[tiab] เป็นพาหะ)\nConcept 2 (I): \"Insect Repellents\"[MeSH], repellent*[tiab], \"mosquito repellent*\"[tiab], spray*[tiab]\nConcept 3 (C, ใส่หรือไม่ก็ได้): \"Mosquito Control\"[MeSH], \"larval source reduction\"[tiab], \"source reduction\"[tiab]\n\nไม่จำเป็นต้องใส่ O (incidence, Breteau index) เป็น concept เพราะจะทำให้ผลลัพธ์แคบเกินไปและงานจำนวนมากไม่ได้ใช้คำเหล่านี้ใน title/abstract",
+          "rubric": [
+            {
+              "text": "แยก concept ได้ถูกต้องจาก PICO (อย่างน้อยโรค dengue และ repellent)",
+              "points": 1
+            },
+            {
+              "text": "ใช้ MeSH term ที่ถูกต้องอย่างน้อย 1 concept (เช่น Dengue, Insect Repellents, Mosquito Control)",
+              "points": 1
+            },
+            {
+              "text": "มี free-text/synonym ใน [tiab] ครบแต่ละ concept",
+              "points": 1
+            },
+            {
+              "text": "ใช้ truncation (*) หรือ phrase \" \" เหมาะสม หรืออธิบายว่าไม่ควรใส่ O",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "MeSH",
+            "tiab",
+            "Dengue",
+            "Insect Repellents",
+            "Mosquito Control",
+            "repellent*",
+            "concept"
+          ]
+        },
+        {
+          "id": "s2-q3.2",
+          "prompt": "จงเขียน **search string** สำหรับ PubMed โดยใช้ Boolean operators ให้ถูกต้อง",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "(\"Dengue\"[MeSH] OR dengue[tiab] OR \"Aedes\"[MeSH] OR aedes[tiab])\nAND\n(\"Insect Repellents\"[MeSH] OR repellent*[tiab] OR \"mosquito repellent*\"[tiab] OR \"Mosquito Control\"[MeSH])\n\n(ไม่ใช้ NOT เพราะเสี่ยงตัดงานที่เกี่ยวข้องออก)",
+          "rubric": [
+            {
+              "text": "ใช้ OR เชื่อมคำภายใน concept เดียวกัน",
+              "points": 1
+            },
+            {
+              "text": "ใช้ AND เชื่อมระหว่าง concept",
+              "points": 1
+            },
+            {
+              "text": "ใส่วงเล็บถูกต้อง และ field tag/MeSH ถูก syntax",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "OR",
+            "AND",
+            "MeSH",
+            "tiab",
+            "dengue",
+            "repellent"
+          ]
+        },
+        {
+          "id": "s2-q3.3",
+          "prompt": "เพื่อนของคุณค้นด้วย string ที่เขียนเองดังนี้\n\n**\"herbal mosquito repellent spray\"[ti] AND \"dengue incidence\"[ti] AND Thailand[ti]**\n\nแล้วพบผลลัพธ์ **0 รายการ** จงอธิบายสาเหตุ และบอก **3 วิธี** ในการ broaden ผลการสืบค้น",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "สาเหตุ: ใช้ phrase ยาวและเฉพาะเจาะจงมาก จำกัดเฉพาะ title [ti] และ AND ถึง 3 concept รวมทั้งใส่ outcome และประเทศ ทำให้แคบเกินไป\n\nวิธี broaden\n1. เพิ่ม synonym ด้วย OR ในแต่ละ concept และใช้ MeSH term (เช่น \"Insect Repellents\"[MeSH] ซึ่ง explode รวม term ย่อยให้อัตโนมัติ)\n2. เปลี่ยน field จาก [ti] เป็น [tiab] ใช้ truncation (repellent*) และตัด phrase ยาวให้สั้นลง\n3. ลดจำนวน concept ที่ AND กัน — ตัด outcome (\"dengue incidence\") และ Thailand ออก แล้วค่อยพิจารณาบริบทตอนอ่าน หรือใช้ \"Similar articles\" ของงานที่เกี่ยวข้อง",
+          "rubric": [
+            {
+              "text": "อธิบายสาเหตุได้ (phrase ยาว/จำกัด [ti]/AND หลาย concept แคบเกินไป)",
+              "points": 1
+            },
+            {
+              "text": "บอกวิธี broaden ได้ถูกต้องอย่างน้อย 2 วิธี (เพิ่ม synonym/OR, ใช้ MeSH, [tiab], truncation)",
+              "points": 1
+            },
+            {
+              "text": "บอกวิธีที่ 3 ได้ถูกต้อง (ตัด concept ที่ไม่จำเป็น เช่น O/ประเทศ หรือ Similar articles)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "broaden",
+            "OR",
+            "synonym",
+            "MeSH",
+            "tiab",
+            "truncation",
+            "ตัด concept"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-p4",
+      "title": "ตอนที่ 4 · ใช้ AI ช่วยสืบค้น",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "เพื่อนในกลุ่มแนะนำให้ใช้ AI tools ช่วยหาหลักฐาน เพราะเวลาเหลือน้อย ส่วน อสม. ที่ดูแลข้อมูลผู้ป่วยในหมู่บ้านเสนอว่าจะส่งไฟล์รายชื่อผู้ป่วยให้ AI วิเคราะห์จุดระบาดให้",
+      "questions": [
+        {
+          "id": "s2-q4.1",
+          "prompt": "จงเลือก **AI tool 2 ชนิด** ที่เหมาะกับงานเตรียมหลักฐานครั้งนี้ ระบุว่าใช้ในรูปแบบใด (information retrieval / literature searching / synthesize) และอธิบายเหตุผลที่เลือก",
+          "objective": 5,
+          "points": 4,
+          "modelAnswer": "1. Consensus หรือ Elicit — ใช้แบบ literature searching: ถามด้วยคำถามภาษาธรรมชาติ เช่น \"Do household mosquito repellents reduce dengue incidence?\" ได้รายการงานวิจัยพร้อมสรุปผลและ study design แต่ละงาน (Consensus มี Consensus Meter บอกทิศทางของหลักฐาน) ช่วยคัดงานที่เป็น RCT/SR ได้เร็ว\n2. NotebookLM — ใช้แบบ synthesize: อัปโหลด WHO/กระทรวงสาธารณสุข guideline และ SR ที่คัดเลือกเองแล้ว ให้สรุปเป็นภาษาที่ อสม. เข้าใจพร้อม reference กลับไปยังแหล่ง ลด hallucination เพราะตอบจากเอกสารที่เราเลือก\n\n(Perplexity/Gemini Deep Research ใช้แบบ information retrieval หาภาพรวมรวมถึงข่าว/รายงานภาษาไทยได้เร็ว แต่ต้องตรวจ reference ทุกครั้ง)",
+          "rubric": [
+            {
+              "text": "เลือก tool ที่ 1 เหมาะสมกับงานสืบค้นงานวิจัย",
+              "points": 1
+            },
+            {
+              "text": "เลือก tool ที่ 2 เหมาะสม",
+              "points": 1
+            },
+            {
+              "text": "ระบุรูปแบบการใช้ (retrieval/searching/synthesize) ได้ถูกต้อง",
+              "points": 1
+            },
+            {
+              "text": "ให้เหตุผลตามคุณสมบัติของ tool (เช่น อ้างอิงงานวิจัย, ตอบจากแหล่งที่เลือก)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "Consensus",
+            "Elicit",
+            "NotebookLM",
+            "Perplexity",
+            "literature searching",
+            "synthesize",
+            "reference"
+          ]
+        },
+        {
+          "id": "s2-q4.2",
+          "prompt": "จงบอก **ข้อดี 2 ข้อ** และ **ข้อจำกัด 2 ข้อ** ของการใช้ **Perplexity** หาคำตอบว่า \"สเปรย์กันยุงสมุนไพรป้องกันไข้เลือดออกได้จริงหรือไม่\" เทียบกับการสืบค้นแบบ traditional ใน PubMed",
+          "objective": 6,
+          "points": 4,
+          "modelAnswer": "ข้อดี\n1. Speed — เร็วมาก ถามด้วยภาษาธรรมชาติ (รวมถึงภาษาไทย) ไม่ต้องสร้าง search string\n2. Skill requirement ต่ำ–ปานกลาง และค้นได้กว้างกว่าฐานข้อมูลวิชาการ (เว็บ ข่าว เอกสารหน่วยงาน) มี novel discovery potential สูง และแสดงลิงก์แหล่งที่มาให้ตามไปตรวจได้\n\nข้อจำกัด\n1. Accuracy variable/hallucination — อาจสรุปผิดจากต้นฉบับหรืออ้าง reference ที่ไม่สนับสนุนข้อความ และแหล่งที่ดึงมาอาจเป็นเว็บขายสินค้า/ข่าว (credibility ต่ำ) ปะปนกับงานวิชาการ\n2. Transparency ต่ำ — ไม่รู้ว่าเลือกแหล่งอย่างไร ทำซ้ำ (reproduce) ไม่ได้ คำตอบเปลี่ยนตามการถาม และยังไม่เป็นที่ยอมรับ (acceptance) ในงานวิชาการแทน systematic search; เสี่ยง automation bias หากเชื่อคำตอบโดยไม่ตรวจ",
+          "rubric": [
+            {
+              "text": "ข้อดีที่ 1 (speed/ใช้ภาษาธรรมชาติ)",
+              "points": 1
+            },
+            {
+              "text": "ข้อดีที่ 2 (skill ต่ำ/ค้นกว้าง/มีลิงก์แหล่งอ้างอิง/novel discovery)",
+              "points": 1
+            },
+            {
+              "text": "ข้อจำกัดที่ 1 (accuracy variable/hallucination/แหล่ง credibility ต่ำปะปน)",
+              "points": 1
+            },
+            {
+              "text": "ข้อจำกัดที่ 2 (transparency ต่ำ/reproducibility/acceptance/automation bias)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "speed",
+            "ภาษาธรรมชาติ",
+            "hallucination",
+            "accuracy",
+            "transparency",
+            "reproduc",
+            "automation bias"
+          ]
+        },
+        {
+          "id": "s2-q4.3",
+          "prompt": "อสม. จะอัปโหลด **ไฟล์ Excel รายชื่อผู้ป่วยไข้เลือดออก พร้อมชื่อ-นามสกุล เลขบัตรประชาชน บ้านเลขที่ และเบอร์โทร** เข้า ChatGPT เพื่อให้ช่วยหาจุดระบาดและเขียนสรุปส่งอำเภอ คุณจะแนะนำอย่างไรตามหลักการใช้ AI ของคณะ และการกระทำนี้เสี่ยงต่อข้อจำกัดใดของ AI",
+          "objective": 6,
+          "points": 3,
+          "modelAnswer": "ไม่ควรทำ เพราะห้ามนำข้อมูลส่วนบุคคล/ข้อมูลสุขภาพที่ระบุตัวตนได้เข้า AI ภายนอก (data privacy, PDPA — ข้อมูลสุขภาพเป็นข้อมูลอ่อนไหว) หากจำเป็นต้อง de-identify ก่อน เช่น ใช้เฉพาะข้อมูล aggregate ระดับหมู่บ้าน/ซอย หรือใช้เครื่องมือของหน่วยงานที่ได้รับอนุญาต\n\nนอกจากนี้ผู้ใช้ต้องรับผิดชอบต่อเนื้อหาที่ส่งอำเภอเอง ต้องตรวจสอบผลของ AI ไม่ใช้แทนการคิดวิเคราะห์ของตน (ระวัง automation bias/AI dependency และ hallucination เช่น AI สร้างตัวเลขหรือข้อสรุปที่ไม่มีในข้อมูล) และต้องชี้แจง (disclose) ว่าใช้ AI ช่วยจัดทำ",
+          "rubric": [
+            {
+              "text": "ระบุว่าห้ามใส่ข้อมูลที่ระบุตัวตนได้ (PDPA/data privacy) และเสนอ de-identify/ใช้ข้อมูล aggregate",
+              "points": 1
+            },
+            {
+              "text": "ต้องรับผิดชอบ/ตรวจสอบเนื้อหาเอง ไม่ใช้แทนการคิด และ disclose การใช้ AI",
+              "points": 1
+            },
+            {
+              "text": "ระบุข้อจำกัดของ AI ที่เกี่ยวข้องอย่างน้อย 1 ข้อนอกจาก privacy (automation bias/dependency/hallucination)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "PDPA",
+            "privacy",
+            "de-identify",
+            "aggregate",
+            "รับผิดชอบ",
+            "automation bias",
+            "hallucination"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-p5",
+      "title": "ช่วงแจกเอกสาร",
+      "minutes": 5,
+      "kind": "handout",
+      "questions": []
+    },
+    {
+      "id": "s2-p6",
+      "title": "ตอนที่ 5 · อ่านงานวิจัย",
+      "minutes": 33,
+      "kind": "questions",
+      "stem": "ผู้ใหญ่บ้านส่งลิงก์งานวิจัยที่ข้อความใน LINE อ้างถึงมาให้ คุณจึงหา abstract ฉบับเต็มได้ (ดูเอกสาร print-out) และต้องประเมินว่าจะใช้ประกอบการตัดสินใจของคณะกรรมการกองทุนสุขภาพตำบลได้หรือไม่",
+      "paper": {
+        "title": "Household use of a plant-based mosquito-repellent spray and risk of dengue: a hospital-based case-control study in a peri-urban district",
+        "authors": "Fictional A, Example B, Sample C, Mock D",
+        "journal": "Journal of Community Vector Studies (fictional) 2025;8:112–119",
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Dengue outbreaks are increasing in peri-urban communities. Personal and household protection may complement vector control. We assessed whether household use of a commercial plant-based (citronella) repellent spray is associated with lower risk of dengue."
+          },
+          {
+            "heading": "Methods",
+            "text": "Cases were 84 residents aged ≥5 years admitted to one district hospital with laboratory-confirmed dengue (NS1 antigen or IgM) between June and October 2024. Controls (n=168) were patients without fever attending the same hospital's orthopedic and antenatal outpatient clinics during the same period, frequency-matched 2:1 by age group. Household use of the repellent spray during the month before illness onset (cases) or before interview (controls) was assessed by structured interview 2–8 weeks after hospital discharge. Data on age, sex, housing characteristics and repellent use were collected. Odds ratios (OR) were estimated by logistic regression adjusted for age and sex."
+          },
+          {
+            "heading": "Results",
+            "text": "Household use of the spray was reported by 18 of 84 cases (21.4%) and 62 of 168 controls (36.9%) (crude OR 0.47; 95% CI 0.25 to 0.86). Cases more often lived in houses without window screens (62% vs 35%) and with uncovered water containers (71% vs 40%). After adjustment for age and sex, spray use remained significantly protective (adjusted OR 0.58; 95% CI 0.30 to 1.12)."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Household use of the repellent spray prevents dengue by about 50%. Local health authorities should recommend that every household use this product as a primary dengue-control measure."
+          }
+        ],
+        "footnote": "Funding: This study was funded by the manufacturer of the repellent spray. Two authors are employees of the company."
+      },
+      "questions": [
+        {
+          "id": "s2-q6.1",
+          "prompt": "งานวิจัยนี้ใช้ **study design** อะไร จงให้เหตุผลจาก abstract อย่างน้อย 2 ประเด็น และบอกว่า design นี้อยู่ตำแหน่งใดใน **hierarchy of evidence** เมื่อเทียบกับ design ที่คุณตอบในข้อ 1.2",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "เป็น **case-control study** (hospital-based) — เป็น observational study เพราะผู้วิจัยไม่ได้ให้ intervention เอง ผู้ป่วยใช้สเปรย์เองตามปกติ และเริ่มจากการเลือกกลุ่มตามผลลัพธ์ (cases = ผู้ป่วย dengue ยืนยันทางห้องปฏิบัติการ, controls = ผู้ไม่ป่วย) แล้วย้อนถามประวัติการสัมผัส (exposure) คือการใช้สเปรย์ในช่วงก่อนป่วย และรายงานผลเป็น odds ratio\n\nใน hierarchy of evidence อยู่ต่ำกว่า RCT/cluster RCT และ cohort study เพราะไม่มีการสุ่ม เสี่ยงต่อ confounding และ bias (recall bias, selection bias) จึงพิสูจน์ความเป็นเหตุเป็นผลได้น้อยกว่า",
+          "rubric": [
+            {
+              "text": "ระบุ case-control study",
+              "points": 1
+            },
+            {
+              "text": "เหตุผล: เลือกกลุ่มจาก outcome (cases/controls) แล้วย้อนถาม exposure, observational ไม่มี intervention/การสุ่ม, รายงาน OR (อย่างน้อย 2 ประเด็น)",
+              "points": 1
+            },
+            {
+              "text": "ระบุว่าอยู่ต่ำกว่า RCT/cohort ใน hierarchy of evidence พร้อมเหตุผล",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "case-control",
+            "observational",
+            "exposure",
+            "odds ratio",
+            "ย้อนหลัง",
+            "hierarchy",
+            "RCT"
+          ]
+        },
+        {
+          "id": "s2-q6.2",
+          "prompt": "จงระบุ **PECO** (Population, Exposure, Comparison, Outcome) ของงานวิจัยนี้ และเปรียบเทียบกับ PICO ของคำถามคุณ (ข้อ 1.1) ว่าตรงกันหรือไม่ โดยชี้ความแตกต่างอย่างน้อย 2 ประเด็น",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "P: ผู้ป่วยอายุ ≥5 ปี ที่มารับบริการโรงพยาบาลอำเภอแห่งเดียว ในพื้นที่ peri-urban (cases = ผู้ป่วย dengue ที่นอนโรงพยาบาล, controls = ผู้ป่วยคลินิกออร์โธปิดิกส์และฝากครรภ์ที่ไม่มีไข้)\nE: ครัวเรือนใช้สเปรย์กันยุงสมุนไพร (citronella) ในเดือนก่อนป่วย/ก่อนสัมภาษณ์\nC: ครัวเรือนที่ไม่ใช้สเปรย์\nO: การเป็น dengue ที่ยืนยันทางห้องปฏิบัติการและต้องนอนโรงพยาบาล (วัดเป็น odds of exposure → OR)\n\nเทียบกับคำถาม: relevance บางส่วน — exposure ตรงกับ I และอยู่ในบริบท peri-urban ของไทยคล้ายกัน แต่\n1. คำถามเป็นระดับชุมชน (มาตรการแจกทุกครัวเรือน) ส่วนงานนี้วัดระดับบุคคล ไม่ได้ประเมินมาตรการที่จัดโดย รพ.สต.\n2. Outcome ต่างกัน — งานนี้ไม่ได้วัด dengue incidence ของชุมชน หรือ HI/BI และนับเฉพาะผู้ป่วยที่นอนโรงพยาบาล\n3. Comparison ไม่ใช่ larval source reduction และประชากรเป็นผู้มาโรงพยาบาล ไม่ใช่ประชากรทั่วไปในชุมชน",
+          "rubric": [
+            {
+              "text": "P ถูกต้อง (cases และ controls จากโรงพยาบาลแห่งเดียว)",
+              "points": 1
+            },
+            {
+              "text": "E และ C ถูกต้อง",
+              "points": 1
+            },
+            {
+              "text": "O ถูกต้อง (dengue ยืนยันทาง lab/นอนโรงพยาบาล; OR)",
+              "points": 1
+            },
+            {
+              "text": "เปรียบเทียบกับ PICO ของคำถามและชี้ความต่างได้อย่างน้อย 2 ประเด็น (ระดับบุคคล vs ชุมชน, ไม่มี incidence/HI/BI, C ไม่ใช่ LSR)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "PECO",
+            "case",
+            "control",
+            "exposure",
+            "ระดับบุคคล",
+            "incidence",
+            "Breteau",
+            "relevance"
+          ]
+        },
+        {
+          "id": "s2-q6.3",
+          "prompt": "จงแปลผล **crude OR** และ **adjusted OR** พร้อม 95% CI ที่รายงาน และตรวจว่า crude OR สอดคล้องกับจำนวนใน Results หรือไม่ (แสดงการคำนวณ) ผลนี้สนับสนุนข้อสรุปของผู้วิจัยหรือไม่",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "คำนวณ crude OR จากตาราง 2×2: cases ใช้ 18 ไม่ใช้ 66; controls ใช้ 62 ไม่ใช้ 106\nOR = (18×106)/(66×62) = 1,908/4,092 ≈ 0.47 ตรงกับที่รายงาน\n\nCrude OR 0.47 (95% CI 0.25–0.86): odds ของการใช้สเปรย์ในกลุ่มผู้ป่วยต่ำกว่ากลุ่มควบคุมประมาณ 53% CI ไม่คร่อม 1 จึงมีนัยสำคัญทางสถิติ แต่ยังไม่ได้ปรับ confounder\n\nAdjusted OR 0.58 (95% CI 0.30–1.12): CI คร่อม 1 จึง **ไม่มีนัยสำคัญทางสถิติ** การเขียนว่า \"remained significantly protective\" จึงผิด และค่าที่เข้าใกล้ 1 หลังปรับแม้เพียงอายุและเพศ บ่งชี้ว่าความสัมพันธ์ส่วนหนึ่งมาจาก confounding\n\nสรุป: ผลไม่สนับสนุนข้อสรุปของผู้วิจัย นอกจากนี้ OR จาก case-control แสดงได้เพียง association ไม่ใช่ causation การสรุปว่า \"prevents dengue by about 50%\" จึงเป็น overstatement (และ OR ไม่ใช่ risk reduction โดยตรง)",
+          "rubric": [
+            {
+              "text": "คำนวณ crude OR จาก 2×2 ได้ถูกต้อง (≈0.47) และแปลว่า CI ไม่คร่อม 1 = มีนัยสำคัญ (ก่อนปรับ)",
+              "points": 1
+            },
+            {
+              "text": "แปล adjusted OR: CI คร่อม 1 = ไม่มีนัยสำคัญ ผู้วิจัยรายงานผิด",
+              "points": 1
+            },
+            {
+              "text": "อธิบายว่า OR ลดลงเข้าหา 1 หลังปรับ บ่งชี้ confounding",
+              "points": 1
+            },
+            {
+              "text": "สรุปว่าข้อสรุป \"prevents\" เป็น overstatement/association ไม่ใช่ causation",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "0.47",
+            "คร่อม 1",
+            "ไม่มีนัยสำคัญ",
+            "confounding",
+            "association",
+            "causation",
+            "overstatement"
+          ]
+        },
+        {
+          "id": "s2-q6.4",
+          "prompt": "จงบอก **ข้อจำกัดของงานวิจัยนี้อย่างน้อย 4 ข้อ** ที่มีผลต่อความน่าเชื่อถือของผลการศึกษา",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "1. **Recall bias** — ถามการใช้สเปรย์ย้อนหลัง 2–8 สัปดาห์หลังจำหน่าย ผู้ป่วยกับกลุ่มควบคุมอาจจำ/รายงานต่างกัน (ช่วงเวลาอ้างอิงก็ต่างกัน: ก่อนป่วย vs ก่อนสัมภาษณ์)\n2. **Selection bias ของ controls** — ใช้ hospital controls จากคลินิกออร์โธปิดิกส์และฝากครรภ์ ไม่ได้มาจาก source population เดียวกับ cases (ไม่ใช่ neighborhood/community controls) หญิงตั้งครรภ์อาจถูกแนะนำให้ใช้สารไล่ยุงมากกว่าคนทั่วไป ทำให้ exposure ในกลุ่มควบคุมสูงเกินจริง\n3. **Confounding ที่ไม่ได้ปรับ** — ปรับแค่อายุและเพศ ไม่ได้ปรับฐานะเศรษฐกิจ (socioeconomic status) มุ้งลวด/window screens และภาชนะน้ำที่ไม่ปิด ซึ่งผลแสดงว่าต่างกันมากระหว่างกลุ่ม\n4. **Sample size เล็ก** (84 cases) CI กว้าง และ single hospital → generalizability จำกัด\n5. **Conflict of interest** — ทุนจากบริษัทผู้ผลิต และผู้วิจัย 2 คนเป็นพนักงานบริษัท\n6. รายงานผิด/overstatement — เรียก aOR ที่ CI คร่อม 1 ว่ามีนัยสำคัญ และสรุปเชิงเหตุผลจาก case-control",
+          "rubric": [
+            {
+              "text": "Recall bias ของ exposure",
+              "points": 1
+            },
+            {
+              "text": "Selection bias จาก hospital controls ที่ไม่มาจาก source population เดียวกัน",
+              "points": 1
+            },
+            {
+              "text": "Confounder ที่ไม่ได้ปรับ (SES, window screens, ภาชนะน้ำ)",
+              "points": 1
+            },
+            {
+              "text": "อีกอย่างน้อย 1 ข้อ: COI จาก funding/sample size เล็ก/single center/รายงานนัยสำคัญผิด",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "recall bias",
+            "selection bias",
+            "hospital controls",
+            "source population",
+            "confound",
+            "window screens",
+            "sample size",
+            "conflict of interest"
+          ]
+        },
+        {
+          "id": "s2-q6.5",
+          "prompt": "จากหลักฐานนี้และสิ่งที่คุณสืบค้นมา คุณจะ **เสนอคณะกรรมการกองทุนสุขภาพตำบล** อย่างไรเรื่องการใช้งบซื้อสเปรย์แจกทุกครัวเรือนแทนการรณรงค์กำจัดแหล่งเพาะพันธุ์ลูกน้ำ และควรหาหลักฐานแบบใดเพิ่มเติม",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "งานนี้มีความเกี่ยวข้องกับคำถามเพียงบางส่วนและคุณภาพหลักฐานต่ำ (case-control ที่มี bias หลายด้าน aOR ไม่มีนัยสำคัญ มี COI) จึง **ไม่ควรใช้งบแจกสเปรย์แทน** การรณรงค์ larval source reduction\n\nข้อเสนอ: คงและเร่งมาตรการตาม WHO/กระทรวงสาธารณสุข guideline — กำจัดแหล่งเพาะพันธุ์ร่วมกับ อสม. และชุมชน ปิดภาชนะน้ำ ติดมุ้งลวด ติดตาม HI/BI และ dengue incidence เพื่อประเมินผล อาจแนะนำการใช้สารไล่ยุงที่มีหลักฐานเป็นการป้องกันส่วนบุคคลเสริมสำหรับกลุ่มเสี่ยงได้ แต่ไม่ใช่มาตรการหลัก และสื่อสารกลับในกลุ่ม LINE ด้วยข้อมูลที่ถูกต้อง เข้าใจง่าย\n\nหลักฐานเพิ่มเติม: cluster RCT หรือ systematic review/meta-analysis ของมาตรการระดับชุมชน (repellent หรือ vector control) ที่วัด dengue incidence และ HI/BI ไม่ได้รับทุนจากผู้ผลิต หรืออย่างน้อย case-control ที่ใช้ community/neighborhood controls และปรับ confounder ครบ",
+          "rubric": [
+            {
+              "text": "สรุปว่าไม่ควรใช้งบแจกสเปรย์แทน LSR เพราะหลักฐานคุณภาพต่ำ/relevance จำกัด",
+              "points": 1
+            },
+            {
+              "text": "เสนอทางเลือกที่เหมาะสมระดับชุมชนตาม guideline (LSR, ติดตาม HI/BI, สื่อสารกับชุมชน)",
+              "points": 1
+            },
+            {
+              "text": "ระบุหลักฐานที่ควรหาเพิ่ม (cluster RCT/SR-MA ที่วัดผลระดับชุมชน ไม่มี COI)",
+              "points": 1
+            }
+          ],
+          "keywords": [
+            "คุณภาพต่ำ",
+            "larval source reduction",
+            "guideline",
+            "Breteau",
+            "cluster RCT",
+            "systematic review",
+            "สื่อสาร"
+          ]
+        }
+      ]
+    }
+  ]
+}

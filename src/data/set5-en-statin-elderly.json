@@ -1,0 +1,292 @@
+{
+  "id": "set5-en-statin-elderly",
+  "title": "Statins, memory and the very old",
+  "category": "clinical",
+  "language": "en",
+  "summary": "An independent 80-year-old woman on a statin for primary prevention read online that statins cause memory loss and dementia, and asks whether she should stop. Covers therapy and harm questions, sources for the very old, Embase vs PubMed for adverse drug effects, AI-assisted search, and appraisal of a fictional cohort study.",
+  "sections": [
+    {
+      "id": "s5-p1",
+      "title": "Part 1 · Formulating clinical questions",
+      "minutes": 12,
+      "kind": "questions",
+      "stem": "**Mrs. Malee**, an 80-year-old retired teacher, lives alone and is fully independent in daily activities. She has well-controlled hypertension and no history of myocardial infarction, stroke or diabetes. Six years ago her doctor started **atorvastatin 20 mg/day** for primary prevention because of a high LDL cholesterol.\n\nOver the past year she has noticed she sometimes forgets names and misplaces her keys. Last week she read a widely shared online post claiming that \"statins destroy your memory and cause dementia in the elderly\". She asks you: **\"At my age, is this statin still doing me any good, or is it making my memory worse? Should I stop it?\"**\n\nYour supervisor asks you to look for evidence to answer her.",
+      "questions": [
+        {
+          "id": "s5-q1.1",
+          "prompt": "Mrs. Malee is really asking **two different questions**. Write **two clinical questions** in **PICO** format: one about the **benefit** of continuing the statin and one about **possible harm** to her memory.",
+          "objective": 1,
+          "points": 4,
+          "modelAnswer": "**Question A (benefit)**\nP: adults aged ≥75–80 years without prior cardiovascular disease (primary prevention)\nI: continuing statin therapy\nC: stopping the statin (deprescribing) or no statin/placebo\nO: major cardiovascular events (MI, stroke), all-cause mortality\n\"In adults aged ≥75 years without cardiovascular disease, does continuing a statin, compared with stopping it, reduce major cardiovascular events and mortality?\"\n\n**Question B (harm)**\nP: older adults aged ≥75 years (without dementia)\nI: statin use\nC: no statin use\nO: incident dementia, cognitive decline or memory impairment\n\"In older adults aged ≥75 years, is statin use, compared with no statin use, associated with an increased risk of dementia or cognitive decline?\"",
+          "rubric": [
+            { "text": "P clearly defined for both questions (very old adults, ≥75–80, primary prevention / no prior CVD)", "points": 1 },
+            { "text": "I and C correct (statin continued/used vs stopped/not used/placebo)", "points": 1 },
+            { "text": "O for the benefit question is a cardiovascular outcome (MI, stroke, CV events, mortality)", "points": 1 },
+            { "text": "O for the harm question is dementia/cognitive decline, and both are written as complete answerable questions", "points": 1 }
+          ],
+          "keywords": ["primary prevention", "≥75", "statin", "cardiovascular events", "dementia", "cognitive", "deprescrib"]
+        },
+        {
+          "id": "s5-q1.2",
+          "prompt": "Classify each of your two questions (**background or foreground**; therapy / diagnosis / prognosis / **harm**) and state the **most appropriate study design** for each. Explain why the best design may differ between the two questions.",
+          "objective": 1,
+          "points": 4,
+          "modelAnswer": "Both are **foreground** questions (specific patient, intervention, comparison and outcome).\n\nQuestion A is a **therapy** question → best answered by an **RCT**, or a **systematic review/meta-analysis of RCTs** (ideally with individual data from participants ≥75 years). Randomization balances known and unknown confounders, so a causal effect on cardiovascular events can be inferred.\n\nQuestion B is a **harm** question → an RCT is ideal in theory, but trials are rarely large or long enough to detect uncommon or late adverse outcomes such as dementia, and very old people are often excluded. Therefore large **prospective cohort studies** (or case-control studies for rare outcomes), plus SR-MA of RCTs that measured cognition, are the practical best evidence. Cohort studies are lower in the hierarchy of evidence because of confounding.",
+          "rubric": [
+            { "text": "Both identified as foreground questions", "points": 1 },
+            { "text": "Question A = therapy with RCT or SR-MA of RCTs as best design", "points": 1 },
+            { "text": "Question B = harm with cohort (or case-control) as practical best design", "points": 1 },
+            { "text": "Explains the difference: rare/long-term outcomes, ethics/feasibility of RCTs for harm, confounding in observational designs", "points": 1 }
+          ],
+          "keywords": ["foreground", "therapy", "harm", "RCT", "cohort", "case-control", "confound"]
+        }
+      ]
+    },
+    {
+      "id": "s5-p2",
+      "title": "Part 2 · Choosing sources",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "You have two days before Mrs. Malee's follow-up visit. Your supervisor reminds you that people over 80 are often under-represented in research, and that information on drug adverse effects can be scattered across many journals.",
+      "questions": [
+        {
+          "id": "s5-q2.1",
+          "prompt": "Choose the **two source types** (standard textbook, narrative review, guideline/recommendation, systematic review, original article) that are most appropriate for Mrs. Malee's questions. Justify your choice using the **4 key factors** for selecting sources.",
+          "objective": 2,
+          "points": 4,
+          "modelAnswer": "1) **Guideline/recommendation** on cardiovascular prevention and lipid management in older adults (and on deprescribing): highest **credibility** because evidence is graded by an expert panel, and the most **ready to use** (states whether to start/continue statins at ≥75 and how to individualize).\n2) **Systematic review/meta-analysis**, e.g. of statin RCTs analysed by age group, and of studies on statins and cognition: **specific** to the age group and outcome, more **recent** than a textbook, and pools many studies so **credibility** is high if done properly.\n\nA standard textbook is too **general** and has the lowest **recency**; a single original article is the most recent and specific but must be appraised by myself and is less **comprehensible** for a quick decision.",
+          "rubric": [
+            { "text": "Selects two appropriate source types (guideline and SR-MA; original article acceptable with justification)", "points": 1 },
+            { "text": "Uses Credibility correctly", "points": 1 },
+            { "text": "Uses Recency or General vs Specificity correctly", "points": 1 },
+            { "text": "Uses Comprehensibility/ready to use, or explains why other sources were not chosen", "points": 1 }
+          ],
+          "keywords": ["guideline", "systematic review", "credibility", "recency", "specific", "comprehensibility", "ready to use"]
+        },
+        {
+          "id": "s5-q2.2",
+          "prompt": "Give **TWO advantages** and **TWO limitations** of using a **clinical practice guideline** to decide about statin therapy for an **80-year-old** like Mrs. Malee.",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "**Advantages**\n1. High **credibility**: evidence is systematically reviewed and graded by an expert panel.\n2. **Ready to use**: gives a clear recommendation with strength of recommendation/level of evidence (e.g. whether to continue statins for primary prevention at ≥75), saving time.\n\n**Limitations**\n1. People ≥80 were **under-represented in the trials** behind the guideline, so recommendations for this age group are often weak, extrapolated from younger adults or state \"insufficient evidence\".\n2. **Recency** is low (updates take years) and recommendations are **general**: they may not account for an individual's life expectancy, multimorbidity, polypharmacy, cognitive concerns or preferences about deprescribing; guideline panels may also have conflicts of interest.",
+          "rubric": [
+            { "text": "Advantage 1 correct (e.g. high credibility / expert grading of evidence)", "points": 1 },
+            { "text": "Advantage 2 correct (e.g. ready to use / strength of recommendation)", "points": 1 },
+            { "text": "Limitation 1 correct (e.g. very old under-represented → weak/extrapolated evidence)", "points": 1 },
+            { "text": "Limitation 2 correct (e.g. low recency / general, not individualized / COI)", "points": 1 }
+          ],
+          "keywords": ["credibility", "ready to use", "recommendation", "under-represented", "extrapolat", "recency", "general"]
+        },
+        {
+          "id": "s5-q2.3",
+          "prompt": "To find all studies on **statins and cognitive adverse effects**, a classmate says \"PubMed is enough\". Compare **PubMed/MEDLINE** with **Embase** for this search: give **one advantage and one limitation of each**, and state which database(s) you would use.",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "**PubMed/MEDLINE**\n+ Free to access anywhere, with **MeSH** indexing (including the subheading \"/adverse effects\") and Clinical Queries.\n− Less complete coverage of pharmacology and European journals and conference abstracts, so some drug adverse-effect reports may be missed.\n\n**Embase**\n+ Strongest coverage of **pharmacology/drug** literature and European journals; **Emtree** has detailed drug and adverse-reaction terms, so it is better for drug safety questions.\n− **Paid** subscription (needs institutional access), different syntax (Emtree) and large overlap with MEDLINE, creating duplicates.\n\nChoice: start with PubMed, and add Embase (through the university library) because this is a **drug adverse-effect** question where comprehensiveness matters.",
+          "rubric": [
+            { "text": "PubMed advantage (free / MeSH / adverse effects subheading)", "points": 1 },
+            { "text": "PubMed limitation (less coverage of pharmacology/European journals/conference abstracts)", "points": 1 },
+            { "text": "Embase advantage (pharmacology/drug & European coverage, Emtree)", "points": 1 },
+            { "text": "Embase limitation (paid / different syntax / duplicates) and a justified choice of database(s)", "points": 1 }
+          ],
+          "keywords": ["Embase", "PubMed", "MeSH", "Emtree", "pharmacology", "European", "paid", "free"]
+        }
+      ]
+    },
+    {
+      "id": "s5-p3",
+      "title": "Part 3 · Searching PubMed",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "You decide to search PubMed yourself, starting with the **harm question** (statins and dementia/cognitive decline in older adults).",
+      "questions": [
+        {
+          "id": "s5-q3.1",
+          "prompt": "From your harm PICO, identify the **concepts** to search and define **key search terms** for each concept, including both **MeSH terms** and **free-text [tiab] terms** (at least 2 per concept). Should the outcome be included as a concept here? Explain.",
+          "objective": 4,
+          "points": 4,
+          "modelAnswer": "Concept 1 (I): \"Hydroxymethylglutaryl-CoA Reductase Inhibitors\"[MeSH] (or .../adverse effects[MeSH]), statin*[tiab], atorvastatin[tiab], simvastatin[tiab], rosuvastatin[tiab]\nConcept 2 (O): \"Dementia\"[MeSH], \"Cognitive Dysfunction\"[MeSH], \"Memory Disorders\"[MeSH], dementia[tiab], cognit*[tiab], \"memory loss\"[tiab]\nConcept 3 (P, optional): \"Aged, 80 and over\"[MeSH], elderly[tiab], \"older adults\"[tiab], or apply the age filter Aged 80+ instead\n\nFor a **harm** question the outcome (dementia/cognition) **must** be a concept, because without it the search would retrieve thousands of statin papers on every outcome. (C = no statin usually does not need to be searched.)",
+          "rubric": [
+            { "text": "Correctly identifies concepts from PICO (at least I and O)", "points": 1 },
+            { "text": "Uses a correct MeSH term for at least one concept", "points": 1 },
+            { "text": "Provides free-text/synonyms in [tiab] for each concept", "points": 1 },
+            { "text": "Uses truncation (*) or phrase \" \" appropriately and explains why O is needed for a harm question", "points": 1 }
+          ],
+          "keywords": ["MeSH", "tiab", "Hydroxymethylglutaryl", "statin*", "Dementia", "cognit*", "Aged, 80 and over"]
+        },
+        {
+          "id": "s5-q3.2",
+          "prompt": "Write a **PubMed search string** for the harm question using Boolean operators correctly.",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "(\"Hydroxymethylglutaryl-CoA Reductase Inhibitors\"[MeSH] OR statin*[tiab] OR atorvastatin[tiab] OR simvastatin[tiab] OR rosuvastatin[tiab])\nAND\n(\"Dementia\"[MeSH] OR \"Cognitive Dysfunction\"[MeSH] OR \"Memory Disorders\"[MeSH] OR dementia[tiab] OR cognit*[tiab] OR \"memory loss\"[tiab])\n\nthen apply the filter **Aged: 80 and over** (or AND an age concept).",
+          "rubric": [
+            { "text": "Uses OR to combine terms within the same concept", "points": 1 },
+            { "text": "Uses AND to combine different concepts", "points": 1 },
+            { "text": "Correct parentheses and MeSH/field-tag syntax", "points": 1 }
+          ],
+          "keywords": ["OR", "AND", "MeSH", "tiab", "statin", "dementia"]
+        },
+        {
+          "id": "s5-q3.3",
+          "prompt": "Your first search, which used the MeSH term \"Aged, 80 and over\" as a third concept **and** filters for Randomized Controlled Trial and the last 2 years, retrieved only **9 records**. Describe **3 ways to broaden** the search.",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "1. **Remove restrictive filters**: drop the RCT-only filter (harm evidence is mostly cohort/case-control) and widen the date range.\n2. **Remove or relax the age concept**: use the broader \"Aged\"[MeSH] or no age limit, because studies of older adults may not be indexed under 80 and over; screen for age subgroups instead.\n3. **Add synonyms and truncation** with OR (e.g. cognit*, \"memory impairment\", Alzheimer*, individual statin names), use exploded MeSH, check that no NOT was used, and use \"Similar articles\"/reference lists, or repeat the search in Embase.",
+          "rubric": [
+            { "text": "Method 1 correct (e.g. remove study-type/date filters, noting harm evidence is often observational)", "points": 1 },
+            { "text": "Method 2 correct (e.g. remove/relax the age concept or a concept joined with AND)", "points": 1 },
+            { "text": "Method 3 correct (e.g. add synonyms with OR / truncation / explode MeSH / similar articles / another database)", "points": 1 }
+          ],
+          "keywords": ["broaden", "filter", "remove", "synonym", "OR", "truncation", "Similar articles"]
+        }
+      ]
+    },
+    {
+      "id": "s5-p4",
+      "title": "Part 4 · AI-assisted searching",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "A friend suggests using AI tools to find and summarise the evidence faster, because \"PubMed takes forever\".",
+      "questions": [
+        {
+          "id": "s5-q4.1",
+          "prompt": "Choose **two AI tools** suitable for this task. For each, state how you would use it (**information retrieval / literature searching / synthesize**) and explain why you chose it.",
+          "objective": 5,
+          "points": 4,
+          "modelAnswer": "1. **Consensus** or **Elicit** — **literature searching**: ask \"Do statins increase the risk of dementia in older adults?\" in natural language; returns research papers with summaries and study designs (Consensus shows the direction of evidence; Elicit can tabulate design, population and outcome for each study).\n2. **NotebookLM** — **synthesize**: upload the guidelines and the systematic reviews/cohort studies I have already selected and appraised, and ask it to summarise benefit vs harm with references back to each source; this reduces hallucination because it answers only from my chosen sources.\n\n(Gemini Deep Research or Perplexity can be used for **information retrieval** to get a quick overview, but every reference must be checked.)",
+          "rubric": [
+            { "text": "Tool 1 appropriate for finding research literature", "points": 1 },
+            { "text": "Tool 2 appropriate", "points": 1 },
+            { "text": "Correctly states the mode of use (retrieval / searching / synthesize)", "points": 1 },
+            { "text": "Justifies choice by the tool's features (cites papers, extracts study design, answers from selected sources)", "points": 1 }
+          ],
+          "keywords": ["Consensus", "Elicit", "NotebookLM", "literature searching", "synthesize", "retrieval", "reference"]
+        },
+        {
+          "id": "s5-q4.2",
+          "prompt": "Give **TWO advantages** and **TWO limitations** of using **AI2 Paper Finder** (or a similar Semantic Scholar–based tool) instead of a traditional PubMed/Embase search for this drug-safety question.",
+          "objective": 6,
+          "points": 4,
+          "modelAnswer": "**Advantages**\n1. **Speed**: very fast; accepts natural-language questions without building a search string.\n2. **Low–moderate skill** required and **high potential for novel discovery** (finds related papers by meaning, not only exact keywords).\n\n**Limitations**\n1. Uses the **Semantic Scholar corpus**: **English only**, and full text is read only for **open-access** papers, so it may miss non-English, paywalled or Embase-only pharmacology and adverse-effect reports.\n2. **Low transparency/variable accuracy**: the ranking method is unclear, results cannot be reproduced, and it **may fabricate** or misstate findings; academic acceptance is still emerging, so it cannot replace a systematic PubMed/Embase search.",
+          "rubric": [
+            { "text": "Advantage 1 (speed / natural language)", "points": 1 },
+            { "text": "Advantage 2 (low skill / novel discovery / summarises)", "points": 1 },
+            { "text": "Limitation 1 (Semantic Scholar: English only / open access only / misses drug literature)", "points": 1 },
+            { "text": "Limitation 2 (low transparency / fabrication / not reproducible / acceptance)", "points": 1 }
+          ],
+          "keywords": ["speed", "Semantic Scholar", "English only", "open access", "transparency", "fabricat", "reproduc"]
+        },
+        {
+          "id": "s5-q4.3",
+          "prompt": "A classmate asks Perplexity \"Do statins cause dementia?\". The answer states that \"a 2023 meta-analysis found statins increase dementia risk by 40% in people over 80\" and gives a citation. You cannot find this paper in PubMed or Embase. Your classmate still wants to paste the AI text into the patient handout **without mentioning AI**. Which **AI limitations** does this illustrate, and what should be done according to the **faculty AI guidance**?",
+          "objective": 6,
+          "points": 3,
+          "modelAnswer": "Limitations illustrated: **hallucination** (a fabricated or distorted reference and number), and **automation bias / AI dependency** (trusting the AI output without verification and letting it replace one's own appraisal).\n\nFaculty guidance: verify every claim against the original source and discard what cannot be verified; **take responsibility** for all content given to the patient; **disclose AI use**; do not let AI **replace your own thinking**; and never enter Mrs. Malee's identifiable data into an external AI tool (PDPA).",
+          "rubric": [
+            { "text": "Identifies hallucination (fabricated reference/data)", "points": 1 },
+            { "text": "Identifies automation bias or AI dependency", "points": 1 },
+            { "text": "States faculty guidance: verify with original source, take responsibility, disclose AI use (± no patient data/PDPA)", "points": 1 }
+          ],
+          "keywords": ["hallucination", "automation bias", "dependency", "verify", "disclose", "responsib", "PDPA"]
+        }
+      ]
+    },
+    {
+      "id": "s5-p5",
+      "title": "Handout period",
+      "minutes": 5,
+      "kind": "handout",
+      "questions": []
+    },
+    {
+      "id": "s5-p6",
+      "title": "Part 5 · Reading the paper",
+      "minutes": 33,
+      "kind": "questions",
+      "stem": "Your search finds the study below (see the print-out). You must decide whether it helps answer Mrs. Malee's questions.",
+      "paper": {
+        "title": "Statin use and incident dementia in adults aged 75 years and older: a prospective cohort study",
+        "authors": "Fictional A, Example B, Sample C",
+        "journal": "Journal of Geriatric Practice Studies (fictional) 2025;9:112–120",
+        "sections": [
+          { "heading": "Background", "text": "Concerns that statins impair memory may lead older adults to stop treatment. We examined whether statin use is associated with incident dementia in adults aged ≥75 years." },
+          { "heading": "Methods", "text": "Prospective cohort of 6,420 members aged ≥75 years enrolled in a single private health-insurance database, without a dementia diagnosis at baseline. Participants with and without prior cardiovascular disease were included. Statin users (n=2,860) were defined as those with ≥1 statin prescription dispensed in the 12 months before baseline; non-users (n=3,560) had none. Exposure was assessed only at baseline. Incident dementia was identified from diagnosis codes in insurance claims records. Hazard ratios (HR) were adjusted for age and sex." },
+          { "heading": "Results", "text": "Mean age was 79 years; median follow-up was 5.1 years. Loss to follow-up was 9% among statin users and 21% among non-users. Incident dementia occurred in 177 statin users (6.2%) and 324 non-users (9.1%) (adjusted HR 0.71; 95% CI 0.58 to 0.87). In participants aged ≥85 years, the adjusted HR was 0.82 (95% CI 0.61 to 1.10)." },
+          { "heading": "Conclusion", "text": "Statins prevent dementia in older adults, and fears of memory loss are unfounded. The trend in those aged ≥85 years proves that the benefit extends to the oldest old. All adults aged ≥75 years should be prescribed a statin to protect their cognition." }
+        ],
+        "footnote": "Funding: This study was funded by a pharmaceutical company that markets a statin. Two authors have received consulting fees from the funder."
+      },
+      "questions": [
+        {
+          "id": "s5-q6.1",
+          "prompt": "What **study design** is this? Give at least **2 reasons** from the abstract, and state where it lies in the **hierarchy of evidence**.",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "**Prospective cohort study** (observational, analytic).\nReasons: (1) the investigators did not assign the statin; participants were grouped by their existing **exposure** (statin users vs non-users) at baseline; (2) people **without the outcome** (no dementia) at baseline were **followed forward over time** (median 5.1 years) to record **incident** dementia, and the result is reported as a **hazard ratio**.\n\nIn the hierarchy of evidence it ranks below RCTs and SR-MA of RCTs, because without randomization it is vulnerable to confounding.",
+          "rubric": [
+            { "text": "Identifies prospective cohort study", "points": 1 },
+            { "text": "Reason: exposure not assigned by investigators / grouped by statin use (observational)", "points": 1 },
+            { "text": "Reason: outcome-free at baseline and followed forward for incident outcome (HR), and ranked below RCT/SR-MA", "points": 1 }
+          ],
+          "keywords": ["prospective cohort", "observational", "exposure", "followed", "incident", "hazard ratio", "hierarchy"]
+        },
+        {
+          "id": "s5-q6.2",
+          "prompt": "Identify the **PICO of this study** and compare it with the PICO of your two questions (Part 1). Which of Mrs. Malee's questions does it help answer, and how well does it match her?",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "P: adults aged ≥75 years (mean 79) without dementia, members of a single private health-insurance database, **with and without prior cardiovascular disease**\nI: statin use (≥1 prescription dispensed in the 12 months before baseline)\nC: no statin use\nO: incident dementia from claims diagnosis codes over a median 5.1 years\n\nComparison: it matches the **harm question** (Question B) fairly well, so it is relevant to her fear of dementia. It does **not** answer the **therapy question** (no cardiovascular outcomes). Differences from Mrs. Malee: the population mixes primary and secondary prevention; she already has mild memory concerns; it compares users vs non-users rather than continuing vs stopping (deprescribing); and insurance members may differ from her setting.",
+          "rubric": [
+            { "text": "P and I correct", "points": 1 },
+            { "text": "C correct", "points": 1 },
+            { "text": "O correct (incident dementia from claims codes, ~5 years)", "points": 1 },
+            { "text": "States it matches the harm question but not the therapy question, and names at least 1 mismatch with Mrs. Malee", "points": 1 }
+          ],
+          "keywords": ["≥75", "insurance", "statin users", "non-users", "incident dementia", "harm", "primary prevention"]
+        },
+        {
+          "id": "s5-q6.3",
+          "prompt": "Interpret the **main result** and the **result in those aged ≥85 years** using the reported 95% CIs. Do the results support the authors' conclusion, and what do they mean for Mrs. Malee's fear that statins cause dementia?",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "Main result: adjusted HR 0.71 (95% CI 0.58 to 0.87). The CI **does not cross 1**, so statin use is **statistically significantly associated** with about a 29% lower hazard of dementia. Crude risks (6.2% vs 9.1%) are consistent with this.\n\n≥85 years: HR 0.82 (95% CI 0.61 to 1.10). The CI **crosses 1**, so this is **not statistically significant**; calling it \"a trend that proves benefit\" is wrong.\n\nThe conclusion \"statins prevent dementia\" is a **causal overstatement**: an observational cohort shows association, not causation, and the result may be explained by confounding (healthy-user effect). For Mrs. Malee, the study gives **no evidence that statins increase dementia risk** (the HR is not above 1), but it cannot prove that statins protect her memory either.",
+          "rubric": [
+            { "text": "Main HR: CI does not cross 1 = statistically significant lower risk (association)", "points": 1 },
+            { "text": "≥85 HR: CI crosses 1 = not significant; \"trend proves\" is incorrect", "points": 1 },
+            { "text": "Identifies causal overstatement (association ≠ causation / confounding)", "points": 1 },
+            { "text": "Applies to the patient: no evidence of increased dementia risk, but no proof of protection", "points": 1 }
+          ],
+          "keywords": ["cross 1", "significant", "not significant", "association", "causation", "overstatement", "0.71"]
+        },
+        {
+          "id": "s5-q6.4",
+          "prompt": "List **at least 4 limitations** of this study that affect the credibility of its findings.",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "1. **Confounding / healthy-user effect**: people who keep filling statin prescriptions tend to be healthier, more adherent and better educated; frail or cognitively declining people are less likely to be prescribed statins (confounding by indication). Adjustment only for age and sex leaves major **residual confounding**.\n2. **Exposure measured only at baseline**: people may start or stop statins during 5 years (exposure misclassification); stopping because of early cognitive decline could create reverse causation.\n3. **Differential loss to follow-up** (9% vs 21%): non-users lost may differ in dementia risk → attrition bias.\n4. **Outcome from claims records**: dementia is under-recorded and miscoded → **outcome misclassification**; statin users visit doctors more, so ascertainment may differ between groups.\n5. **Funding/COI**: funded by a statin manufacturer with author consulting fees.\n6. **Limited generalizability**: a single private health-insurance database, mixing primary and secondary prevention.\n7. Causal overstatement and misreading of a non-significant subgroup.",
+          "rubric": [
+            { "text": "Confounding / healthy-user effect / confounding by indication (only age and sex adjusted)", "points": 1 },
+            { "text": "Exposure measured only at baseline (misclassification / reverse causation)", "points": 1 },
+            { "text": "Differential loss to follow-up or outcome misclassification from claims records", "points": 1 },
+            { "text": "At least 1 more: funding/COI, single insurance database (generalizability), mixed primary/secondary prevention, overstatement", "points": 1 }
+          ],
+          "keywords": ["healthy-user", "confounding", "baseline", "loss to follow-up", "misclassification", "conflict of interest", "generalizability"]
+        },
+        {
+          "id": "s5-q6.5",
+          "prompt": "Based on this evidence, how would you **advise Mrs. Malee**, and what **further evidence** should you look for?",
+          "objective": 7,
+          "points": 3,
+          "modelAnswer": "The study is relevant to her harm question but of limited quality; it neither shows that statins cause dementia nor proves that they protect against it. It must **not** be used to claim she needs the statin \"for her brain\".\n\nAdvice: reassure her that current evidence does not show statins increase dementia risk, and that memory complaints attributed to statins are uncommon and usually reversible. Use **shared decision making** about continuing vs **deprescribing**: the cardiovascular benefit of primary prevention at ≥80 is uncertain, so weigh her cardiovascular risk, life expectancy, other medicines and her preferences, following guideline advice. Assess her memory symptoms separately (cognitive screening, reversible causes) rather than blaming the statin.\n\nFurther evidence: systematic reviews/meta-analyses of RCTs (ideally individual-participant data in people ≥75) for cardiovascular benefit and cognitive outcomes, RCTs of statin continuation vs deprescribing in older adults, and better-adjusted cohort studies without industry funding.",
+          "rubric": [
+            { "text": "States the study cannot prove harm or benefit (limited quality, association only)", "points": 1 },
+            { "text": "Safe, patient-centred advice (shared decision making, deprescribing considered, evaluate cognition separately)", "points": 1 },
+            { "text": "Names appropriate further evidence (SR-MA/IPD of RCTs in ≥75, deprescribing RCTs, better cohorts)", "points": 1 }
+          ],
+          "keywords": ["shared decision", "deprescrib", "reassure", "life expectancy", "systematic review", "RCT", "cognitive screening"]
+        }
+      ]
+    }
+  ]
+}

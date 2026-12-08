@@ -1,0 +1,305 @@
+{
+  "id": "set6-en-wearable-steps",
+  "language": "en",
+  "title": "Fitness trackers and the 10,000-step challenge",
+  "category": "non-medical",
+  "summary": "A university wellness office wants to give every first-year student a fitness tracker and run a 10,000-steps-a-day challenge, claiming it improves mental health. As a student committee member you must review the evidence, the sources, the AI tools and the ethics of handling pilot data.",
+  "sections": [
+    {
+      "id": "s6-p1",
+      "title": "Part 1 · Formulating the question",
+      "minutes": 12,
+      "kind": "questions",
+      "stem": "The **University Wellness Office** plans to give every first-year student (about 3,000 students) a wrist-worn fitness tracker and launch a **\"10,000 steps a day\" challenge** for one semester. Their proposal states that the programme \"improves mental health and reduces stress\" and cites a news article and a white paper from a tracker manufacturer.\n\nThe budget is large, so the **student committee**, of which you are a member, has been asked to review the evidence and advise whether the programme should go ahead.",
+      "questions": [
+        {
+          "id": "s6-q1.1",
+          "prompt": "Write **one answerable question** that the committee could search for, and break it down into its **PICO** components.",
+          "objective": 1,
+          "points": 4,
+          "modelAnswer": "P: university students / young adults (approx. 18–25 years), not selected for a mental-health diagnosis\nI: a step-count intervention using a wearable fitness tracker with a daily step goal (e.g. 10,000 steps)\nC: usual activity / no tracker, or a non-tracker physical-activity programme\nO: depressive symptoms and perceived stress measured with validated scales (e.g. PHQ-9, DASS-21, Perceived Stress Scale), plus adherence/step count\n\nQuestion: In university students, does a wearable step-count programme with a daily step goal, compared with usual activity, reduce depressive symptoms and perceived stress?",
+          "rubric": [
+            { "text": "P clearly defined (university students / young adults)", "points": 1 },
+            { "text": "I = wearable tracker / step-count goal intervention", "points": 1 },
+            { "text": "C = usual activity, no tracker, or alternative programme", "points": 1 },
+            { "text": "O measurable (depressive symptoms / stress on validated scales) and written as a complete question", "points": 1 }
+          ],
+          "keywords": ["students", "young adults", "wearable", "step count", "usual activity", "depressive", "stress", "PICO"]
+        },
+        {
+          "id": "s6-q1.2",
+          "prompt": "Is your question a **background** or **foreground** question, and which category (therapy/intervention, diagnosis, prognosis, harm)? Which **study design** would best answer it, and why?",
+          "objective": 1,
+          "points": 3,
+          "modelAnswer": "It is a foreground question in the therapy/intervention category, because it compares the effect of a specific intervention against a comparator in a defined population.\n\nThe best design is a systematic review and meta-analysis of randomized controlled trials (RCTs), or a well-conducted RCT (including cluster RCTs by dormitory/faculty). Randomization balances confounders such as baseline fitness and motivation, so a causal effect on mental health can be inferred; this sits at the top of the hierarchy of evidence.",
+          "rubric": [
+            { "text": "Identifies foreground question", "points": 1 },
+            { "text": "Identifies therapy/intervention category", "points": 1 },
+            { "text": "Chooses RCT or SR-MA of RCTs with a reason (randomization reduces confounding / high in hierarchy of evidence)", "points": 1 }
+          ],
+          "keywords": ["foreground", "intervention", "therapy", "RCT", "randomized", "systematic review", "confound"]
+        }
+      ]
+    },
+    {
+      "id": "s6-p2",
+      "title": "Part 2 · Choosing sources",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "The committee meets in one week. The chair asks you where you will look first. Another member says: \"The news article and the company white paper already say it works — why do we need anything else?\"",
+      "questions": [
+        {
+          "id": "s6-q2.1",
+          "prompt": "Choose the **two most appropriate source types** (standard textbook, narrative review, guideline/recommendation, systematic review, original article) for this question and justify your choice using the **4 key factors** for selecting sources.",
+          "objective": 2,
+          "points": 4,
+          "modelAnswer": "1) Systematic review / meta-analysis of step-count or wearable interventions on mental-health outcomes in young adults — high credibility if methods are rigorous, specific to the question, more recent than a textbook, and summarises many studies.\n2) Original articles (recent RCTs in university students) — highest recency and most specific to our population and setting, but we must appraise them ourselves (lower comprehensibility).\n\nA guideline/recommendation (e.g. physical-activity guidance for adults) is credible and ready to use but general — it says activity is good but not whether a tracker-based step challenge improves stress. A standard textbook has the lowest recency and is too general for this specific question.",
+          "rubric": [
+            { "text": "Selects two appropriate types (systematic review / original article RCT / guideline with reason)", "points": 1 },
+            { "text": "Uses Credibility correctly", "points": 1 },
+            { "text": "Uses Recency or General vs Specificity correctly", "points": 1 },
+            { "text": "Uses Comprehensibility / need to self-appraise, or explains why other types are less suitable", "points": 1 }
+          ],
+          "keywords": ["systematic review", "original article", "credibility", "recency", "specific", "comprehensibility", "appraise"]
+        },
+        {
+          "id": "s6-q2.2",
+          "prompt": "This topic overlaps health, **behavioural science and education**. Apart from **PubMed**, which **two databases** would you add, and why? Name one database you would **not** rely on alone and explain why.",
+          "objective": 2,
+          "points": 3,
+          "modelAnswer": "Add **Scopus** and **Web of Science**: both are multidisciplinary citation databases that index psychology, education, sport science and social science journals not covered by MEDLINE, and allow citation tracking (forward/backward) to find related studies. (PsycINFO or ERIC are also acceptable discipline-specific choices.)\n\n**Google Scholar** should not be used alone: it has very broad coverage including grey literature and theses, but no controlled vocabulary, limited filters, non-transparent ranking and non-reproducible results, and mixes non-peer-reviewed material. It is useful as a supplement only.",
+          "rubric": [
+            { "text": "Names two appropriate extra databases (Scopus, Web of Science, PsycINFO, ERIC)", "points": 1 },
+            { "text": "Reason: multidisciplinary/behavioural/education coverage beyond MEDLINE or citation tracking", "points": 1 },
+            { "text": "Identifies Google Scholar (or similar) as not to be used alone with a valid reason (no MeSH, not reproducible, mixed quality)", "points": 1 }
+          ],
+          "keywords": ["Scopus", "Web of Science", "Google Scholar", "multidisciplinary", "citation", "reproducible", "grey literature"]
+        },
+        {
+          "id": "s6-q2.3",
+          "prompt": "Give **TWO advantages** and **TWO limitations** of using a **systematic review** to answer the committee's question.",
+          "objective": 3,
+          "points": 4,
+          "modelAnswer": "Advantages\n1. High credibility — uses a pre-specified, reproducible search and appraisal, so less selective than a single study or narrative review.\n2. Combines many studies (meta-analysis) giving a more precise overall estimate and exploring consistency across settings.\n\nLimitations\n1. Recency — there is a time lag from search date to publication, so the newest trials may be missing.\n2. Only as good as the included studies — if they are small, non-randomized or biased ('garbage in, garbage out'), or very heterogeneous, the pooled result may be misleading; it may also not be specific to Thai university students.",
+          "rubric": [
+            { "text": "Advantage 1 correct (credibility / systematic reproducible method)", "points": 1 },
+            { "text": "Advantage 2 correct (pooled/precise estimate, covers many studies)", "points": 1 },
+            { "text": "Limitation 1 correct (recency / time lag)", "points": 1 },
+            { "text": "Limitation 2 correct (quality of included studies, heterogeneity, or generalisability)", "points": 1 }
+          ],
+          "keywords": ["credibility", "reproducible", "pooled", "recency", "time lag", "heterogeneity", "garbage in"]
+        },
+        {
+          "id": "s6-q2.4",
+          "prompt": "Compare the **news article** and the **tracker company's white paper** with a **peer-reviewed systematic review** as evidence for the committee. Give **three** points of comparison.",
+          "objective": 3,
+          "points": 3,
+          "modelAnswer": "1. Credibility / peer review: the news article and white paper are not peer-reviewed; a systematic review is peer-reviewed with explicit methods.\n2. Conflict of interest: the white paper is produced by the company that sells trackers, so it has a strong commercial bias; news may exaggerate for headlines. A systematic review should declare funding and conflicts.\n3. Transparency and completeness of evidence: news and white papers cite selected favourable studies (cherry-picking) without methods; a systematic review searches comprehensively, appraises risk of bias and reports effect sizes with confidence intervals, so it can be checked and reproduced.",
+          "rubric": [
+            { "text": "Peer review / credibility difference", "points": 1 },
+            { "text": "Conflict of interest / commercial or media bias", "points": 1 },
+            { "text": "Transparency / systematic methods vs cherry-picking (effect sizes, appraisal)", "points": 1 }
+          ],
+          "keywords": ["peer review", "conflict of interest", "commercial", "bias", "cherry-pick", "transparent", "methods"]
+        }
+      ]
+    },
+    {
+      "id": "s6-p3",
+      "title": "Part 3 · Search strategy",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "You decide to start in **PubMed**, then extend the search to other databases.",
+      "questions": [
+        {
+          "id": "s6-q3.1",
+          "prompt": "From your PICO, list the **main concepts** you would search, and give **search terms** for each, including at least one **MeSH term** and free-text synonyms.",
+          "objective": 4,
+          "points": 4,
+          "modelAnswer": "Concept 1 — Population: Students[MeSH], Universities[MeSH], Young Adult[MeSH]; free text: student*[tiab], undergraduate*[tiab], college[tiab], \"young adult*\"[tiab]\nConcept 2 — Intervention: Fitness Trackers[MeSH], Wearable Electronic Devices[MeSH], Walking[MeSH], Actigraphy; free text: pedometer*[tiab], \"step count*\"[tiab], wearable*[tiab], \"activity tracker*\"[tiab]\nConcept 3 — Outcome: Depression[MeSH], Stress, Psychological[MeSH], Mental Health[MeSH]; free text: depress*[tiab], stress[tiab], anxiety[tiab], wellbeing[tiab]\n\nThe comparator is usually not searched as a separate concept because it narrows the search too much.",
+          "rubric": [
+            { "text": "Identifies 3 main concepts (population, intervention, outcome) from PICO", "points": 1 },
+            { "text": "At least one appropriate MeSH term", "points": 1 },
+            { "text": "Appropriate free-text synonyms with [tiab]", "points": 1 },
+            { "text": "Uses truncation * or phrase searching, or explains why comparator is omitted", "points": 1 }
+          ],
+          "keywords": ["MeSH", "Fitness Trackers", "Students", "Depression", "pedometer", "tiab", "truncation"]
+        },
+        {
+          "id": "s6-q3.2",
+          "prompt": "Write a **PubMed search string** combining your concepts with **Boolean operators**, and state **two filters** you might apply.",
+          "objective": 4,
+          "points": 4,
+          "modelAnswer": "(Students[MeSH] OR Universities[MeSH] OR student*[tiab] OR undergraduate*[tiab] OR \"young adult*\"[tiab])\nAND (Fitness Trackers[MeSH] OR Wearable Electronic Devices[MeSH] OR pedometer*[tiab] OR \"step count*\"[tiab] OR wearable*[tiab])\nAND (Depression[MeSH] OR Stress, Psychological[MeSH] OR depress*[tiab] OR stress[tiab] OR \"mental health\"[tiab])\n\nFilters: Article type = Randomized Controlled Trial or Systematic Review/Meta-Analysis; publication date (e.g. last 10 years); Humans. Clinical Queries (therapy, narrow) can also be used. Avoid NOT unless necessary because it may remove relevant records.",
+          "rubric": [
+            { "text": "OR used within each concept", "points": 1 },
+            { "text": "AND used between concepts", "points": 1 },
+            { "text": "Correct syntax: MeSH + [tiab], truncation, phrase quotes, brackets", "points": 1 },
+            { "text": "Two sensible filters (study type, date, humans, Clinical Queries)", "points": 1 }
+          ],
+          "keywords": ["OR", "AND", "MeSH", "tiab", "filter", "Randomized Controlled Trial", "Clinical Queries"]
+        },
+        {
+          "id": "s6-q3.3",
+          "prompt": "Your PubMed search returns only **9 records**. Give **two ways to broaden** the search, and explain **when you would need to add databases other than PubMed** for this topic.",
+          "objective": 4,
+          "points": 3,
+          "modelAnswer": "Broadening:\n1. Add more synonyms joined by OR (e.g. physical activity, walking, exercise; wellbeing, anxiety), use truncation, and search [tiab] in addition to MeSH (or explode broader MeSH terms).\n2. Remove the least essential concept or restrictive filters (e.g. drop the 'students' concept to include all young adults, remove date/language limits); use 'Similar articles' and citation tracking.\n\nOther databases are needed when the topic is behavioural, educational or psychological, because many studies are published in psychology, education or sport-science journals not indexed in MEDLINE — so add Scopus, Web of Science (or PsycINFO/ERIC), and Google Scholar for grey literature. Also when doing a comprehensive review that must minimise publication/database bias.",
+          "rubric": [
+            { "text": "One valid broadening method (synonyms/OR, truncation, explode MeSH)", "points": 1 },
+            { "text": "Second valid broadening method (remove concept/filter, similar articles, citation tracking)", "points": 1 },
+            { "text": "Explains when other databases are needed (behavioural/education journals outside MEDLINE, comprehensive search)", "points": 1 }
+          ],
+          "keywords": ["broaden", "synonym", "OR", "remove filter", "Scopus", "Web of Science", "behavioural"]
+        }
+      ]
+    },
+    {
+      "id": "s6-p4",
+      "title": "Part 4 · AI-assisted searching",
+      "minutes": 15,
+      "kind": "questions",
+      "stem": "A classmate suggests using AI tools to save time. Meanwhile, the Wellness Office has already run a small **pilot**: 60 students wore trackers for 4 weeks and the office holds a spreadsheet of each student's **name, student ID, daily steps, sleep hours and stress-questionnaire scores**. A committee member proposes uploading this spreadsheet to a **free public AI chatbot** to \"analyse whether steps reduce stress\".",
+      "questions": [
+        {
+          "id": "s6-q4.1",
+          "prompt": "Recommend **two AI tools** for this task and match each to one of the **three uses of AI** (information retrieval, literature searching, synthesize). Explain how you would use each one.",
+          "objective": 5,
+          "points": 4,
+          "modelAnswer": "1. **Consensus** (or Elicit / AI2 Paper Finder) — literature searching: type the research question ('Do step-count interventions reduce stress in university students?'); it returns peer-reviewed papers with short summaries and an indication of agreement, which I then open and check.\n2. **Gemini Deep Research** (or Perplexity) — information retrieval and synthesis: produces a structured report with cited web and academic sources to get a quick overview; I verify every citation.\n(Alternative: **NotebookLM** to synthesize — upload the systematic reviews I found and ask it to summarise effects and limitations with references to those sources only.)\n\nAI output is a starting point; I still run a reproducible PubMed/Scopus search.",
+          "rubric": [
+            { "text": "Names two appropriate AI tools", "points": 1 },
+            { "text": "Correctly matches tool 1 to a use (retrieval / literature searching / synthesize)", "points": 1 },
+            { "text": "Correctly matches tool 2 to a use", "points": 1 },
+            { "text": "Describes practical use and verification of output", "points": 1 }
+          ],
+          "keywords": ["Consensus", "Elicit", "Gemini Deep Research", "NotebookLM", "literature searching", "synthesize", "verify"]
+        },
+        {
+          "id": "s6-q4.2",
+          "prompt": "Give **TWO advantages** and **TWO limitations** of using **Consensus** (or a similar AI literature-search tool) compared with a traditional database search.",
+          "objective": 6,
+          "points": 4,
+          "modelAnswer": "Advantages\n1. Speed — answers a natural-language question in seconds without building Boolean strings; requires low–moderate search skill.\n2. Novel discovery / synthesis — surfaces relevant papers and summarises key findings across studies, helping to get an overview quickly.\n\nLimitations\n1. Hallucination / variable accuracy — summaries may misstate results or cite papers inaccurately; must check the original papers.\n2. Low transparency and limited coverage — the ranking algorithm is opaque and the corpus (e.g. Semantic Scholar–based) is mostly English with full text only for open-access papers, so the search is not reproducible or comprehensive; academic acceptance is still emerging.",
+          "rubric": [
+            { "text": "Advantage 1 correct (speed / low skill needed)", "points": 1 },
+            { "text": "Advantage 2 correct (summary/synthesis, novel discovery)", "points": 1 },
+            { "text": "Limitation 1 correct (hallucination / variable accuracy)", "points": 1 },
+            { "text": "Limitation 2 correct (low transparency, not reproducible, English/open-access coverage, AI bias)", "points": 1 }
+          ],
+          "keywords": ["speed", "hallucination", "transparency", "reproducible", "open access", "English", "automation bias"]
+        },
+        {
+          "id": "s6-q4.3",
+          "prompt": "Should the committee upload the **pilot spreadsheet** to the free AI chatbot? Explain the **ethical and legal issues** and propose a **safer alternative**.",
+          "objective": 6,
+          "points": 3,
+          "modelAnswer": "No. The spreadsheet contains identifiable personal data (names, student IDs) plus sensitive health-related data (sleep, stress scores). Uploading it to an external free AI service breaches **data privacy** and Thailand's **PDPA**: students did not consent to this use, the data may be stored or used to train the model, and it leaves the university's control. It also conflicts with the faculty guidance never to put personal data into external AI.\n\nAlso, AI output from 60 non-randomized pilot participants cannot prove causation and may be wrong (hallucination/automation bias).\n\nSafer alternative: get approval from the data owner/ethics committee, de-identify/anonymise the data, analyse it with approved institutional statistical software (or an institution-approved secure AI tool), and disclose any AI use while taking responsibility for the result.",
+          "rubric": [
+            { "text": "States should NOT upload; identifies personal/sensitive identifiable data", "points": 1 },
+            { "text": "Explains data privacy / PDPA / consent / data leaving institution", "points": 1 },
+            { "text": "Safer alternative (anonymise, ethics/data-owner approval, institutional tools, disclose AI use)", "points": 1 }
+          ],
+          "keywords": ["data privacy", "PDPA", "personal data", "consent", "anonymise", "de-identify", "ethics"]
+        }
+      ]
+    },
+    {
+      "id": "s6-p5",
+      "title": "Handout period",
+      "minutes": 5,
+      "kind": "handout",
+      "stem": "The paper print-out is being handed out. Read the instructions only; do not start writing.",
+      "questions": []
+    },
+    {
+      "id": "s6-p6",
+      "title": "Part 5 · Reading the paper",
+      "minutes": 33,
+      "kind": "questions",
+      "stem": "Your search finds the paper below (see print-out). The Wellness Office also quotes it in their proposal. You must decide whether it supports rolling out the programme to all first-year students.",
+      "paper": {
+        "title": "Step-count interventions for depressive and stress symptoms in young adults: a systematic review and meta-analysis",
+        "authors": "Fictional A, Example B, Sample C",
+        "journal": "Journal of Campus Health Studies (fictional) 2025;9:101–112",
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Low physical activity is common among young adults and is associated with poor mental health. We synthesised evidence on whether interventions targeting daily step counts reduce depressive and stress symptoms."
+          },
+          {
+            "heading": "Methods",
+            "text": "We searched PubMed from inception to March 2024, limited to English-language publications. Eligible studies enrolled adults aged 18–30 years and delivered a step-count intervention (pedometer or wearable tracker with a daily step goal). Randomized controlled trials, non-randomized controlled studies and single-arm pre–post studies were eligible. Outcomes were depressive symptoms and perceived stress on any validated scale. Standardized mean differences (SMD) were pooled using a random-effects model."
+          },
+          {
+            "heading": "Results",
+            "text": "Fourteen studies (n = 1,236) were included: 4 RCTs, 3 non-randomized controlled studies and 7 single-arm pre–post studies (median sample size 48). Step-count interventions reduced depressive symptoms (SMD −0.32; 95% CI −0.51 to −0.13; I² = 85%; 12 studies) and perceived stress (SMD −0.18; 95% CI −0.41 to 0.05; I² = 79%; 9 studies)."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Step-count interventions are effective for reducing both depression and stress in young adults. Universities should provide wearable trackers and step goals to all students as a mental-health strategy."
+          }
+        ],
+        "footnote": "Funding: This review was funded by a wearable-device manufacturer. Two authors are consultants for the company."
+      },
+      "questions": [
+        {
+          "id": "s6-q6.1",
+          "prompt": "Identify the **study design** of this paper and its place in the **hierarchy of evidence**. Then write the **PICO** of the paper and judge whether it is **relevant** to the committee's question.",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "Design: systematic review and meta-analysis — normally at the top of the hierarchy of evidence, but its strength depends on the included studies; here most are non-randomized/single-arm, so the evidence level is much lower than an SR-MA of RCTs.\n\nPICO: P = adults aged 18–30 years (not only university students); I = step-count interventions (pedometer or wearable with daily step goal); C = mixed — control groups in RCTs/non-randomized studies, none in single-arm pre–post studies; O = depressive symptoms and perceived stress (SMD).\n\nRelevance: broadly relevant (young adults, step-count intervention, mental-health outcomes), but the population is not specific to first-year Thai university students, the comparator is unclear, and it does not test a universal programme in a non-selected population.",
+          "rubric": [
+            { "text": "Identifies systematic review and meta-analysis", "points": 1 },
+            { "text": "Comments on hierarchy of evidence (top only if RCTs; lowered by included designs)", "points": 1 },
+            { "text": "PICO of the paper correct (including mixed/absent comparator)", "points": 1 },
+            { "text": "Judges relevance with reason (population/setting/comparator differences)", "points": 1 }
+          ],
+          "keywords": ["systematic review", "meta-analysis", "hierarchy of evidence", "PICO", "single-arm", "comparator", "relevance"]
+        },
+        {
+          "id": "s6-q6.2",
+          "prompt": "Interpret the results for **depressive symptoms** and **perceived stress**: what do the **SMD**, **95% CI** and **I²** mean? Is the authors' claim that the intervention is effective for **stress** justified?",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "SMD is the difference in means expressed in standard-deviation units, allowing studies using different scales to be combined (≈0.2 small, 0.5 moderate, 0.8 large).\n\nDepression: SMD −0.32 (95% CI −0.51 to −0.13) — a small reduction; the CI does not cross 0, so statistically significant, but small in magnitude.\n\nStress: SMD −0.18 (95% CI −0.41 to 0.05) — the CI crosses 0 (the null value for a difference), so the result is not statistically significant; the claim that it is 'effective' for stress is not justified.\n\nI² = 85% and 79% indicate very high heterogeneity — studies disagree substantially, so a single pooled estimate is of doubtful meaning; the sources of heterogeneity should be explored (subgroup by design) rather than simply pooled.",
+          "rubric": [
+            { "text": "Explains SMD (standardised difference across scales; small effect size)", "points": 1 },
+            { "text": "Depression CI does not cross 0 → significant but small", "points": 1 },
+            { "text": "Stress CI crosses 0 → not significant; 'effective' claim unjustified", "points": 1 },
+            { "text": "I² 85% = high heterogeneity, questionable to pool", "points": 1 }
+          ],
+          "keywords": ["SMD", "confidence interval", "crosses 0", "not significant", "small", "heterogeneity", "I²"]
+        },
+        {
+          "id": "s6-q6.3",
+          "prompt": "List **four methodological flaws** or sources of bias in this systematic review.",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "1. Search limited to one database (PubMed only) and English only — likely misses behavioural/education studies (Scopus, Web of Science, PsycINFO) and non-English studies; language and database bias.\n2. Mixed designs: mostly small non-randomized and single-arm pre–post studies pooled with RCTs — pre–post studies cannot separate effect from regression to the mean, placebo/expectation or seasonal change.\n3. No risk-of-bias assessment reported and publication bias not assessed (no funnel plot / Egger test) — small positive studies may be over-represented.\n4. Very high heterogeneity (I² ≈ 80–85%) yet pooled without explanation or subgroup analysis.\n5. Conflict of interest — funded by a wearable-device manufacturer with author consultants; overstated conclusion ('effective for stress', 'all universities should') not supported by data.",
+          "rubric": [
+            { "text": "Single database / English-only search", "points": 1 },
+            { "text": "Inclusion of small non-randomized/single-arm studies mixed with RCTs", "points": 1 },
+            { "text": "No risk-of-bias or publication-bias assessment, or pooling despite high heterogeneity", "points": 1 },
+            { "text": "Industry funding / conflict of interest or overstated conclusion", "points": 1 }
+          ],
+          "keywords": ["PubMed only", "English", "single-arm", "risk of bias", "publication bias", "heterogeneity", "conflict of interest", "funding"]
+        },
+        {
+          "id": "s6-q6.4",
+          "prompt": "Based on this paper and your appraisal, what would you **advise the Wellness Office**? Give your recommendation and **two** concrete next steps.",
+          "objective": 7,
+          "points": 4,
+          "modelAnswer": "Recommendation: the evidence is not strong enough to justify buying trackers for all 3,000 first-year students on the claim that it improves mental health and reduces stress. The depression effect is small and comes mainly from low-quality, heterogeneous, industry-funded evidence; the stress effect is not significant.\n\nNext steps:\n1. Do a more comprehensive search (PubMed plus Scopus/Web of Science/PsycINFO, no language limit) for higher-quality SRs and RCTs in university students, and appraise them.\n2. If the office still wishes to proceed, run it as a properly designed pilot (e.g. cluster RCT by faculty/dormitory, validated stress and depression scales, ethics approval, PDPA-compliant consent and de-identified data) before any campus-wide roll-out; consider cheaper evidence-based alternatives (promoting physical activity without devices, existing counselling services).\n3. Communicate the evidence honestly — physical activity is beneficial generally, but the specific mental-health claim is unproven.",
+          "rubric": [
+            { "text": "Clear recommendation not to roll out universally on current evidence (or only as a trial)", "points": 1 },
+            { "text": "Justification linked to appraisal (small effect, CI crossing 0, low quality, conflict of interest)", "points": 1 },
+            { "text": "Next step 1 appropriate (comprehensive search / better evidence)", "points": 1 },
+            { "text": "Next step 2 appropriate (RCT/pilot with ethics & PDPA, or alternative strategies)", "points": 1 }
+          ],
+          "keywords": ["not recommend", "insufficient evidence", "pilot", "cluster RCT", "comprehensive search", "PDPA", "alternative"]
+        }
+      ]
+    }
+  ]
+}
